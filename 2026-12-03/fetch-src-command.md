@@ -458,3 +458,14 @@ FW所定の完全性チェックを実施し、結果及び次の実行手順を
 まだ実装は開始しないでください。
 
 ID候補及び順延方針は提案であり、未確認の状態で確定しないこと。既存差分は今回の改修と区別する。
+
+## 最新操作：Step 5 AS-IS設計書の確認（人が実行）
+
+FWルートのShellで実行する。読み取り専用の確認であり、ファイルは変更しない。社内環境の実際のLS ID・対象画面IDに置き換えること。
+
+```bash
+find logical-servers/<LS_ID>/reference/screen-design/ \
+-type f | grep -Ei '<FLOW_GROUP_ID>|<SCREEN_ID_PREFIX_1>|<SCREEN_ID_PREFIX_2>|<SCREEN_ID_PREFIX_3>'
+```
+
+上記は候補ファイルの一覧取得であり、完全性の証明ではない。対象画面のMD、Mock HTML、JS、Helper、Download関連の必要成果物を確認する。結果確認までプロジェクト作成・再生成は行わない。今後、提示文だけでなく人が実行するコマンドも本手冊に追記する。
