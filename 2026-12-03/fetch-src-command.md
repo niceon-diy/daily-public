@@ -529,8 +529,7 @@ ls -l "$jar_dir"
 ## ツール配置前の確認（読み取りのみ）
 
 ```bash
-read -r -p 'Common shell path: ' common_sh
-cat "$common_sh"
+cat NAP-tools/nap-repo-excel/_common.sh
 ```
 
 共通シェルを確認し、JAR配置先、設定ファイル、Java起動方法を特定する。既存シェルは上書きしない。
