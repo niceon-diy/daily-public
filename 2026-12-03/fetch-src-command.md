@@ -485,3 +485,16 @@ find logical-servers/ -path '*/reference/screen-design/*' -type f
 ```
 
 対象LS・画面グループの絞り込みは社内環境で行う。一覧取得のみであり、完全性判定ではない。
+
+## Step 5 成果物一覧取得結果
+
+人が通常Shellで一覧取得に成功。screen-group、screen-design、screen-impl、screen-js、webdto-helper、service-helper及びDownload関連MDの存在を確認した。対象グループの完全性及びMock HTMLは未確認。
+
+次は対象画面グループに絞り込む。公開版では社内IDを入力時に指定する方式とする（通常のBashで人が実行）。
+
+```bash
+read -r -p '対象画面IDの検索パターン: ' pattern
+find logical-servers/ -path '*/reference/screen-design/*' -type f | grep -Ei "$pattern" | sort
+```
+
+一覧取得は読み取り専用。対象成果物の確認後に公式手順の次工程へ進む。
