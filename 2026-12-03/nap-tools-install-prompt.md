@@ -31,3 +31,13 @@
 ## 報告形式
 
 ツールごとに、ZIP整合性、確認したバージョン、配置先、動作確認結果（OK/NG/未確認）、既存FWへの影響、残課題、次の一手を簡潔に報告すること。
+
+## インストール前のZIP確認コマンド
+
+```bash
+ls -lh ~/input/nap-code-gen_1.0.58.zip ~/input/nap-repo-excel.zip
+unzip -tq ~/input/nap-code-gen_1.0.58.zip
+unzip -tq ~/input/nap-repo-excel.zip
+```
+
+両方とも `No errors detected` と表示され、終了コードが0であればZIP整合性確認OK。エラーがあればインストールせず、アップロード状態を確認する。上記コマンドはファイルを変更しない。
