@@ -116,7 +116,7 @@ Claude Code内で実行する（対象LSを指定）。
 
 ```bash
 cd ../..
-claude --name "024_画面開発"
+claude --name "024_AI駆動開発PL"
 ```
 
 ```text
