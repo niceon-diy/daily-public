@@ -122,3 +122,13 @@ claude --name "024_AI駆動開発PL"
 ```text
 /setup-ls-ref <LS_ID>
 ```
+
+## Step 5：AS-IS設計書生成
+
+FWルートで起動済みのClaude Code内で実行する。
+
+```text
+/design-screen-group-doc-all <LS_ID>
+```
+
+全画面グループの現状設計書を生成する。別セッションで開発準備を並列実施する。対象外のLDIは追加調査しない。未確認の取得ブランチ及びFrontIFの内容は必要時に確認する。
