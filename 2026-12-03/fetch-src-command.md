@@ -475,3 +475,13 @@ find logical-servers/<LS_ID>/reference/screen-design/ \
 報告上、ファイル名の大文字小文字問題を修正し、10グループ・20画面のDownload設計書の再生成に成功した。Mock HTML未生成、LDI取得404、一部ServiceHelper未生成は残課題。共通FWのscreen_doc.pyが変更されており、他LSへの影響は未検証。対象グループの成果物の完全性は未確認。
 
 確認コマンドはClaudeの会話欄ではなく通常のShellで人が実行する。公開版のプレースホルダーは実際のLS ID・画面IDに置換してから実行する。具体的な社内ID入りコマンドは会話内を参照すること。確認完了までプロジェクト作成は行わない。
+
+## 最新操作：通常Shellでの成果物一覧確認
+
+Claude Codeを終了せず、VS Codeの「ターミナル → 新しいターミナル」で別のShellを開く。FWルートで以下を実行する。公開版でも置換不要の全LS一覧確認コマンドとする。
+
+```bash
+find logical-servers/ -path '*/reference/screen-design/*' -type f
+```
+
+対象LS・画面グループの絞り込みは社内環境で行う。一覧取得のみであり、完全性判定ではない。
