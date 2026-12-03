@@ -498,3 +498,17 @@ find logical-servers/ -path '*/reference/screen-design/*' -type f | grep -Ei "$p
 ```
 
 一覧取得は読み取り専用。対象成果物の確認後に公式手順の次工程へ進む。
+
+## 最新操作：コード生成ツールのセットアップ前確認（人が実行）
+
+通常のShellでツールのバージョンと既存配置を確認する。読み取り専用。社内固有のパスは社内手順書を参照すること。
+
+```bash
+java -version
+node --version
+npm --version
+jq --version
+rsync --version
+```
+
+続いて既存のツールディレクトリとJAR格納先を `ls -l` で確認する。結果を確認するまで再インストールやマージは行わない。
