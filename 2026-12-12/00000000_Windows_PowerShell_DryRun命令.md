@@ -15,3 +15,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1 -DryRun
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 ```
+
+## 第三步：安装后检查（启动前）
+
+打开新的 PowerShell，确认命令可用，并检查配置中是否有 API 服务地址（不显示地址或密钥）：
+
+```powershell
+claude --version
+[bool]((Get-Content "$HOME\.claude\settings.json" -Raw | ConvertFrom-Json).env.ANTHROPIC_BASE_URL)
+```
+
+第二条返回 True 表示配置项存在；仍需确认它是组织指定的地址。False 表示缺少该配置项，先按组织手顺确认，不要直接启动。
