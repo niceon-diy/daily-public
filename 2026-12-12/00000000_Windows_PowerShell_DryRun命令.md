@@ -55,3 +55,11 @@ claude
 已有目录和文件保持原状，不移动、不删除、不覆盖文件。项目内部的 context、src、agents、result、tests 等子目录按实际需要建立。
 
 启动后，确认提示中的路径是测试目录，并且目录内容可信，再选择 Yes, I trust this folder。进入后输入“你好，请只回复 OK”，确认模型能够正常响应。仅在组织批准的 API 网关和数据使用范围内测试。
+
+## PowerShell 脚本执行权限排查（只读）
+
+```powershell
+Get-ExecutionPolicy -List
+```
+
+只查看各级执行策略，不修改系统配置。若设备受组织策略管理，请遵循组织要求。
