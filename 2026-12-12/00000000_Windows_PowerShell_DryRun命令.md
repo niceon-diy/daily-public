@@ -26,3 +26,11 @@ claude --version
 ```
 
 第二条返回 True 表示配置项存在；仍需确认它是组织指定的地址。False 表示缺少该配置项，先按组织手顺确认，不要直接启动。
+
+## 打开现有配置文件
+
+```powershell
+notepad "$HOME\.claude\settings.json"
+```
+
+仅补充组织确认的服务地址和模型配置，保留已有 apiKeyHelper 和其他配置。不要填写静态 API Key，不要公开组织配置或密钥。
