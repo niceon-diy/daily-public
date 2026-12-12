@@ -110,3 +110,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File
 ```
 
 这段代码只修改已有的 apiKeyHelper 命令前缀，保留脚本路径、网关及模型配置，且不显示密钥，不更改系统或用户级 PowerShell 执行策略。重新启动后用不含敏感内容的简单消息测试。
+
+## 已手动修改配置后的启动测试
+
+保存 settings.json，关闭原 Claude Code 进程。在 PowerShell 中复制执行：
+
+```powershell
+cd D:\workspace\000_claude_test
+claude
+```
+
+进入以后输入 `你好，请只回复 OK`，确认是否正常回复。
