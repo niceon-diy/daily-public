@@ -79,3 +79,34 @@ powershell -NoProfile -ExecutionPolicy Bypass -File
 ```
 
 后面的脚本路径及其他 JSON 设置保持原样。不要修改系统或用户级执行策略。保存后重新启动应用测试。
+
+## 自动修改认证辅助命令（无需手工编辑 JSON）
+
+仅在组织允许对其提供的可信认证脚本使用会话级 ExecutionPolicy 参数时执行。先退出 Claude Code，保存并关闭配置文件编辑器。在普通 PowerShell 中完整复制执行以下代码，不需要管理员权限。
+
+```powershell
+& {
+    $ErrorActionPreference = 'Stop'
+    $path = Join-Path $HOME '.claude\settings.json'
+    $cfg = [System.IO.File]::ReadAllText($path) | ConvertFrom-Json
+    $old = 'powershell -NoProfile -File '
+    $new = 'powershell -NoProfile -ExecutionPolicy Bypass -File '
+
+    if ($cfg.apiKeyHelper -and $cfg.apiKeyHelper.StartsWith($new)) {
+        Write-Host 'Already configured.'
+    } elseif ($cfg.apiKeyHelper -and $cfg.apiKeyHelper.StartsWith($old)) {
+        Copy-Item -LiteralPath $path -Destination "$path.bak_$(Get-Date -Format yyyyMMdd_HHmmss_fff)"
+        $cfg.apiKeyHelper = $new + $cfg.apiKeyHelper.Substring($old.Length)
+        $json = $cfg | ConvertTo-Json -Depth 100
+        [System.IO.File]::WriteAllText($path, $json, [System.Text.UTF8Encoding]::new($false))
+        Write-Host 'OK: settings.json updated.'
+    } else {
+        throw 'Unexpected apiKeyHelper configuration; no changes made.'
+    }
+
+    Set-Location 'D:\workspace\000_claude_test'
+    claude
+}
+```
+
+这段代码只修改已有的 apiKeyHelper 命令前缀，保留脚本路径、网关及模型配置，且不显示密钥，不更改系统或用户级 PowerShell 执行策略。重新启动后用不含敏感内容的简单消息测试。
