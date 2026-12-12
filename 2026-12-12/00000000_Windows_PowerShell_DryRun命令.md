@@ -34,3 +34,24 @@ notepad "$HOME\.claude\settings.json"
 ```
 
 仅补充组织确认的服务地址和模型配置，保留已有 apiKeyHelper 和其他配置。不要填写静态 API Key，不要公开组织配置或密钥。
+
+## 最后一步：创建本地开发工作区并启动 Claude Code
+
+退出之前正在等待目录信任确认的 Claude Code，回到 PowerShell。下面整段可以一次复制执行：
+
+```powershell
+Set-Location "D:\workspace" -ErrorAction Stop
+New-Item -ItemType Directory -Path "000_claude_test","200_agent_development","300_screen_development" -Force -ErrorAction Stop | Out-Null
+Set-Location "D:\workspace\000_claude_test" -ErrorAction Stop
+claude
+```
+
+| 目录 | 用途 |
+|---|---|
+| 000_claude_test | 学习、实验和安装验证 |
+| 200_agent_development | Agent 开发 |
+| 300_screen_development | 画面开发 |
+
+已有目录和文件保持原状，不移动、不删除、不覆盖文件。项目内部的 context、src、agents、result、tests 等子目录按实际需要建立。
+
+启动后，确认提示中的路径是测试目录，并且目录内容可信，再选择 Yes, I trust this folder。进入后输入“你好，请只回复 OK”，确认模型能够正常响应。仅在组织批准的 API 网关和数据使用范围内测试。
