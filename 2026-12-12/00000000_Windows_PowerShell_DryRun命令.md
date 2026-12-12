@@ -63,3 +63,19 @@ Get-ExecutionPolicy -List
 ```
 
 只查看各级执行策略，不修改系统配置。若设备受组织策略管理，请遵循组织要求。
+
+## 默认执行策略导致认证辅助脚本无法执行时
+
+如果 Windows PowerShell 各级执行策略均为 Undefined，默认可能是 Restricted。若组织批准对该可信脚本使用手顺中的会话级 ExecutionPolicy 参数，可在现有 settings.json 的 apiKeyHelper 命令中仅将以下前缀：
+
+```text
+powershell -NoProfile -File
+```
+
+替换为：
+
+```text
+powershell -NoProfile -ExecutionPolicy Bypass -File
+```
+
+后面的脚本路径及其他 JSON 设置保持原样。不要修改系统或用户级执行策略。保存后重新启动应用测试。
