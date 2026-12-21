@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Context ｜ 资料结构与状态管理</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#193049;font:14px/1.55 system-ui,"Noto Sans CJK SC",sans-serif}main{max-width:1130px;margin:auto;padding:26px 20px}header,.bar,.tools,.tags{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}h1,h2,p{margin:0}h1{font-size:27px;letter-spacing:-.6px}h2{font-size:18px}small,.sub{font-size:13px;color:#516782}b{font-weight:650}button,select,input,textarea{font:inherit;border:1px solid #ced9e5;border-radius:7px;background:white;color:inherit;padding:7px 10px;max-width:100%}button,select{cursor:pointer}button:hover{border-color:#008578}button.primary{background:#066e65;color:white;border-color:#066e65}button:disabled{opacity:.5}header small{font:bold 11px monospace;letter-spacing:2px;color:#087a73}.top{margin:18px 0 10px;background:#142e49;color:white;border-radius:14px;padding:17px 22px}.top .sub{color:#c4d9e9}.tree,.stats{display:grid;gap:12px;grid-template-columns:1fr 1fr}.tree{margin-top:13px}.tree article{background:#21405f;border-left:3px solid #66d9c6;padding:10px 14px;border-radius:5px}.tree article+article{border-color:#ffbd72}.stats{grid-template-columns:repeat(4,1fr)}.stats div,section,.tools{border:1px solid #dde6ee;background:white;border-radius:11px}.stats div{padding:10px 15px;font-size:13px}.stats strong{display:block;font-size:24px;line-height:1.4}.stats div:first-child{color:#076e63}.stats div:nth-child(2){color:#a2470c}.tools{margin:14px 0;padding:10px;justify-content:flex-start}.tools span{margin-left:auto}.tools input{width:210px}section{margin:13px 0;overflow:hidden}.bar{padding:12px 15px}.num{color:#11766d;font:700 15px monospace;margin-right:10px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:825px;text-align:center;font-size:13px}th,td{padding:5px;border-top:1px solid #e5ecf3}th{background:#eef3f8;color:#435b73;font-weight:600}th:first-child,td:first-child{position:sticky;left:0;text-align:left;padding-left:14px}td:first-child{background:white;min-width:141px}td select{font-size:13px;width:100%;min-width:115px;padding:5px 2px;border:1px solid transparent;font-weight:550}td button{padding:4px 8px;font-size:12px}td input{width:145px;padding:4px 6px}td:first-child span{display:block;font-size:11px;color:#62758a}tr:hover td{background:#f8fbfd}.s0{color:#53657a;background:#edf1f6}.s1{color:#235891;background:#e5efff}.s2{color:#9d3c09;background:#ffe1cd}.s3{color:#82530b;background:#fff0c8}.s4{color:#006b52;background:#d6f5ea}.s5{color:#666;background:#f4f4f4}footer{padding:6px 2px}.tags{justify-content:flex-start}.tags span{border-radius:6px;padding:4px 8px}dialog{border:0;border-radius:14px;width:min(480px,94vw);color:inherit;padding:22px}dialog::backdrop{background:#10243a88}label{display:block;margin:10px 0}label input,textarea{display:block;width:100%;margin-top:4px}#saved{min-height:20px}#warn{color:#9d3c09}#policies td:nth-child(2){text-align:left;width:46%}#policies select{max-width:170px}.print{display:none}
+@media screen and (max-width:680px){main{padding:15px 10px}.stats{grid-template-columns:1fr 1fr;gap:6px}.tree{grid-template-columns:1fr}.top{padding:13px}.tools span{margin:0}.tools input{width:100%}h1{font-size:23px}.bar{gap:3px}.scroll{max-height:64vh}thead{position:sticky;top:0;z-index:2}}
+@page{size:A4 portrait;margin:9mm}
+@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{background:white}main{padding:0}.tools,.actions,td button,footer,#warn,#saved,dialog{display:none!important}.top{margin:6px 0;padding:8px}.tree{margin-top:5px}.tree article,.stats div,.bar{padding:5px 8px}h1{font-size:19px}h2{font-size:15px}.sub,.stats div{font-size:11px}.stats strong{font-size:17px}.scroll{overflow:visible;max-height:none}table{min-width:0;font-size:11px}th,td{padding:3px}td select{min-width:0;appearance:none;text-align:center;font-size:11px;padding:3px}td:first-child,th:first-child{min-width:0;padding-left:6px;position:static}td:first-child span{display:inline;margin-right:5px;font-size:9px}section{margin:8px 0}#items tr>:last-child,#items tr:first-child th:last-child,#policies tr>:last-child{display:none}#items thead tr:nth-child(2) th:last-child{display:table-cell}.print{display:block;font-size:10px}}
+</style>
+<main>
+<header><div><small>AGENT / CONTEXT</small><h1>Context 状态管理</h1></div>
+<div class="actions tags"><button id="paper">打印全表</button><button id="backup">导出数据</button><button id="restore">导入数据</button><input hidden type="file" id="upload" accept=".json"><button id="snapshot" class="primary">保存带状态的 HTML</button></div></header>
+<div class="top"><b>Context 的两部分</b>　<span class="sub">007 与 006 共同维护。以 Confluence 正式版为准，承认后须核对正文再标记已合入。</span>
+<div class="tree"><article><b>01　按表追加项目 · 14 套三件套</b><p class="sub">対応一覧 → Source 改修一覧 → テストパターン</p><p class="sub">每套测试分单体和联机，两部分合计为一项。</p></article>
+<article><b>02　设计方针集 · 3 份</b><p class="sub">共通方针只维护一份，适用于 WUA、WMK 及未来 WZA 等。</p><p class="sub">各系统只补充自身特有的判断和处理规则。</p></article></div></div>
+<div class="stats" id="stats"></div>
+<div class="tools"><select id="scope" aria-label="范围"><option value="">全部范围</option><option>WUA</option><option>WMK</option><option>共通</option></select><select id="filter" aria-label="状态筛选"><option value="">全部状态</option><option value="gap">已承认，未完整合入</option></select><input id="search" placeholder="搜索项目、担当或问题编号" aria-label="搜索"><button id="clear">清除筛选</button><span class="sub" id="saved"></span></div>
+<div id="warn" role="status"></div>
+<section id="items"><div class="bar"><h2><span class="num">01</span>三件套</h2><span class="sub" id="info"></span></div>
+<div class="scroll"><table><thead><tr><th rowspan="2">系统 / 追加项目</th><th rowspan="2">対応一覧</th><th rowspan="2">Source 改修一覧</th><th colspan="2">テストパターン</th><th rowspan="2">管理</th></tr><tr><th>单体 UT</th><th>联机 IT</th></tr></thead><tbody id="list"></tbody></table></div></section>
+<section id="policies"><div class="bar"><h2><span class="num">02</span>设计方针集</h2><span class="sub" id="pinfo"></span></div><div class="scroll"><table><thead><tr><th>方针集</th><th>适用范围</th><th>合入状态</th><th>管理</th></tr></thead><tbody id="rules"></tbody></table></div></section>
+<p class="sub">全表按 42 个成果物位置和 3 份方针集统计。测试两部分都已核实才算完成。不适用项单列。缺口数按位置计算，同一个 997 问题可涉及多处。</p>
+<footer class="sub"><p>点击“详情”可填写正式项目名、担当、问题 ID、缺口及本尊版本。WMK 01–12 是占位编号。手机可左右滑动表格。</p>
+<p>修改仅在当前浏览器本地保存，不同步 GitHub 或 Confluence。换设备前请导出。带内部数据的文件请留在获准的内部环境。</p></footer>
+<p class="print" id="stamp"></p></main>
+<dialog id="details"><form id="form"><h2 id="title"></h2><label>项目名称<input id="name" maxlength="90" required></label><label>担当<input id="owner"></label><label>997 问题 ID<input id="issues"></label><label>本尊页面、版本及承认依据<textarea id="source" rows="2"></textarea></label><label>未合入内容及下一步<textarea id="notes" rows="4"></textarea></label><div class="tags"><button type="button" id="cancel">取消</button><button class="primary">保存详情</button></div></form></dialog>
+<script type="application/json" id="seed">null</script>
+<script>
+const $=id=>document.getElementById(id), labels=['未确认','待承认','已承认未合入','部分合入','已合入','不适用'],fields=['name','owner','issues','source','notes'],desc=['WUA、WMK、未来 WZA 等系统共用','仅 WUA 特有的判断与处理','仅 WMK 特有的判断与处理'];
+let seed=JSON.parse($('seed').textContent),key='ctx-v1-'+(seed?.id||'base'),rows=seed?.rows||Array.from({length:17},(_,i)=>({name:i<2?['UST','BST'][i]:i<14?String(i-1).padStart(2,'0'):['共通','WUA 独自','WMK 独自'][i-14],owner:'007 / 006',issues:'',source:'',notes:'',s:Array(i<14?4:1).fill(0)}));
+function valid(a){return Array.isArray(a)&&a.length===17&&a.every((r,i)=>r&&fields.every(k=>typeof r[k]==='string')&&r.name.trim()&&Array.isArray(r.s)&&r.s.length===(i<14?4:1)&&r.s.every(v=>Number.isInteger(v)&&v>=0&&v<6))}
+try{let a=JSON.parse(localStorage.getItem(key));if(valid(a))rows=a}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(rows));$('saved').textContent='已保存到本机 '+new Date().toLocaleTimeString();$('warn').textContent=''}catch{$('warn').textContent='本地存储不可用，请在关闭前导出数据。'}}
+labels.forEach((l,i)=>$('filter').add(new Option(l,i)));
+const gap=v=>v===2||v===3,done=v=>v>=4;
+function positions(r){let s=r.s,t=s.slice(2);return s.length===1?s:[s[0],s[1],t.some(gap)?(t.includes(3)||t.includes(4)?3:2):t.includes(0)?0:t.includes(1)?1:t.includes(4)?4:5]}
+let active;
+function edit(i){active=i;$('title').textContent='详情 · '+rows[i].name;fields.forEach(k=>$(k).value=rows[i][k]);$('name').readOnly=i>=14;$('details').showModal()}
+$('cancel').onclick=()=>$('details').close();
+$('form').onsubmit=e=>{e.preventDefault();if(!$('name').value.trim())return;fields.forEach(k=>rows[active][k]=$(k).value.trim());$('details').close();save();render()};
+function render(all=false){
+let totals=rows.flatMap(positions),counts=[0,0],f=$('filter').value;
+$('stats').innerHTML=['已合入','承认后待完整合入','未确认或待承认','不适用'].map((l,i)=>'<div>'+l+'<strong>'+totals.filter(v=>[v===4,gap(v),v<2,v===5][i]).length+'</strong></div>').join('');
+$('list').replaceChildren();$('rules').replaceChildren();
+rows.forEach((r,i)=>{
+let p=i>=14,g=i<2||i===15?'WUA':i===14?'共通':'WMK';
+if(!all&&(($('scope').value&&$('scope').value!==g)||(f==='gap'?!r.s.some(gap):f&&!r.s.includes(+f))||![g,...fields.map(k=>r[k])].join(' ').toLowerCase().includes($('search').value.trim().toLowerCase())))return;
+counts[+p]++;let tr=$(p?'rules':'list').insertRow(),cell=tr.insertCell();cell.textContent=r.name;
+if(!p){let s=document.createElement('span');s.textContent=g;cell.prepend(s)}else tr.insertCell().textContent=desc[i-14];
+r.s.forEach((v,j)=>{let el=document.createElement('select');labels.forEach((l,n)=>el.add(new Option(l,n)));el.value=v;el.className='s'+v;el.setAttribute('aria-label',g+' '+r.name+' '+(p?'方针':['対応一覧','Source','单体','联机'][j]));el.onchange=()=>{r.s[j]=+el.value;save();render()};tr.insertCell().append(el)});
+let b=document.createElement('button');b.textContent=r.notes||r.source||r.issues?'详情 ●':'详情';b.onclick=()=>edit(i);tr.insertCell().append(b)
+});
+['info','pinfo'].forEach((id,i)=>{let a=i?rows.slice(14):rows.slice(0,14);$(id).textContent='显示 '+counts[i]+' / '+a.length+'　已核完 '+a.filter(r=>r.s.every(done)).length})
+}
+['scope','filter','search'].forEach(k=>$(k).oninput=()=>render());$('clear').onclick=()=>{for(let k of ['scope','filter','search'])$(k).value='';render()};
+window.onbeforeprint=()=>{render(true);$('stamp').textContent='打印于 '+new Date().toLocaleString()};window.onafterprint=()=>render();$('paper').onclick=()=>window.print();
+function download(name,data,type){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+$('backup').onclick=()=>download('Context.json',JSON.stringify(rows,null,2),'application/json');
+$('restore').onclick=()=>$('upload').click();
+$('upload').onchange=async e=>{try{let a=JSON.parse(await e.target.files[0].text());if(!valid(a))throw Error();if(confirm('用导入数据替换当前全部状态和详情？')){rows=a;save();$('clear').click()}}catch{alert('数据格式错误，未导入。')}e.target.value=''};
+$('snapshot').onclick=()=>{let d=document.documentElement.cloneNode(true);for(let k of ['stats','rules','list','saved','warn','title','stamp'])d.querySelector('#'+k).replaceChildren();d.querySelector('#filter').length=2;d.querySelector('#seed').textContent=JSON.stringify({id:Date.now(),rows}).replaceAll('<','\u005cu003c');download('Context-status.html','<!doctype html>'+d.outerHTML,'text/html;charset=utf-8')};
+render();
+</script></html>
