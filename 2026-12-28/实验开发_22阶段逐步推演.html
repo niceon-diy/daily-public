@@ -4,7 +4,7 @@
 @media(max-width:810px){.map,.days{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}main,nav>div{padding:9px}summary{gap:5px;font-size:14px}summary span{max-width:34%}.map>div:last-child,.days a:last-child{grid-column:1/-1}header{padding:15px}}
 @page{size:A4;margin:12mm}@media print{nav,button,.jump{display:none}body{background:white;font-size:10pt}header{color:#123;background:white;padding:0}.map,.days{grid-template-columns:repeat(5,1fr)}.grid{grid-template-columns:1fr 1fr}summary{break-after:avoid}*{print-color-adjust:exact}}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;overflow-wrap:anywhere}td,th{text-align:left;padding:8px;border-bottom:1px solid #dae4ec;vertical-align:top}th{background:#e2f2ef;color:#075f57}td:first-child{font-weight:600;width:26%}tr:nth-child(even){background:#f3f7fa}.round{border-left:4px solid #0b8377;padding:8px 12px;background:white;margin:12px 0}.round h3{font-size:16px;margin:7px 0}.round p{font-size:14px}.round a{color:#126485}.tag{border-radius:6px;color:#075f57;background:#ddf5ed;padding:4px 9px;font-weight:bold}.draft{color:#804800;background:#fff0cf}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.quick a{background:white;border-radius:9px;padding:13px;border-bottom:3px solid #118379}.quick a:nth-child(3){border-color:#d28b1e}.quick b{display:block;margin-bottom:8px}tr{break-inside:avoid}@media(max-width:650px){.quick{grid-template-columns:1fr}.round{padding:5px}th,td{padding:6px 3px;font-size:13px}.quick b{display:inline;margin-right:8px}nav>div{gap:4px}button,input,nav a{padding:5px 7px}}@media print{h3{break-after:avoid}} .review79{display:grid;grid-template-columns:minmax(0, 2fr) minmax(0, 3fr);gap:16px;align-items:center;margin:14px 0}.review79 svg{display:block;margin:auto;width:100%;max-width:380px;break-inside:avoid}.review79 aside{min-width:0}.review79 p{margin:12px 0}.review79 b{color:#07675e}.review79 figure{margin:0;background:#f6f9fc;border-radius:12px;padding:6px}.review79 figcaption{text-align:center;color:#49617a;font-size:13px}@media screen and (max-width:760px){.review79{display:block}}@media print{.review79{break-inside:avoid}}.mone{background:white;border:2px solid #d48a25;border-radius:14px;padding:12px;margin:14px 0;text-align:center;break-inside:avoid}.mone strong{display:block;font-size:17px}.mone .pair13{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mone .pair13 div,.mone .verdict{background:#e5f1fb;border-radius:9px;padding:9px}.mone .verdict{background:#fff0cf;color:#713c06}.mone .pair13 div.ok{background:#def5ec;color:#075744}.mone .pair13 div.fail{background:#ffedec;color:#862f29}.mone .down13{color:#41647b;font-weight:bold}.mone small{display:block}.mone a{text-decoration:underline}@media(max-width:600px){.mone{font-size:13px;padding:7px}.mone strong{font-size:14px}}.priority{border:2px solid #08766a;margin:14px 0;scroll-margin-top:120px}.priority>summary{color:#075d53}.priority table{min-width:480px}.priority details{overflow-x:auto}.priority a{color:#07675e;text-decoration:underline}@media print{.priority details{overflow:visible}}.chart992{overflow:auto;text-align:center;background:white;margin:8px 0}.chart992 svg text{font-family:system-ui,sans-serif}.chart992 svg{vertical-align:middle}@media print{.chart992 svg{min-width:0!important;max-height:220mm;max-width:100%}.chart992{break-inside:avoid;overflow:visible}}</style><nav><div><a href="#top">总览</a><a href="#version993">版本专项</a><a href="#map">导航</a><a href="#spec991">规格调查</a><a href="#q">待定</a><input type=search id=find placeholder="搜编号、担当、风险" aria-label="搜索"><button onclick="show(1)">看阶段</button><button onclick="show(2)">全展开</button><button onclick="show(0)">收起</button><button onclick="window.print()">打印</button></div></nav><main id=top>
-<header><small>2027.01　/　第二轮评审　01–18　/　2026.12.25</small><h1>项目追加 · 实验开发推演</h1>22 个阶段　 /　69 个动作　 /　69 个异常情景<p>首要目标是独立生成符合业务要求的后台与画面 Source。制造完成、编译之前，首次评价两端改修是否正确。</p></header>
+<header><small>2027.01　/　第二轮评审　01–21　/　2026.12.26</small><h1>项目追加 · 实验开发推演</h1>22 个阶段　 /　69 个动作　 /　69 个异常情景<p>首要目标是独立生成符合业务要求的后台与画面 Source。制造完成、编译之前，首次评价两端改修是否正确。</p></header>
 <div class=warn><b>尚未启动</b>　12 月 28 日仅做纸面计划及 993 只读调查。进入一月且 Agent 自测结束、环境释放、必要授权齐备后，才确定 D1。排除周末、节假日和休业日。</div>
 <details class=priority id=version993 open><summary>最优先专项 ①　改修前版本与实际参照 Source　·　M0 前必查</summary><div class=meta><b>993　只读调查 · 待 TL 核实 011 进度</b><br>12 月 28 日仅查已有资料和授权范围内的只读记录。禁止执行取码、切换版本、改配置、连接 DB、操作环境或运行 Pipeline。</div><div class=round><div class=review79><figure><figcaption>图 1　四种版本如何核对</figcaption><script type="text/plain" id="original5">
 flowchart TD
@@ -284,11 +284,11 @@ flowchart TD
  style H fill:#fff2cc
  style E fill:#c6efce
  style M fill:#ffcdd2
-</script></details></div></details><section class=mone><strong>M1 评价入口　·　详细设计已放行，改修前 Source 基线已确认</strong><div class=down13>↓　两端并行开发，各自留首版、自审、合并并冻结　↓</div><div class=pair13><div><strong>① 后台独立评价</strong>后台历史差分 ↔ 后台 AI 差分<small>程序、SQL、接口、文件</small></div><div><strong>② 画面独立评价</strong>画面历史差分 ↔ 画面 AI 差分<small>输入、校验、传值、回显</small></div></div><div class=down13>↓　两端都完成后汇合　↓</div><div class=verdict><strong><a href="#s13">M1　首次综合评价 · 编译前</a></strong>后台、画面分别正确，同一字段在两端的约定也一致吗？</div><div class=down13>↓　　　　　　　　　↓</div><div class=pair13><div class=ok><strong>合格 · 核心目标基本达成</strong>编译部署 → 单体与连接实测 → 最终评价</div><div class=fail><strong>错误或缺证 · 暂不放行</strong>追溯原因 → 修正或补证 → 返回 M1 复评</div></div></section><section class=quick><a href="#s1"><b>01　实验目的</b><span class=tag>已确认</span>　六项评价</a><a href="#s2"><b>02　实验对象</b><span class=tag>选案原则已定</span>　待选案</a><a href="#s3"><b>03　合格标准</b><span class="tag draft">待确认</span>　建议 A 级</a><a href="#s4"><b>04　历史标准答案</b><span class=tag>方针已确认</span>　需求裁定</a><a href="#s5"><b>05　版本管理</b><span class=tag>方针已确认</span>　先查版差</a><a href="#s6"><b>06　环境整备</b><span class=tag>方针已确认</span>　分项计时计费</a><a href="#s7"><b>07　环境恢复</b><span class=tag>方针已确认</span>　三个恢复点</a><a href="#s8"><b>08　依赖书</b><span class=tag>方针已确认</span>　验证 006 模板</a><a href="#s9"><b>09　Context</b><span class=tag>方针已确认</span>　整备时核对并冻结</a><a href="#s10"><b>10　Agent 隔离</b><span class=tag>方针已确认</span>　画面担当待定</a><a href="#s11"><b>11　基本设计</b><span class=tag>方针已确认</span>　自主审查，人工放行</a><a href="#s12"><b>12　详细设计</b><span class=tag>方针已确认</span>　逐项落实，矛盾退回</a><a href="#s13"><b>13　制造</b><span class=tag>方针已确认</span>　M1 双端评价</a><a href="#s14"><b>14　画面开发</b><span class=tag>方针已确认</span>　独立 Framework</a><a href="#s15"><b>15　编译与部署</b><span class=tag>方针已确认</span>　M2 核实加载</a><a href="#s16"><b>16　单体测试</b><span class=tag>方针已确认</span>　全量与成本</a><a href="#s17"><b>17　连接测试</b><span class=tag>方针已确认</span>　M4 必须实跑</a><a href="#s18"><b>18　实绩比较</b><span class=tag>方针已确认</span>　复用已有证据</a></section><section><h2>五个工作日 · 点击查看交接点</h2><div class=days>
+</script></details></div></details><section class=mone><strong>M1 评价入口　·　详细设计已放行，改修前 Source 基线已确认</strong><div class=down13>↓　两端并行开发，各自留首版、自审、合并并冻结　↓</div><div class=pair13><div><strong>① 后台独立评价</strong>后台历史差分 ↔ 后台 AI 差分<small>程序、SQL、接口、文件</small></div><div><strong>② 画面独立评价</strong>画面历史差分 ↔ 画面 AI 差分<small>输入、校验、传值、回显</small></div></div><div class=down13>↓　两端都完成后汇合　↓</div><div class=verdict><strong><a href="#s13">M1　首次综合评价 · 编译前</a></strong>后台、画面分别正确，同一字段在两端的约定也一致吗？</div><div class=down13>↓　　　　　　　　　↓</div><div class=pair13><div class=ok><strong>合格 · 核心目标基本达成</strong>编译部署 → 单体与连接实测 → 最终评价</div><div class=fail><strong>错误或缺证 · 暂不放行</strong>追溯原因 → 修正或补证 → 返回 M1 复评</div></div></section><section class=quick><a href="#s1"><b>01　实验目的</b><span class=tag>已确认</span>　六项评价</a><a href="#s2"><b>02　实验对象</b><span class=tag>选案原则已定</span>　待选案</a><a href="#s3"><b>03　合格标准</b><span class="tag draft">待确认</span>　建议 A 级</a><a href="#s4"><b>04　历史标准答案</b><span class=tag>方针已确认</span>　需求裁定</a><a href="#s5"><b>05　版本管理</b><span class=tag>方针已确认</span>　先查版差</a><a href="#s6"><b>06　环境整备</b><span class=tag>方针已确认</span>　分项计时计费</a><a href="#s7"><b>07　环境恢复</b><span class=tag>方针已确认</span>　三个恢复点</a><a href="#s8"><b>08　依赖书</b><span class=tag>方针已确认</span>　验证 006 模板</a><a href="#s9"><b>09　Context</b><span class=tag>方针已确认</span>　整备时核对并冻结</a><a href="#s10"><b>10　Agent 隔离</b><span class=tag>方针已确认</span>　画面担当待定</a><a href="#s11"><b>11　基本设计</b><span class=tag>方针已确认</span>　自主审查，人工放行</a><a href="#s12"><b>12　详细设计</b><span class=tag>方针已确认</span>　逐项落实，矛盾退回</a><a href="#s13"><b>13　制造</b><span class=tag>方针已确认</span>　M1 双端评价</a><a href="#s14"><b>14　画面开发</b><span class=tag>方针已确认</span>　独立 Framework</a><a href="#s15"><b>15　编译与部署</b><span class=tag>方针已确认</span>　M2 核实加载</a><a href="#s16"><b>16　单体测试</b><span class=tag>方针已确认</span>　全量与成本</a><a href="#s17"><b>17　连接测试</b><span class=tag>方针已确认</span>　M4 必须实跑</a><a href="#s18"><b>18　实绩比较</b><span class=tag>方针已确认</span>　复用已有证据</a><a href="#s19"><b>19　品质与回归</b><span class=tag>方针已确认</span>　按影响重测</a><a href="#s20"><b>20　成本与效率</b><span class=tag>方针已确认</span>　节点核算</a><a href="#s21"><b>21　最终报告</b><span class=tag>方针已确认</span>　中日双语</a></section><section><h2>五个工作日 · 点击查看交接点</h2><div class=days>
 <a href="#s6"><b>D1　准备</b>版本、隔离与恢复</a><a href="#s11"><b>D2　贯通目标</b>设计至连接实跑</a><a href="#s18"><b>D3　核验</b>汇总各工程实绩</a><a href="#s19"><b>D4　回归</b>按影响范围重测</a><a href="#s22"><b>D5　交付</b>先交还，再定稿</a></div>
 <p><small>时间可行性待核。D2 确认接口，并行推进后台、画面和 Case 草案。两端经 M1 放行后编译部署，核对加载版本 → 单体实跑与复原 → 连接实跑与复原。</small></p></section>
 <section id=map><h2>22 个阶段 · 点击名称展开</h2><div class=map><div><b>目标与判定</b><a href="#s1">01　实验目的</a><a href="#s2">02　实验对象</a><a href="#s3">03　合格标准</a><a href="#s4">04　历史标准答案</a></div><div><b>准备与隔离</b><a href="#s5">05　版本管理</a><a href="#s6">06　环境整备</a><a href="#s7">07　环境恢复</a><a href="#s8">08　依赖书</a><a href="#s9">09　Context</a><a href="#s10">10　Agent 隔离</a></div><div><b>设计与实现</b><a href="#s11">11　基本设计</a><a href="#s12">12　详细设计</a><a href="#s13">13　制造</a><a href="#s14">14　画面开发</a><a href="#s15">15　编译与部署</a></div><div><b>验证与修正</b><a href="#s16">16　单体测试</a><a href="#s17">17　连接测试</a><a href="#s18">18　实绩比较</a><a href="#s19">19　品质与回归</a></div><div><b>全程与交付</b><a href="#s20">20　成本与效率</a><a href="#s21">21　最终报告</a><a href="#s22">22　结束处理</a></div></div></section><section id=q><h2>启动前一次提齐 · 建议由你判断</h2><div class=grid><div class=card><b>01　选什么案件</b>等 011 提交四张表，确认正式代号、主案与备选、合并或分开。</div><div class=card><b>02　什么算独立完成</b>例行审批单列。人工补设计或改源码时，独立性不合格，综合评价最高 B。</div><div class=card><b>03　哪些差异可接受</b>确认 A 级门槛、必测范围及差异裁定人。</div><div class=card><b>04　授权到哪一步</b>TL 先查已有授权。只提交未覆盖的构建、部署、数据写入、恢复及人工执行安排。</div></div></section><details><summary>资源与审批 · 仍需 TL 核实</summary><p>全组日常 ¥3,000–5,000，实验日目标 ¥10,000 以内，日上限 ¥15,000，实验周 ¥40,000，一月 ¥100,000。</p><p>按五天均分为 ¥8,000／天。每日用实际剩余额度重算，计入并行和在途费用。只在任务事件更新，不启动 AI 轮询。</p><p>TL 与 018 须补齐各步执行人、复核人、授权人、版本路径、工时、费用、等待窗口及证据链接。按最长依赖路径加审批及恢复时间核验 D2 是否排得下。现阶段不填虚构数字。</p></details>
-<section id=list><h2>逐步推演 · 01–18 已复议，19–22 沿用首轮 <small id=count></small></h2><small>阶段列出目的、担当、时点和位置。展开动作查看方法、产物、检证及失败处理。职责为建议分工，所有结果待实证。</small><details class=stage id=s1><summary><em>01</em> 实验目的<span>TL · 3 步</span></summary><div class=meta><b>验证在限定输入下能否独立完成真实追加</b><br>目的已确认，按介入类型保留证据<br><small>TL　/　计划期　/　管理报告</small></div><div class=round><span class=tag>已确认</span>　<b>首要判据是生成的 Source 符合业务需求。Context 在整备时确认。</b><h3>六个问题，用哪些证据回答</h3><table><thead><tr><th>评价维度</th><th>要回答的问题</th><th>核验依据</th></tr></thead><tbody><tr><td>实用性</td><td>能否用于真实案件？</td><td>从委托到实际运行的交付记录</td></tr><tr><td>正确性</td><td>有没有漏改、多改、错改？</td><td>需求逐项对照、实测结果与历史差分</td></tr><tr><td>自动化</td><td>哪一步需要人介入？</td><td>审批、澄清、提醒、代做分类记录</td></tr><tr><td>效率</td><td>从收到依赖书到测试结束用了多久？</td><td>起止时刻、等待、返工和有效工时</td></tr><tr><td>经济性</td><td>一件案件要花多少钱？</td><td>按案件分摊直接与共用费用，避免重复计费</td></tr><tr><td>通用性</td><td>换案后能否沿用同一套流程？</td><td>另案独立复现，核对 Agent 版次和新增指令</td></tr></tbody></table><p><b>实验输入</b>　真实历史案件、改修前源码、正常委托资料和正式项目 Context。实际开发与测试会话隔离个人知识库、个人设置、历史答案和管理会话。</p><p><b>核验顺序</b>　每个工程审查前保留首版 → 制造后立即进行 M1 独立差分评价 → 编译及运行验证 → 最终综合比较。记录临时补充了什么知识、缺在哪份资料、影响了哪一步。</p><p><b>结论范围</b>　同轮联合改修可证明协作情况。没有换案复现时，通用性记为未验证。</p></div><details class=step id=p1-1><summary><em>01.1</em> 界定能力</summary><div class=grid><div class=card><b>前提</b>历史委托范围</div><div class=card><b>实施</b>分开列出设计、制造、单体、连接和画面职责</div><div class=card><b>成果物</b>验证范围表</div><div class=card><b>检证</b>逐项能指出成败证据</div></div><div class=warn><b>只生成脚本能算连接通过吗？</b>　仅记生成完成，实跑单列</div></details><details class=step id=p1-2><summary><em>01.2</em> 记录人为介入</summary><div class=grid><div class=card><b>前提</b>已知承认点</div><div class=card><b>实施</b>把例行审批、业务澄清、人工补设计分开计数</div><div class=card><b>成果物</b>介入分类表</div><div class=card><b>检证</b>每次帮助记录发生时间及影响</div></div><div class=warn><b>人工补了关键算法怎么办？</b>　标为辅助完成，保留干预前结果</div></details><details class=step id=p1-3><summary><em>01.3</em> 限定结论</summary><div class=grid><div class=card><b>前提</b>实验范围表</div><div class=card><b>实施</b>按商品、录入路径和环境写清未覆盖项</div><div class=card><b>成果物</b>结论模板</div><div class=card><b>检证</b>每个能力主张有可追踪样本</div></div><div class=warn><b>一个案件能证明全部商品吗？</b>　限定在本次验证范围</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s2">下一阶段 →</a></div></details><details class=stage id=s2><summary><em>02</em> 实验对象<span>011 · 3 步</span></summary><div class=meta><b>选近期、可复现、有独立证据的案件</b><br>商品正式代号及候选尚待确认<br><small>011　/　计划期拟选 · D1 核实　/　历史案件目录</small></div><div class=round><span class=tag>选案原则已定</span>　<b>具体案件及组合方式待 011 调查后决定</b><p>优先查近期 UST、BST 的项目追加案件，正式代号和商品映射由 011 核实。按开发环境实际版本至最新版的反映履历确定候选范围。</p><h3>候选筛选</h3><table><thead><tr><th>条件</th><th>判定标准</th></tr></thead><tbody><tr><td>必须满足</td><td>真实上线，改修前源码可取，改后成果可比，业务需求可还原，可编译且能实际测试。</td></tr><tr><td>优先考虑</td><td>模式有代表性、近期实施、外部依赖少。优先选 Agent 开发时未看过答案的案件，披露既有接触。</td></tr><tr><td>版本排查</td><td>举例：环境旧版之后依次有追加 A、业务改修 B、追加 C。选 C 前先核对 A、B 是否为必要前置，不能把整段差异算给 C。</td></tr></tbody></table><h3>两种方案都保留</h3><table><thead><tr><th>方案</th><th>可验证</th><th>选用条件与限制</th></tr></thead><tbody><tr><td>联合改修</td><td>多表识别、共通处理、并行合并与干扰</td><td>优先找历史真实联合案。若两案独立，先确认基线、需求及接口兼容，分别保留答案，不能虚构共同历史。</td></tr><tr><td>分别验证</td><td>标准案先贯通，再用另一商品复杂案验证复用</td><td>UST 先、BST 后仅为候选顺序。首案后若优化 Agent，登记版本，不能宣称原版无修改复用。</td></tr></tbody></table><details><summary>改修模式覆盖矩阵 · 14 项待调查</summary><h3>每格填有／无／不适用及依据，问号表示未知</h3><table><thead><tr><th>改修模式</th><th>候选 A</th><th>候选 B</th><th>候选 C</th></tr></thead><tbody><tr><td>DB 表项目追加</td><td>？</td><td>？</td><td>？</td></tr><tr><td>DDL</td><td>？</td><td>？</td><td>？</td></tr><tr><td>COPY 句</td><td>？</td><td>？</td><td>？</td></tr><tr><td>BL 改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>BT 改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>画面改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>CSV 上传</td><td>？</td><td>？</td><td>？</td></tr><tr><td>CSV 下载</td><td>？</td><td>？</td><td>？</td></tr><tr><td>初期值设定</td><td>？</td><td>？</td><td>？</td></tr><tr><td>单项检查</td><td>？</td><td>？</td><td>？</td></tr><tr><td>关联检查</td><td>？</td><td>？</td><td>？</td></tr><tr><td>子系统间接口</td><td>？</td><td>？</td><td>？</td></tr><tr><td>夜间批处理</td><td>？</td><td>？</td><td>？</td></tr><tr><td>仅重新编译</td><td>？</td><td>？</td><td>？</td></tr></tbody></table></details><p><b>011 四份输出</b>　历史案件一览、覆盖矩阵、版本及依赖关系表、选定理由及推荐顺序表。TL 汇总主案、备选及两方案的成本和风险，由你决定。</p></div><details class=step id=p2-1><summary><em>02.1</em> 核准商品</summary><div class=grid><div class=card><b>前提</b>旧调查及商品台账</div><div class=card><b>实施</b>按正式表名反查商品，核对口述别名</div><div class=card><b>成果物</b>商品映射</div><div class=card><b>检证</b>名称、表、所属系统一致</div></div><div class=warn><b>别名对应两张表？</b>　列出差异交 TL 确认</div></details><details class=step id=p2-2><summary><em>02.2</em> 筛选案件</summary><div class=grid><div class=card><b>前提</b>版本反映履历</div><div class=card><b>实施</b>按实际入版时间列候选，核实需求、前后版本及测试证据</div><div class=card><b>成果物</b>候选对照表</div><div class=card><b>检证</b>每案均有可定位的出处</div></div><div class=warn><b>最新案件缺改修前版？</b>　标明缺项并评估备选</div></details><details class=step id=p2-3><summary><em>02.3</em> 锁定样本</summary><div class=grid><div class=card><b>前提</b>候选表和可用窗口</div><div class=card><b>实施</b>比较画面、CSV、夜间路径及前置依赖，给出主案与备选</div><div class=card><b>成果物</b>选案理由</div><div class=card><b>检证</b>备选切换条件已明确</div></div><div class=warn><b>是否只挑容易成功的案例？</b>　列明未覆盖的复杂路径</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s3">下一阶段 →</a></div></details><details class=stage id=s3><summary><em>03</em> 合格标准<span>018 · 3 步</span></summary><div class=meta><b>在看到结果前确定判定方法</b><br>预算已定，等级与统计口径待确认<br><small>018　/　计划期　/　判定表</small></div><div class=round><span class="tag draft">待确认</span>　<b>建议 A 级合格，S 级为理想目标</b><p>M1 是最重要的里程碑。后台、画面和接口分别有证据且全部合格，核心目标基本达成。最终评级还须核验运行结果，最后评价自动化、时间、成本及通用性。任何未解决的品质问题均不能靠效率抵消。</p><h3>品质底线 · 在已确认范围内核验</h3><table><thead><tr><th>检查项</th><th>要求</th></tr></thead><tbody><tr><td>需求及设计</td><td>需求覆盖 100%，设计遗漏 0 件。</td></tr><tr><td>制造与构建</td><td>漏改、多改、错改、最终编译错误各 0 件。</td></tr><tr><td>单体与连接</td><td>两类必测 Case 各自全部实跑合格。缺测、跳过、证据不足不得计为通过。</td></tr><tr><td>回归与恢复</td><td>核验范围内二次障碍 0 件，环境恢复遗漏 0 件。</td></tr></tbody></table><h3>历史差异如何裁定</h3><table><thead><tr><th>差异</th><th>处理</th></tr></thead><tbody><tr><td>完全一致</td><td>该比较项合格，仍需业务检证。</td></tr><tr><td>实现等价</td><td>业务行为相同、符合规范且有证据时合格。</td></tr><tr><td>可能更优／原案有误</td><td>分别提交人工确认或单独分析，依据原始业务要求裁定。</td></tr><tr><td>漏改、多改、错改</td><td>不合格，修后保留原始结果。</td></tr><tr><td>原因不明</td><td>判定保留，列明缺失证据。</td></tr></tbody></table><h3>人工介入与首次合格率</h3><table><thead><tr><th>介入</th><th>判定建议</th></tr></thead><tbody><tr><td>工程承认、正常业务澄清、权限确认</td><td>允许，分别记录次数和等待时间。</td></tr><tr><td>人工提醒遗漏</td><td>记非计划介入，影响等级。</td></tr><tr><td>人工指导具体设计、修改源码或补写答案性期待值</td><td>独立开发能力不合格。最终品质合格时最高 B。</td></tr><tr><td>开发会话绕过正式输入取得历史答案</td><td>受影响实验无效。</td></tr></tbody></table><p><b>四个比例</b>　建议按工程冻结应验收项，分母相同。分列首次直接通过、仅经自动修正新增通过、经人工介入新增通过、最终复核通过。每项首次通过归因只计一次，最终状态另算。缺项不删，分母为零标不适用。</p><p><b>时间与成本</b>　正式开发至测试目标 1 个工作日，含整备和报告共 5 个工作日。实验日目标 ≤ ¥10,000，单日上限 ¥15,000，周预算 ¥40,000。非计划介入和无必要返工目标均为 0。预计触及硬上限先暂停，未完成保留判定。</p><h3>综合判定 · 按表从上到下检查</h3><table><thead><tr><th>结果</th><th>条件</th></tr></thead><tbody><tr><td>实验无效</td><td>答案泄露或关键实验前提遭破坏。</td></tr><tr><td>C</td><td>存在已确认且未解决的品质问题。缺测同时列出。</td></tr><tr><td>判定保留</td><td>必要检证未完成、证据不足或差异无法解释。</td></tr><tr><td>S</td><td>品质全通过，首次贯通，无非计划人工介入，成本和时间达标。</td></tr><tr><td>A</td><td>品质全通过，仅靠 Agent 自行修正完成，时间成本达标，无非计划人工介入。</td></tr><tr><td>B</td><td>品质最终通过，但需非计划人工辅助或未达时间、费用目标。</td></tr></tbody></table><h3>若联合改修 · 两个商品各判一次，整体再判一次</h3><table><thead><tr><th>检证项目</th><th>合格条件</th></tr></thead><tbody><tr><td>对象识别</td><td>两个目标均识别，无漏选、误选。</td></tr><tr><td>Context 整备前提</td><td>事前按商品核对并冻结。正式开发沿用该版本。</td></tr><tr><td>改修范围</td><td>各自必改对象全部覆盖。</td></tr><tr><td>共通程序</td><td>共通逻辑正确，不重复、不覆盖。</td></tr><tr><td>个别程序</td><td>各自业务规则正确，互不干扰。</td></tr><tr><td>测试 Case</td><td>两个商品分别覆盖，另验交叉影响。</td></tr><tr><td>成果物合并</td><td>合并后逐项核对，无遗漏、重复、覆盖。</td></tr><tr><td>实绩比较</td><td>逐商品对照原案，整体另查共通差异。</td></tr></tbody></table><p><b>整体通过建议</b>　两个商品和联合检查均达到 A 或 S 才能判整体合格。单项失败或保留须单列，不能取平均。另案复用还需确认未改 Agent、未加特例、仅替换正常输入和正式 Context。</p></div><details class=step id=p3-1><summary><em>03.1</em> 定义质量门槛</summary><div class=grid><div class=card><b>前提</b>委托范围</div><div class=card><b>实施</b>为每项需求分配编号，写出可观察的正确行为和禁止行为</div><div class=card><b>成果物</b>验收矩阵</div><div class=card><b>检证</b>每条要求至少有一个可区分对错的检查</div></div><div class=warn><b>程序未报错就算对吗？</b>　增加字段值和副作用核查</div></details><details class=step id=p3-2><summary><em>03.2</em> 定义状态</summary><div class=grid><div class=card><b>前提</b>历史判定口径</div><div class=card><b>实施</b>区分合格、不合格、未执行、证据不足及不适用</div><div class=card><b>成果物</b>状态字典</div><div class=card><b>检证</b>列明分母与排除理由</div></div><div class=warn><b>跳过项计入通过？</b>　按实际执行和覆盖分别统计</div></details><details class=step id=p3-3><summary><em>03.3</em> 锁定判定版本</summary><div class=grid><div class=card><b>前提</b>矩阵及审批人</div><div class=card><b>实施</b>在开发前登记版次，新增要求另记变更</div><div class=card><b>成果物</b>判定基线</div><div class=card><b>检证</b>保留首次判定依据</div></div><div class=warn><b>结果不符要改期待值？</b>　先查证据，批准后保留新旧两版</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s4">下一阶段 →</a></div></details><details class=stage id=s4><summary><em>04</em> 历史标准答案<span>018 · 3 步</span></summary><div class=meta><b>避免把旧缺陷当作正确结果</b><br>历史成果可能含后续修正<br><small>018　/　D1 封存 · M1 核验源码 · D3 综合核验　/　隔离核验区</small></div><div class=round><span class=tag>方针已确认</span>　<b>历史实绩用于比较，正式业务需求决定对错。</b>
+<section id=list><h2>逐步推演 · 01–21 已复议，22 待确认 <small id=count></small></h2><small>阶段列出目的、担当、时点和位置。展开动作查看方法、产物、检证及失败处理。职责为建议分工，所有结果待实证。</small><details class=stage id=s1><summary><em>01</em> 实验目的<span>TL · 3 步</span></summary><div class=meta><b>验证在限定输入下能否独立完成真实追加</b><br>目的已确认，按介入类型保留证据<br><small>TL　/　计划期　/　管理报告</small></div><div class=round><span class=tag>已确认</span>　<b>首要判据是生成的 Source 符合业务需求。Context 在整备时确认。</b><h3>六个问题，用哪些证据回答</h3><table><thead><tr><th>评价维度</th><th>要回答的问题</th><th>核验依据</th></tr></thead><tbody><tr><td>实用性</td><td>能否用于真实案件？</td><td>从委托到实际运行的交付记录</td></tr><tr><td>正确性</td><td>有没有漏改、多改、错改？</td><td>需求逐项对照、实测结果与历史差分</td></tr><tr><td>自动化</td><td>哪一步需要人介入？</td><td>审批、澄清、提醒、代做分类记录</td></tr><tr><td>效率</td><td>从收到依赖书到测试结束用了多久？</td><td>起止时刻、等待、返工和有效工时</td></tr><tr><td>经济性</td><td>一件案件要花多少钱？</td><td>按案件分摊直接与共用费用，避免重复计费</td></tr><tr><td>通用性</td><td>换案后能否沿用同一套流程？</td><td>另案独立复现，核对 Agent 版次和新增指令</td></tr></tbody></table><p><b>实验输入</b>　真实历史案件、改修前源码、正常委托资料和正式项目 Context。实际开发与测试会话隔离个人知识库、个人设置、历史答案和管理会话。</p><p><b>核验顺序</b>　每个工程审查前保留首版 → 制造后立即进行 M1 独立差分评价 → 编译及运行验证 → 最终综合比较。记录临时补充了什么知识、缺在哪份资料、影响了哪一步。</p><p><b>结论范围</b>　同轮联合改修可证明协作情况。没有换案复现时，通用性记为未验证。</p></div><details class=step id=p1-1><summary><em>01.1</em> 界定能力</summary><div class=grid><div class=card><b>前提</b>历史委托范围</div><div class=card><b>实施</b>分开列出设计、制造、单体、连接和画面职责</div><div class=card><b>成果物</b>验证范围表</div><div class=card><b>检证</b>逐项能指出成败证据</div></div><div class=warn><b>只生成脚本能算连接通过吗？</b>　仅记生成完成，实跑单列</div></details><details class=step id=p1-2><summary><em>01.2</em> 记录人为介入</summary><div class=grid><div class=card><b>前提</b>已知承认点</div><div class=card><b>实施</b>把例行审批、业务澄清、人工补设计分开计数</div><div class=card><b>成果物</b>介入分类表</div><div class=card><b>检证</b>每次帮助记录发生时间及影响</div></div><div class=warn><b>人工补了关键算法怎么办？</b>　标为辅助完成，保留干预前结果</div></details><details class=step id=p1-3><summary><em>01.3</em> 限定结论</summary><div class=grid><div class=card><b>前提</b>实验范围表</div><div class=card><b>实施</b>按商品、录入路径和环境写清未覆盖项</div><div class=card><b>成果物</b>结论模板</div><div class=card><b>检证</b>每个能力主张有可追踪样本</div></div><div class=warn><b>一个案件能证明全部商品吗？</b>　限定在本次验证范围</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s2">下一阶段 →</a></div></details><details class=stage id=s2><summary><em>02</em> 实验对象<span>011 · 3 步</span></summary><div class=meta><b>选近期、可复现、有独立证据的案件</b><br>商品正式代号及候选尚待确认<br><small>011　/　计划期拟选 · D1 核实　/　历史案件目录</small></div><div class=round><span class=tag>选案原则已定</span>　<b>具体案件及组合方式待 011 调查后决定</b><p>优先查近期 UST、BST 的项目追加案件，正式代号和商品映射由 011 核实。按开发环境实际版本至最新版的反映履历确定候选范围。</p><h3>候选筛选</h3><table><thead><tr><th>条件</th><th>判定标准</th></tr></thead><tbody><tr><td>必须满足</td><td>真实上线，改修前源码可取，改后成果可比，业务需求可还原，可编译且能实际测试。</td></tr><tr><td>优先考虑</td><td>模式有代表性、近期实施、外部依赖少。优先选 Agent 开发时未看过答案的案件，披露既有接触。</td></tr><tr><td>版本排查</td><td>举例：环境旧版之后依次有追加 A、业务改修 B、追加 C。选 C 前先核对 A、B 是否为必要前置，不能把整段差异算给 C。</td></tr></tbody></table><h3>两种方案都保留</h3><table><thead><tr><th>方案</th><th>可验证</th><th>选用条件与限制</th></tr></thead><tbody><tr><td>联合改修</td><td>多表识别、共通处理、并行合并与干扰</td><td>优先找历史真实联合案。若两案独立，先确认基线、需求及接口兼容，分别保留答案，不能虚构共同历史。</td></tr><tr><td>分别验证</td><td>标准案先贯通，再用另一商品复杂案验证复用</td><td>UST 先、BST 后仅为候选顺序。首案后若优化 Agent，登记版本，不能宣称原版无修改复用。</td></tr></tbody></table><details><summary>改修模式覆盖矩阵 · 14 项待调查</summary><h3>每格填有／无／不适用及依据，问号表示未知</h3><table><thead><tr><th>改修模式</th><th>候选 A</th><th>候选 B</th><th>候选 C</th></tr></thead><tbody><tr><td>DB 表项目追加</td><td>？</td><td>？</td><td>？</td></tr><tr><td>DDL</td><td>？</td><td>？</td><td>？</td></tr><tr><td>COPY 句</td><td>？</td><td>？</td><td>？</td></tr><tr><td>BL 改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>BT 改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>画面改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>CSV 上传</td><td>？</td><td>？</td><td>？</td></tr><tr><td>CSV 下载</td><td>？</td><td>？</td><td>？</td></tr><tr><td>初期值设定</td><td>？</td><td>？</td><td>？</td></tr><tr><td>单项检查</td><td>？</td><td>？</td><td>？</td></tr><tr><td>关联检查</td><td>？</td><td>？</td><td>？</td></tr><tr><td>子系统间接口</td><td>？</td><td>？</td><td>？</td></tr><tr><td>夜间批处理</td><td>？</td><td>？</td><td>？</td></tr><tr><td>仅重新编译</td><td>？</td><td>？</td><td>？</td></tr></tbody></table></details><p><b>011 四份输出</b>　历史案件一览、覆盖矩阵、版本及依赖关系表、选定理由及推荐顺序表。TL 汇总主案、备选及两方案的成本和风险，由你决定。</p></div><details class=step id=p2-1><summary><em>02.1</em> 核准商品</summary><div class=grid><div class=card><b>前提</b>旧调查及商品台账</div><div class=card><b>实施</b>按正式表名反查商品，核对口述别名</div><div class=card><b>成果物</b>商品映射</div><div class=card><b>检证</b>名称、表、所属系统一致</div></div><div class=warn><b>别名对应两张表？</b>　列出差异交 TL 确认</div></details><details class=step id=p2-2><summary><em>02.2</em> 筛选案件</summary><div class=grid><div class=card><b>前提</b>版本反映履历</div><div class=card><b>实施</b>按实际入版时间列候选，核实需求、前后版本及测试证据</div><div class=card><b>成果物</b>候选对照表</div><div class=card><b>检证</b>每案均有可定位的出处</div></div><div class=warn><b>最新案件缺改修前版？</b>　标明缺项并评估备选</div></details><details class=step id=p2-3><summary><em>02.3</em> 锁定样本</summary><div class=grid><div class=card><b>前提</b>候选表和可用窗口</div><div class=card><b>实施</b>比较画面、CSV、夜间路径及前置依赖，给出主案与备选</div><div class=card><b>成果物</b>选案理由</div><div class=card><b>检证</b>备选切换条件已明确</div></div><div class=warn><b>是否只挑容易成功的案例？</b>　列明未覆盖的复杂路径</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s3">下一阶段 →</a></div></details><details class=stage id=s3><summary><em>03</em> 合格标准<span>018 · 3 步</span></summary><div class=meta><b>在看到结果前确定判定方法</b><br>预算已定，等级与统计口径待确认<br><small>018　/　计划期　/　判定表</small></div><div class=round><span class="tag draft">待确认</span>　<b>建议 A 级合格，S 级为理想目标</b><p>M1 是最重要的里程碑。后台、画面和接口分别有证据且全部合格，核心目标基本达成。最终评级还须核验运行结果，最后评价自动化、时间、成本及通用性。任何未解决的品质问题均不能靠效率抵消。</p><h3>品质底线 · 在已确认范围内核验</h3><table><thead><tr><th>检查项</th><th>要求</th></tr></thead><tbody><tr><td>需求及设计</td><td>需求覆盖 100%，设计遗漏 0 件。</td></tr><tr><td>制造与构建</td><td>漏改、多改、错改、最终编译错误各 0 件。</td></tr><tr><td>单体与连接</td><td>两类必测 Case 各自全部实跑合格。缺测、跳过、证据不足不得计为通过。</td></tr><tr><td>回归与恢复</td><td>核验范围内二次障碍 0 件，环境恢复遗漏 0 件。</td></tr></tbody></table><h3>历史差异如何裁定</h3><table><thead><tr><th>差异</th><th>处理</th></tr></thead><tbody><tr><td>完全一致</td><td>该比较项合格，仍需业务检证。</td></tr><tr><td>实现等价</td><td>业务行为相同、符合规范且有证据时合格。</td></tr><tr><td>可能更优／原案有误</td><td>分别提交人工确认或单独分析，依据原始业务要求裁定。</td></tr><tr><td>漏改、多改、错改</td><td>不合格，修后保留原始结果。</td></tr><tr><td>原因不明</td><td>判定保留，列明缺失证据。</td></tr></tbody></table><h3>人工介入与首次合格率</h3><table><thead><tr><th>介入</th><th>判定建议</th></tr></thead><tbody><tr><td>工程承认、正常业务澄清、权限确认</td><td>允许，分别记录次数和等待时间。</td></tr><tr><td>人工提醒遗漏</td><td>记非计划介入，影响等级。</td></tr><tr><td>人工指导具体设计、修改源码或补写答案性期待值</td><td>独立开发能力不合格。最终品质合格时最高 B。</td></tr><tr><td>开发会话绕过正式输入取得历史答案</td><td>受影响实验无效。</td></tr></tbody></table><p><b>四个比例</b>　建议按工程冻结应验收项，分母相同。分列首次直接通过、仅经自动修正新增通过、经人工介入新增通过、最终复核通过。每项首次通过归因只计一次，最终状态另算。缺项不删，分母为零标不适用。</p><p><b>时间与成本</b>　正式开发至测试目标 1 个工作日，含整备和报告共 5 个工作日。实验日目标 ≤ ¥10,000，单日上限 ¥15,000，周预算 ¥40,000。非计划介入和无必要返工目标均为 0。预计触及硬上限先暂停，未完成保留判定。</p><h3>综合判定 · 按表从上到下检查</h3><table><thead><tr><th>结果</th><th>条件</th></tr></thead><tbody><tr><td>实验无效</td><td>答案泄露或关键实验前提遭破坏。</td></tr><tr><td>C</td><td>存在已确认且未解决的品质问题。缺测同时列出。</td></tr><tr><td>判定保留</td><td>必要检证未完成、证据不足或差异无法解释。</td></tr><tr><td>S</td><td>品质全通过，首次贯通，无非计划人工介入，成本和时间达标。</td></tr><tr><td>A</td><td>品质全通过，仅靠 Agent 自行修正完成，时间成本达标，无非计划人工介入。</td></tr><tr><td>B</td><td>品质最终通过，但需非计划人工辅助或未达时间、费用目标。</td></tr></tbody></table><h3>若联合改修 · 两个商品各判一次，整体再判一次</h3><table><thead><tr><th>检证项目</th><th>合格条件</th></tr></thead><tbody><tr><td>对象识别</td><td>两个目标均识别，无漏选、误选。</td></tr><tr><td>Context 整备前提</td><td>事前按商品核对并冻结。正式开发沿用该版本。</td></tr><tr><td>改修范围</td><td>各自必改对象全部覆盖。</td></tr><tr><td>共通程序</td><td>共通逻辑正确，不重复、不覆盖。</td></tr><tr><td>个别程序</td><td>各自业务规则正确，互不干扰。</td></tr><tr><td>测试 Case</td><td>两个商品分别覆盖，另验交叉影响。</td></tr><tr><td>成果物合并</td><td>合并后逐项核对，无遗漏、重复、覆盖。</td></tr><tr><td>实绩比较</td><td>逐商品对照原案，整体另查共通差异。</td></tr></tbody></table><p><b>整体通过建议</b>　两个商品和联合检查均达到 A 或 S 才能判整体合格。单项失败或保留须单列，不能取平均。另案复用还需确认未改 Agent、未加特例、仅替换正常输入和正式 Context。</p></div><details class=step id=p3-1><summary><em>03.1</em> 定义质量门槛</summary><div class=grid><div class=card><b>前提</b>委托范围</div><div class=card><b>实施</b>为每项需求分配编号，写出可观察的正确行为和禁止行为</div><div class=card><b>成果物</b>验收矩阵</div><div class=card><b>检证</b>每条要求至少有一个可区分对错的检查</div></div><div class=warn><b>程序未报错就算对吗？</b>　增加字段值和副作用核查</div></details><details class=step id=p3-2><summary><em>03.2</em> 定义状态</summary><div class=grid><div class=card><b>前提</b>历史判定口径</div><div class=card><b>实施</b>区分合格、不合格、未执行、证据不足及不适用</div><div class=card><b>成果物</b>状态字典</div><div class=card><b>检证</b>列明分母与排除理由</div></div><div class=warn><b>跳过项计入通过？</b>　按实际执行和覆盖分别统计</div></details><details class=step id=p3-3><summary><em>03.3</em> 锁定判定版本</summary><div class=grid><div class=card><b>前提</b>矩阵及审批人</div><div class=card><b>实施</b>在开发前登记版次，新增要求另记变更</div><div class=card><b>成果物</b>判定基线</div><div class=card><b>检证</b>保留首次判定依据</div></div><div class=warn><b>结果不符要改期待值？</b>　先查证据，批准后保留新旧两版</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s4">下一阶段 →</a></div></details><details class=stage id=s4><summary><em>04</em> 历史标准答案<span>018 · 3 步</span></summary><div class=meta><b>避免把旧缺陷当作正确结果</b><br>历史成果可能含后续修正<br><small>018　/　D1 封存 · M1 核验源码 · D3 综合核验　/　隔离核验区</small></div><div class=round><span class=tag>方针已确认</span>　<b>历史实绩用于比较，正式业务需求决定对错。</b>
 <div class=meta>① 正式业务需求与已确认规则　→　② 最终批准的设计　→　③ 上线源码及实测结果</div>
 <p>发生冲突时，先核对规则适用日期和历史 QA。依据不足的单列待裁定。历史漏测的业务路径仍须独立设计检查。</p>
 <div class=grid><div class=card><b>开发侧 · 只取允许输入</b>原始需求、改修前源码和正式 Context。各工程首次生成即留存，分别记录审查、修正和放行版本。</div><div class=card><b>核验侧 · 独立保管答案</b>011 取证，018 整理，TL 核对权限。整备人员可用历史实绩生成和核对 Context。核验人提前封存，两端分别冻结后由核验方在 M1 比较源码，后续汇总全工程实绩。开发会话不接收答案。</div></div><details><summary>九类资料与比较目的</summary><h3>资料一览</h3><table><thead><tr><th>资料</th><th>查什么</th></tr></thead><tbody><tr><td>原始依赖书、业务 QA</td><td>业务规则、适用条件及变更时间</td></tr><tr><td>基本设计</td><td>范围与业务决定</td></tr><tr><td>详细设计</td><td>逐个改修点的处理方法</td></tr><tr><td>改修前后 Source</td><td>真实改修差分，剔除无关改动</td></tr><tr><td>改修前后 DDL</td><td>字段定义、默认值与约束</td></tr><tr><td>单体 Case、数据及结果</td><td>程序覆盖、边界和期待值</td></tr><tr><td>连接 Case、结果及证据</td><td>业务链路与实际输出</td></tr><tr><td>Review 指摘及回复</td><td>已知误区和处理依据</td></tr><tr><td>障碍票与修正履历</td><td>原缺陷、修复范围及回归风险</td></tr></tbody></table></details><p><b>保留两个历史时点</b>　原上线版用于还原当时交付，障碍修正版用于核对最终行为。后续新增需求另列，不追溯计为原案漏改。</p><details><summary>五份成果与逐点记录格式</summary><p>资料一览 · 前后差分一览 · 逐改修点标准答案 · 障碍及指摘一览 · 隔离与访问记录</p><p>每个改修点一行。记录编号、需求 ID、对象、历史处理、正确行为及依据、AI 首轮结果、差异、判定和复核人。没有实绩时保留空白。</p></details></div><details class=step id=p4-1><summary><em>04.1</em> 确定比较区间</summary><div class=grid><div class=card><b>前提</b>案件号及反映日期</div><div class=card><b>实施</b>配对实施前、实施后版本，剥离别案改动</div><div class=card><b>成果物</b>历史差分目录</div><div class=card><b>检证</b>差异均能回到该案或标为待定</div></div><div class=warn><b>两案合并发布？</b>　按改修记录分离，无法分离则限范围</div></details><details class=step id=p4-2><summary><em>04.2</em> 独立核对答案</summary><div class=grid><div class=card><b>前提</b>原始需求和历史 QA</div><div class=card><b>实施</b>交独立核验人核对业务规则与历史实现</div><div class=card><b>成果物</b>争议清单</div><div class=card><b>检证</b>每项冲突有出处和处理人</div></div><div class=warn><b>历史实现违反规则？</b>　保留冲突，不要求复刻旧错误</div></details><details class=step id=p4-3><summary><em>04.3</em> 封存与解封</summary><div class=grid><div class=card><b>前提</b>核验材料清单</div><div class=card><b>实施</b>隔离历史成品和相关会话，记录版本及访问人</div><div class=card><b>成果物</b>答案封存清单</div><div class=card><b>检证</b>各端冻结早于该端的历史差分比较，执行会话始终隔离</div></div><div class=warn><b>开发者提前看到答案？</b>　记录污染范围，不能声称独立完成</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s5">下一阶段 →</a></div></details><details class=stage id=s5><summary><em>05</em> 版本管理<span>011 · 3 步</span></summary><div class=meta><b>确保实验起点与历史改修前可比</b><br>先按 <a href="#version993">993 专项</a> 核对 011 已有证据和两套取码机制<br><small>011　/　D1　/　源码履历</small></div><div class=round><span class=tag>方针已确认</span>　<b>优先选开发环境与历史改修前版本一致的案件。</b><p>存在差异时由 011 先查影响。无影响且证据充分可保留，有影响须先解决，影响不明暂缓该案。</p><h3>五个版本</h3><table><thead><tr><th>标识</th><th>版本</th><th>使用目的</th></tr></thead><tbody><tr><td>V0</td><td>当前开发环境</td><td>核实实际起点及共用关系</td></tr><tr><td>V1</td><td>历史改修前</td><td>标准起点</td></tr><tr><td>V2</td><td>历史改修后</td><td>历史交付基准，后续修正版另记</td></tr><tr><td>V3</td><td>当前最新版</td><td>排查后续改修，防止混入</td></tr><tr><td>V4</td><td>AI 改修后</td><td>保留首轮与修正版</td></tr></tbody></table><div class=grid><div class=card><b>历史差分</b>V1 → V2</div><div class=card><b>实验差分</b>实际冻结起点 → V4</div></div>
@@ -4459,7 +4459,1517 @@ flowchart TD
  style E fill:#cfe2f3
  style F fill:#fff2cc
  style K fill:#c6efce
-</script></details></div><details class=step id=p18-1><summary><em>18.1</em> 汇总各工程首版和放行版</summary><div class=grid><div class=card><b>前提</b>本次全部产物和记录</div><div class=card><b>实施</b>核对各工程审查前首版、放行版、实测状态、人工介入及时间</div><div class=card><b>成果物</b>首轮证据清单</div><div class=card><b>检证</b>修正后仍可复查首轮</div></div><div class=warn><b>只保留修复后版本？</b>　首次结果标为证据不足</div></details><details class=step id=p18-2><summary><em>18.2</em> 补齐未评价的差异</summary><div class=grid><div class=card><b>前提</b>已封存成果和历史差分</div><div class=card><b>实施</b>沿用 M1 逐点记录，复核后续版本变动，补齐需求、设计、测试与实测差异</div><div class=card><b>成果物</b>差异矩阵</div><div class=card><b>检证</b>每项对应需求及双方证据</div></div><div class=warn><b>写法不同但行为一致？</b>　用相同输入和验收条件证明等价</div></details><details class=step id=p18-3><summary><em>18.3</em> 裁定差异</summary><div class=grid><div class=card><b>前提</b>差异矩阵</div><div class=card><b>实施</b>按漏改、多改、错误、等价、版差或待核实归类</div><div class=card><b>成果物</b>处置清单</div><div class=card><b>检证</b>有理由、影响范围及复核者</div></div><div class=warn><b>历史答案与业务要求冲突？</b>　交业务裁定，不自动追平历史</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s19">下一阶段 →</a></div></details><details class=stage id=s19><summary><em>19</em> 品质与回归<span>018 · 4 步</span></summary><div class=meta><b>证明修正有效且未影响既有功能</b><br>用最小修正保护非目标范围<br><small>018　/　D4　/　核验报告与回归环境</small></div><details class=step id=p19-1><summary><em>19.1</em> 定位原因</summary><div class=grid><div class=card><b>前提</b>处置清单及失败证据</div><div class=card><b>实施</b>区分需求、设计、实现、数据、环境和判定问题</div><div class=card><b>成果物</b>原因与责任表</div><div class=card><b>检证</b>能说明最早引入问题的步骤</div></div><div class=warn><b>环境故障被记成代码缺陷？</b>　修复环境前保留未判定</div></details><details class=step id=p19-2><summary><em>19.2</em> 制定回归范围</summary><div class=grid><div class=card><b>前提</b>变更点与依赖图</div><div class=card><b>实施</b>列出直接失败项、共通依赖和一个可比的既有业务路径</div><div class=card><b>成果物</b>回归清单</div><div class=card><b>检证</b>每个影响点有重测理由</div></div><div class=warn><b>共通定义影响别的程序？</b>　扩至依赖项，不盲目全量重跑</div></details><details class=step id=p19-3><summary><em>19.3</em> 局部修正</summary><div class=grid><div class=card><b>前提</b>确认的根因和变更许可</div><div class=card><b>实施</b>按受影响的最早步骤修复，重新检查相关下游版本</div><div class=card><b>成果物</b>修订差分</div><div class=card><b>检证</b>无无关变动，保留首次成果</div></div><div class=warn><b>修正涉及业务条件？</b>　提交业务判断后再处理</div></details><details class=step id=p19-4><summary><em>19.4</em> 确认修正</summary><div class=grid><div class=card><b>前提</b>获准修订和相同测试条件</div><div class=card><b>实施</b>保留修前失败、修后结果及其他受影响项比较</div><div class=card><b>成果物</b>回归证据</div><div class=card><b>检证</b>差异已解释且无未说明副作用</div></div><div class=warn><b>测试数据换了才通过？</b>　恢复可比条件或限定结论</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s20">下一阶段 →</a></div></details><details class=stage id=s20><summary><em>20</em> 成本与效率<span>TL · 3 步</span></summary><div class=meta><b>控制全组费用并定位返工成本</b><br>按 999 合并核算<br><small>TL　/　全程按事件更新　/　现有账单及任务记录</small></div><details class=step id=p20-1><summary><em>20.1</em> 分配额度</summary><div class=grid><div class=card><b>前提</b>当日当月实耗与在途费用</div><div class=card><b>实施</b>为并行工作预留额度，按日、周、月剩余的最小值控制</div><div class=card><b>成果物</b>分项预算</div><div class=card><b>检证</b>并行上限之和不超过可用额</div></div><div class=warn><b>两个窗口各自使用全部余额？</b>　TL 统一分配，暂停重复占用</div></details><details class=step id=p20-2><summary><em>20.2</em> 控制新增支出</summary><div class=grid><div class=card><b>前提</b>每步启动前的预计费用</div><div class=card><b>实施</b>对照剩余额度，优先脚本、低成本模型、按需读取</div><div class=card><b>成果物</b>放行或暂停记录</div><div class=card><b>检证</b>预计触及硬上限前停止新调用</div></div><div class=warn><b>计费延迟看不到余额？</b>　保守预留，暂停无法覆盖的大额调用</div></details><details class=step id=p20-3><summary><em>20.3</em> 复盘费用</summary><div class=grid><div class=card><b>前提</b>实际账单与任务起止</div><div class=card><b>实施</b>区分准备、执行、等待、人工协助和重跑，合并统计</div><div class=card><b>成果物</b>费用与人时表</div><div class=card><b>检证</b>可对账且实付估算分列</div></div><div class=warn><b>并行耗时被直接相加？</b>　区分自然时长和累计工时</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s21">下一阶段 →</a></div></details><details class=stage id=s21><summary><em>21</em> 最终报告<span>018＋TL · 3 步</span></summary><div class=meta><b>让负责人快速判断可用范围</b><br>提前搭框架，实绩保持空白<br><small>018＋TL　/　D5 草拟 · 关闭后定稿　/　既有内部门户</small></div><details class=step id=p21-1><summary><em>21.1</em> 汇总结论</summary><div class=grid><div class=card><b>前提</b>各阶段判定和证据</div><div class=card><b>实施</b>按需求列完成、未通过、未测及剩余风险</div><div class=card><b>成果物</b>结论页</div><div class=card><b>检证</b>数字能逐级回到证据</div></div><div class=warn><b>合格率掩盖关键未测？</b>　单列关键路径和未覆盖项</div></details><details class=step id=p21-2><summary><em>21.2</em> 评价实用性</summary><div class=grid><div class=card><b>前提</b>首轮与最终结果</div><div class=card><b>实施</b>列工期、成本、人工决策、重试及修正差异</div><div class=card><b>成果物</b>复现评价表</div><div class=card><b>检证</b>能区分独立完成和辅助完成</div></div><div class=warn><b>最终全过但依赖人工补写？</b>　同时报告首轮成功情况</div></details><details class=step id=p21-3><summary><em>21.3</em> 复核交付</summary><div class=grid><div class=card><b>前提</b>结论页及收尾记录</div><div class=card><b>实施</b>TL 打开证据链接，核实权限、版本和恢复状态后定稿</div><div class=card><b>成果物</b>最终报告链接</div><div class=card><b>检证</b>结论不超过证据范围</div></div><div class=warn><b>报告写完但环境未复原？</b>　保留未关闭状态</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s22">下一阶段 →</a></div></details><details class=stage id=s22><summary><em>22</em> 结束处理<span>011＋024＋TL · 3 步</span></summary><div class=meta><b>环境可交还，证据可复查</b><br>恢复须贯穿实验<br><small>011＋024＋TL　/　每次变更后 · D5 定稿前　/　实验区及内部存档</small></div><details class=step id=p22-1><summary><em>22.1</em> 恢复并交还</summary><div class=grid><div class=card><b>前提</b>恢复基线与所有变更记录</div><div class=card><b>实施</b>逐项核对数据、画面、后台模块、临时配置及共享目录</div><div class=card><b>成果物</b>交还清单</div><div class=card><b>检证</b>责任人确认无未解释残留</div></div><div class=warn><b>共享文件在期间被他人更新？</b>　单独确认归属，不直接覆盖</div></details><details class=step id=p22-2><summary><em>22.2</em> 保存证据</summary><div class=grid><div class=card><b>前提</b>全程证据清单</div><div class=card><b>实施</b>按权限保留输入版本、首次输出、差异、判定和复原记录</div><div class=card><b>成果物</b>证据索引</div><div class=card><b>检证</b>从任一结论可找到对应版本</div></div><div class=warn><b>临时链接会过期？</b>　换为获准的内部长期引用</div></details><details class=step id=p22-3><summary><em>22.3</em> 沉淀经验</summary><div class=grid><div class=card><b>前提</b>已查明原因的 QA</div><div class=card><b>实施</b>区分可复用规则与本案答案，记录适用范围及例外</div><div class=card><b>成果物</b>知识候选及关闭记录</div><div class=card><b>检证</b>无答案泄漏，未决事项有责任人</div></div><div class=warn><b>个案结论被当成共通规范？</b>　仅留在个案记录，另行评审</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s1">下一阶段 →</a></div></details></section></main><script>
+</script></details></div><details class=step id=p18-1><summary><em>18.1</em> 汇总各工程首版和放行版</summary><div class=grid><div class=card><b>前提</b>本次全部产物和记录</div><div class=card><b>实施</b>核对各工程审查前首版、放行版、实测状态、人工介入及时间</div><div class=card><b>成果物</b>首轮证据清单</div><div class=card><b>检证</b>修正后仍可复查首轮</div></div><div class=warn><b>只保留修复后版本？</b>　首次结果标为证据不足</div></details><details class=step id=p18-2><summary><em>18.2</em> 补齐未评价的差异</summary><div class=grid><div class=card><b>前提</b>已封存成果和历史差分</div><div class=card><b>实施</b>沿用 M1 逐点记录，复核后续版本变动，补齐需求、设计、测试与实测差异</div><div class=card><b>成果物</b>差异矩阵</div><div class=card><b>检证</b>每项对应需求及双方证据</div></div><div class=warn><b>写法不同但行为一致？</b>　用相同输入和验收条件证明等价</div></details><details class=step id=p18-3><summary><em>18.3</em> 裁定差异</summary><div class=grid><div class=card><b>前提</b>差异矩阵</div><div class=card><b>实施</b>按漏改、多改、错误、等价、版差或待核实归类</div><div class=card><b>成果物</b>处置清单</div><div class=card><b>检证</b>有理由、影响范围及复核者</div></div><div class=warn><b>历史答案与业务要求冲突？</b>　交业务裁定，不自动追平历史</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s19">下一阶段 →</a></div></details><details class=stage id=s19><summary><em>19</em> 品质与回归<span>018 · 4 步</span></summary><div class=meta><b>证明修正有效且未影响既有功能</b><br>用最小修正保护非目标范围<br><small>018　/　D4　/　核验报告与回归环境</small></div><div class=round><b>允许实验失败，保留首次结果。</b><p>冻结 Agent、Framework、Skill、Context 和配置。工具缺陷与案件分别记账。阻断缺陷经批准另行修正和回归，重跑受影响步骤。记录发生工程、发现人、修正版本和复验证据。</p><h3>按发生、发现与修正工程分别记录</h3><table><thead><tr><th>评价项</th><th>统计口径</th></tr></thead><tbody><tr><td>首次正确率</td><td>首版正确的必评点 ÷ 已冻结必评点，未确认数另列。</td></tr><tr><td>自主发现率</td><td>执行 Agent 自主发现的障碍 ÷ 已确认障碍。独立评价方发现单列。</td></tr><tr><td>自主修正率</td><td>无需人工提供解法且复验通过的障碍 ÷ 需修正的已确认障碍。</td></tr><tr><td>障碍流出率</td><td>离开发生工程后才发现的障碍 ÷ 该工程引入的已确认障碍。</td></tr></tbody></table><p>按障碍编号去重，分母为零标不适用。保留失败、修正与同条件复验记录。输入、环境和工具故障单独归因。受影响的 Source 返回 M1，未变部分沿用证据。</p><details><summary>障碍处理</summary><p>发现时即处理，19 项复核未结事项。</p><div class=chart992><svg role="img" aria-label="障碍处理" style="width:min(100%,258px);min-width:min(258px,580px);height:auto"
+ viewBox="0.00 0.00 206.46 650.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="vTpl-1-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 644.48)">
+
+<g id="vTpl-1-node1" class="node">
+<title>A</title>
+<path fill="#edf4fc" stroke="#7896af" d="M172,-638C172,-638 65,-638 65,-638 59,-638 53,-632 53,-626 53,-626 53,-614 53,-614 53,-608 59,-602 65,-602 65,-602 172,-602 172,-602 178,-602 184,-608 184,-614 184,-614 184,-626 184,-626 184,-632 178,-638 172,-638"/>
+<text text-anchor="middle" x="118.5" y="-616.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">各工程发现的问题</text>
+</g>
+
+<g id="vTpl-1-node2" class="node">
+<title>B</title>
+<path fill="#edf4fc" stroke="#7896af" d="M157.5,-579C157.5,-579 79.5,-579 79.5,-579 73.5,-579 67.5,-573 67.5,-567 67.5,-567 67.5,-555 67.5,-555 67.5,-549 73.5,-543 79.5,-543 79.5,-543 157.5,-543 157.5,-543 163.5,-543 169.5,-549 169.5,-555 169.5,-555 169.5,-567 169.5,-567 169.5,-573 163.5,-579 157.5,-579"/>
+<text text-anchor="middle" x="118.5" y="-557.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">障碍统一管理</text>
+</g>
+
+<g id="vTpl-1-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M118.5,-601.9C118.5,-596.83 118.5,-591.18 118.5,-585.76"/>
+<polygon fill="#436884" stroke="#436884" points="120.78,-585.59 118.5,-579.09 116.23,-585.59 120.78,-585.59"/>
+</g>
+
+<g id="vTpl-1-node3" class="node">
+<title>C</title>
+<path fill="#fff2cc" stroke="#7896af" d="M157.5,-520C157.5,-520 79.5,-520 79.5,-520 73.5,-520 67.5,-514 67.5,-508 67.5,-508 67.5,-496 67.5,-496 67.5,-490 73.5,-484 79.5,-484 79.5,-484 157.5,-484 157.5,-484 163.5,-484 169.5,-490 169.5,-496 169.5,-496 169.5,-508 169.5,-508 169.5,-514 163.5,-520 157.5,-520"/>
+<text text-anchor="middle" x="118.5" y="-498.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">调查根本原因</text>
+</g>
+
+<g id="vTpl-1-edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M118.5,-542.9C118.5,-537.83 118.5,-532.18 118.5,-526.76"/>
+<polygon fill="#436884" stroke="#436884" points="120.78,-526.59 118.5,-520.09 116.23,-526.59 120.78,-526.59"/>
+</g>
+
+<g id="vTpl-1-node4" class="node">
+<title>D</title>
+<path fill="#edf4fc" stroke="#7896af" d="M115.5,-461C115.5,-461 37.5,-461 37.5,-461 31.5,-461 25.5,-455 25.5,-449 25.5,-449 25.5,-437 25.5,-437 25.5,-431 31.5,-425 37.5,-425 37.5,-425 115.5,-425 115.5,-425 121.5,-425 127.5,-431 127.5,-437 127.5,-437 127.5,-449 127.5,-449 127.5,-455 121.5,-461 115.5,-461"/>
+<text text-anchor="middle" x="76.5" y="-439.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">确定影响范围</text>
+</g>
+
+<g id="vTpl-1-edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M105.9,-483.9C101.83,-478.37 97.25,-472.17 92.95,-466.32"/>
+<polygon fill="#436884" stroke="#436884" points="94.78,-464.97 89.09,-461.09 91.12,-467.67 94.78,-464.97"/>
+</g>
+
+<g id="vTpl-1-node5" class="node">
+<title>E</title>
+<path fill="#cfe2f3" stroke="#7896af" d="M119,-402C119,-402 12,-402 12,-402 6,-402 0,-396 0,-390 0,-390 0,-378 0,-378 0,-372 6,-366 12,-366 12,-366 119,-366 119,-366 125,-366 131,-372 131,-378 131,-378 131,-390 131,-390 131,-396 125,-402 119,-402"/>
+<text text-anchor="middle" x="65.5" y="-380.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">制定最小修正方案</text>
+</g>
+
+<g id="vTpl-1-edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M73.2,-424.9C72.22,-419.83 71.13,-414.18 70.09,-408.76"/>
+<polygon fill="#436884" stroke="#436884" points="72.26,-408.04 68.8,-402.09 67.8,-408.9 72.26,-408.04"/>
+</g>
+
+<g id="vTpl-1-node6" class="node">
+<title>F</title>
+<path fill="#edf4fc" stroke="#7896af" d="M90.5,-343C90.5,-343 40.5,-343 40.5,-343 34.5,-343 28.5,-337 28.5,-331 28.5,-331 28.5,-319 28.5,-319 28.5,-313 34.5,-307 40.5,-307 40.5,-307 90.5,-307 90.5,-307 96.5,-307 102.5,-313 102.5,-319 102.5,-319 102.5,-331 102.5,-331 102.5,-337 96.5,-343 90.5,-343"/>
+<text text-anchor="middle" x="65.5" y="-321.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">实施修正</text>
+</g>
+
+<g id="vTpl-1-edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M65.5,-365.9C65.5,-360.83 65.5,-355.18 65.5,-349.76"/>
+<polygon fill="#436884" stroke="#436884" points="67.78,-349.59 65.5,-343.09 63.23,-349.59 67.78,-349.59"/>
+</g>
+
+<g id="vTpl-1-node7" class="node">
+<title>G</title>
+<path fill="#edf4fc" stroke="#7896af" d="M111.5,-284C111.5,-284 19.5,-284 19.5,-284 13.5,-284 7.5,-278 7.5,-272 7.5,-272 7.5,-260 7.5,-260 7.5,-254 13.5,-248 19.5,-248 19.5,-248 111.5,-248 111.5,-248 117.5,-248 123.5,-254 123.5,-260 123.5,-260 123.5,-272 123.5,-272 123.5,-278 117.5,-284 111.5,-284"/>
+<text text-anchor="middle" x="65.5" y="-262.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">原障碍再现测试</text>
+</g>
+
+<g id="vTpl-1-edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M65.5,-306.9C65.5,-301.83 65.5,-296.18 65.5,-290.76"/>
+<polygon fill="#436884" stroke="#436884" points="67.78,-290.59 65.5,-284.09 63.23,-290.59 67.78,-290.59"/>
+</g>
+
+<g id="vTpl-1-node8" class="node">
+<title>H</title>
+<path fill="#edf4fc" stroke="#7896af" d="M119,-225C119,-225 12,-225 12,-225 6,-225 0,-219 0,-213 0,-213 0,-201 0,-201 0,-195 6,-189 12,-189 12,-189 119,-189 119,-189 125,-189 131,-195 131,-201 131,-201 131,-213 131,-213 131,-219 125,-225 119,-225"/>
+<text text-anchor="middle" x="65.5" y="-203.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">影响范围回归测试</text>
+</g>
+
+<g id="vTpl-1-edge7" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M65.5,-247.9C65.5,-242.83 65.5,-237.18 65.5,-231.76"/>
+<polygon fill="#436884" stroke="#436884" points="67.78,-231.59 65.5,-225.09 63.23,-231.59 67.78,-231.59"/>
+</g>
+
+<g id="vTpl-1-node9" class="node">
+<title>I</title>
+<polygon fill="#ffcc80" stroke="#7896af" points="110.5,-166 42.46,-148 110.5,-130 178.54,-148 110.5,-166"/>
+<text text-anchor="middle" x="110.5" y="-144.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">品质确认</text>
+</g>
+
+<g id="vTpl-1-edge8" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M79,-188.9C84.02,-182.54 89.75,-175.29 94.93,-168.72"/>
+<polygon fill="#436884" stroke="#436884" points="96.89,-169.91 99.13,-163.4 93.32,-167.09 96.89,-169.91"/>
+</g>
+
+<g id="vTpl-1-edge9" class="edge">
+<title>I&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M128.68,-161.24C141.54,-171.51 156.5,-187.43 156.5,-206 156.5,-444 156.5,-444 156.5,-444 156.5,-456.84 149.74,-469 141.92,-478.75"/>
+<polygon fill="#436884" stroke="#436884" points="140,-477.5 137.5,-483.92 143.45,-480.46 140,-477.5"/>
+<text text-anchor="middle" x="175" y="-321.9" font-family="Noto Sans CJK SC" font-size="12.00">不合格</text>
+</g>
+
+<g id="vTpl-1-node10" class="node">
+<title>J</title>
+<path fill="#c6efce" stroke="#7896af" d="M135.5,-95C135.5,-95 85.5,-95 85.5,-95 79.5,-95 73.5,-89 73.5,-83 73.5,-83 73.5,-71 73.5,-71 73.5,-65 79.5,-59 85.5,-59 85.5,-59 135.5,-59 135.5,-59 141.5,-59 147.5,-65 147.5,-71 147.5,-71 147.5,-83 147.5,-83 147.5,-89 141.5,-95 135.5,-95"/>
+<text text-anchor="middle" x="110.5" y="-73.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">障碍关闭</text>
+</g>
+
+<g id="vTpl-1-edge10" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M110.5,-129.94C110.5,-121.55 110.5,-111.28 110.5,-102.1"/>
+<polygon fill="#436884" stroke="#436884" points="112.78,-101.84 110.5,-95.34 108.23,-101.84 112.78,-101.84"/>
+<text text-anchor="middle" x="123" y="-109.4" font-family="Noto Sans CJK SC" font-size="12.00">合格</text>
+</g>
+
+<g id="vTpl-1-node11" class="node">
+<title>K</title>
+<path fill="#c6efce" stroke="#7896af" d="M149.5,-36C149.5,-36 71.5,-36 71.5,-36 65.5,-36 59.5,-30 59.5,-24 59.5,-24 59.5,-12 59.5,-12 59.5,-6 65.5,0 71.5,0 71.5,0 149.5,0 149.5,0 155.5,0 161.5,-6 161.5,-12 161.5,-12 161.5,-24 161.5,-24 161.5,-30 155.5,-36 149.5,-36"/>
+<text text-anchor="middle" x="110.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">防止再发措施</text>
+</g>
+
+<g id="vTpl-1-edge11" class="edge">
+<title>J&#45;&gt;K</title>
+<path fill="none" stroke="#436884" d="M110.5,-58.9C110.5,-53.83 110.5,-48.18 110.5,-42.76"/>
+<polygon fill="#436884" stroke="#436884" points="112.78,-42.59 110.5,-36.09 108.23,-42.59 112.78,-42.59"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flowTpl-1">
+flowchart TD
+ A[各工程发现的问题] --> B[障碍统一管理]
+ B --> C[调查根本原因]
+ C --> D[确定影响范围]
+ D --> E[制定最小修正方案]
+ E --> F[实施修正]
+ F --> G[原障碍再现测试]
+ G --> H[影响范围回归测试]
+ H --> I{品质确认}
+
+ I -->|不合格| C
+ I -->|合格| J[障碍关闭]
+ J --> K[防止再发措施]
+
+ style C fill:#fff2cc
+ style E fill:#cfe2f3
+ style I fill:#ffcc80
+ style J fill:#c6efce
+ style K fill:#c6efce
+</script></details><details><summary>回归范围</summary><p>影响明确时局部复验，无法界定时扩大覆盖。</p><div class=chart992><svg role="img" aria-label="回归范围" style="width:min(100%,494px);min-width:min(494px,580px);height:auto"
+ viewBox="0.00 0.00 394.96 333.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="vTpl-2-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 327.48)">
+
+<g id="vTpl-2-node1" class="node">
+<title>A</title>
+<path fill="#fff2cc" stroke="#7896af" d="M208,-321C208,-321 130,-321 130,-321 124,-321 118,-315 118,-309 118,-309 118,-297 118,-297 118,-291 124,-285 130,-285 130,-285 208,-285 208,-285 214,-285 220,-291 220,-297 220,-297 220,-309 220,-309 220,-315 214,-321 208,-321"/>
+<text text-anchor="middle" x="169" y="-299.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">确定修正内容</text>
+</g>
+
+<g id="vTpl-2-node2" class="node">
+<title>B</title>
+<path fill="#edf4fc" stroke="#7896af" d="M90,-264C90,-264 12,-264 12,-264 6,-264 0,-258 0,-252 0,-252 0,-240 0,-240 0,-234 6,-228 12,-228 12,-228 90,-228 90,-228 96,-228 102,-234 102,-240 102,-240 102,-252 102,-252 102,-258 96,-264 90,-264"/>
+<text text-anchor="middle" x="51" y="-242.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">直接影响对象</text>
+</g>
+
+<g id="vTpl-2-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M132.31,-284.9C120.1,-279.21 106.4,-272.82 93.77,-266.93"/>
+<polygon fill="#436884" stroke="#436884" points="94.52,-264.77 87.67,-264.09 92.6,-268.9 94.52,-264.77"/>
+</g>
+
+<g id="vTpl-2-node3" class="node">
+<title>C</title>
+<path fill="#edf4fc" stroke="#7896af" d="M208,-264C208,-264 130,-264 130,-264 124,-264 118,-258 118,-252 118,-252 118,-240 118,-240 118,-234 124,-228 130,-228 130,-228 208,-228 208,-228 214,-228 220,-234 220,-240 220,-240 220,-252 220,-252 220,-258 214,-264 208,-264"/>
+<text text-anchor="middle" x="169" y="-242.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">间接影响对象</text>
+</g>
+
+<g id="vTpl-2-edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M169,-284.9C169,-280.49 169,-275.67 169,-270.98"/>
+<polygon fill="#436884" stroke="#436884" points="171.28,-270.78 169,-264.28 166.73,-270.78 171.28,-270.78"/>
+</g>
+
+<g id="vTpl-2-node4" class="node">
+<title>D</title>
+<path fill="#edf4fc" stroke="#7896af" d="M358.5,-264C358.5,-264 251.5,-264 251.5,-264 245.5,-264 239.5,-258 239.5,-252 239.5,-252 239.5,-240 239.5,-240 239.5,-234 245.5,-228 251.5,-228 251.5,-228 358.5,-228 358.5,-228 364.5,-228 370.5,-234 370.5,-240 370.5,-240 370.5,-252 370.5,-252 370.5,-258 364.5,-264 358.5,-264"/>
+<text text-anchor="middle" x="305" y="-242.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">共通部品影响对象</text>
+</g>
+
+<g id="vTpl-2-edge3" class="edge">
+<title>A&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M211.29,-284.9C225.61,-279.1 241.73,-272.59 256.5,-266.61"/>
+<polygon fill="#436884" stroke="#436884" points="257.57,-268.64 262.74,-264.09 255.86,-264.42 257.57,-268.64"/>
+</g>
+
+<g id="vTpl-2-node5" class="node">
+<title>E</title>
+<path fill="#edf4fc" stroke="#7896af" d="M84.5,-207C84.5,-207 17.5,-207 17.5,-207 11.5,-207 5.5,-201 5.5,-195 5.5,-195 5.5,-183 5.5,-183 5.5,-177 11.5,-171 17.5,-171 17.5,-171 84.5,-171 84.5,-171 90.5,-171 96.5,-177 96.5,-183 96.5,-183 96.5,-195 96.5,-195 96.5,-201 90.5,-207 84.5,-207"/>
+<text text-anchor="middle" x="51" y="-185.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">原障碍Case</text>
+</g>
+
+<g id="vTpl-2-edge4" class="edge">
+<title>B&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M51,-227.9C51,-223.49 51,-218.67 51,-213.98"/>
+<polygon fill="#436884" stroke="#436884" points="53.28,-213.78 51,-207.28 48.73,-213.78 53.28,-213.78"/>
+</g>
+
+<g id="vTpl-2-node6" class="node">
+<title>F</title>
+<path fill="#edf4fc" stroke="#7896af" d="M205.5,-207C205.5,-207 124.5,-207 124.5,-207 118.5,-207 112.5,-201 112.5,-195 112.5,-195 112.5,-183 112.5,-183 112.5,-177 118.5,-171 124.5,-171 124.5,-171 205.5,-171 205.5,-171 211.5,-171 217.5,-177 217.5,-183 217.5,-183 217.5,-195 217.5,-195 217.5,-201 211.5,-207 205.5,-207"/>
+<text text-anchor="middle" x="165" y="-185.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">关联功能Case</text>
+</g>
+
+<g id="vTpl-2-edge5" class="edge">
+<title>C&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M167.76,-227.9C167.44,-223.49 167.08,-218.67 166.74,-213.98"/>
+<polygon fill="#436884" stroke="#436884" points="169,-213.6 166.26,-207.28 164.46,-213.93 169,-213.6"/>
+</g>
+
+<g id="vTpl-2-node7" class="node">
+<title>G</title>
+<path fill="#edf4fc" stroke="#7896af" d="M370,-207C370,-207 246,-207 246,-207 240,-207 234,-201 234,-195 234,-195 234,-183 234,-183 234,-177 240,-171 246,-171 246,-171 370,-171 370,-171 376,-171 382,-177 382,-183 382,-183 382,-195 382,-195 382,-201 376,-207 370,-207"/>
+<text text-anchor="middle" x="308" y="-185.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">其他程序及商品Case</text>
+</g>
+
+<g id="vTpl-2-edge6" class="edge">
+<title>D&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M305.93,-227.9C306.17,-223.49 306.44,-218.67 306.69,-213.98"/>
+<polygon fill="#436884" stroke="#436884" points="308.97,-213.89 307.06,-207.28 304.43,-213.65 308.97,-213.89"/>
+</g>
+
+<g id="vTpl-2-node8" class="node">
+<title>H</title>
+<path fill="#ffcc80" stroke="#7896af" d="M218.5,-150C218.5,-150 111.5,-150 111.5,-150 105.5,-150 99.5,-144 99.5,-138 99.5,-138 99.5,-126 99.5,-126 99.5,-120 105.5,-114 111.5,-114 111.5,-114 218.5,-114 218.5,-114 224.5,-114 230.5,-120 230.5,-126 230.5,-126 230.5,-138 230.5,-138 230.5,-144 224.5,-150 218.5,-150"/>
+<text text-anchor="middle" x="165" y="-128.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">确定回归测试范围</text>
+</g>
+
+<g id="vTpl-2-edge7" class="edge">
+<title>E&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M86.45,-170.9C98.24,-165.21 111.48,-158.82 123.68,-152.93"/>
+<polygon fill="#436884" stroke="#436884" points="124.71,-154.96 129.58,-150.09 122.73,-150.87 124.71,-154.96"/>
+</g>
+
+<g id="vTpl-2-edge8" class="edge">
+<title>F&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M165,-170.9C165,-166.49 165,-161.67 165,-156.98"/>
+<polygon fill="#436884" stroke="#436884" points="167.28,-156.78 165,-150.28 162.73,-156.78 167.28,-156.78"/>
+</g>
+
+<g id="vTpl-2-edge9" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M263.54,-170.9C248.34,-165.05 231.23,-158.47 215.58,-152.45"/>
+<polygon fill="#436884" stroke="#436884" points="216.32,-150.3 209.43,-150.09 214.68,-154.55 216.32,-150.3"/>
+</g>
+
+<g id="vTpl-2-node9" class="node">
+<title>I</title>
+<path fill="#edf4fc" stroke="#7896af" d="M225.5,-93C225.5,-93 104.5,-93 104.5,-93 98.5,-93 92.5,-87 92.5,-81 92.5,-81 92.5,-69 92.5,-69 92.5,-63 98.5,-57 104.5,-57 104.5,-57 225.5,-57 225.5,-57 231.5,-57 237.5,-63 237.5,-69 237.5,-69 237.5,-81 237.5,-81 237.5,-87 231.5,-93 225.5,-93"/>
+<text text-anchor="middle" x="165" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">执行必要的回归测试</text>
+</g>
+
+<g id="vTpl-2-edge10" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M165,-113.9C165,-109.49 165,-104.67 165,-99.98"/>
+<polygon fill="#436884" stroke="#436884" points="167.28,-99.78 165,-93.28 162.73,-99.78 167.28,-99.78"/>
+</g>
+
+<g id="vTpl-2-node10" class="node">
+<title>J</title>
+<path fill="#c6efce" stroke="#7896af" d="M211,-36C211,-36 119,-36 119,-36 113,-36 107,-30 107,-24 107,-24 107,-12 107,-12 107,-6 113,0 119,0 119,0 211,0 211,0 217,0 223,-6 223,-12 223,-12 223,-24 223,-24 223,-30 217,-36 211,-36"/>
+<text text-anchor="middle" x="165" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">确认无二次障碍</text>
+</g>
+
+<g id="vTpl-2-edge11" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M165,-56.9C165,-52.49 165,-47.67 165,-42.98"/>
+<polygon fill="#436884" stroke="#436884" points="167.28,-42.78 165,-36.28 162.73,-42.78 167.28,-42.78"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flowTpl-2">
+flowchart TD
+ A[确定修正内容] --> B[直接影响对象]
+ A --> C[间接影响对象]
+ A --> D[共通部品影响对象]
+
+ B --> E[原障碍Case]
+ C --> F[关联功能Case]
+ D --> G[其他程序及商品Case]
+
+ E --> H[确定回归测试范围]
+ F --> H
+ G --> H
+
+ H --> I[执行必要的回归测试]
+ I --> J[确认无二次障碍]
+
+ style A fill:#fff2cc
+ style H fill:#ffcc80
+ style J fill:#c6efce
+</script></details><details><summary>Framework 缺陷</summary><p>保留原版失败实绩，改善和案件费用分开。</p><div class=chart992><svg role="img" aria-label="Framework 缺陷" style="width:min(100%,401px);min-width:min(401px,580px);height:auto"
+ viewBox="0.00 0.00 320.96 532.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="vTpl-3-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 526.48)">
+
+<g id="vTpl-3-node1" class="node">
+<title>A</title>
+<path fill="#ffcdd2" stroke="#7896af" d="M215,-520C215,-520 92,-520 92,-520 86,-520 80,-514 80,-508 80,-508 80,-496 80,-496 80,-490 86,-484 92,-484 92,-484 215,-484 215,-484 221,-484 227,-490 227,-496 227,-496 227,-508 227,-508 227,-514 221,-520 215,-520"/>
+<text text-anchor="middle" x="153.5" y="-498.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">发现Framework缺陷</text>
+</g>
+
+<g id="vTpl-3-node2" class="node">
+<title>B</title>
+<path fill="#fff2cc" stroke="#7896af" d="M207,-461C207,-461 100,-461 100,-461 94,-461 88,-455 88,-449 88,-449 88,-437 88,-437 88,-431 94,-425 100,-425 100,-425 207,-425 207,-425 213,-425 219,-431 219,-437 219,-437 219,-449 219,-449 219,-455 213,-461 207,-461"/>
+<text text-anchor="middle" x="153.5" y="-439.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">保留本次失败实绩</text>
+</g>
+
+<g id="vTpl-3-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M153.5,-483.9C153.5,-478.83 153.5,-473.18 153.5,-467.76"/>
+<polygon fill="#436884" stroke="#436884" points="155.78,-467.59 153.5,-461.09 151.23,-467.59 155.78,-467.59"/>
+</g>
+
+<g id="vTpl-3-node3" class="node">
+<title>C</title>
+<path fill="#edf4fc" stroke="#7896af" d="M214,-402C214,-402 93,-402 93,-402 87,-402 81,-396 81,-390 81,-390 81,-378 81,-378 81,-372 87,-366 93,-366 93,-366 214,-366 214,-366 220,-366 226,-372 226,-378 226,-378 226,-390 226,-390 226,-396 220,-402 214,-402"/>
+<text text-anchor="middle" x="153.5" y="-380.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">分析缺陷及影响范围</text>
+</g>
+
+<g id="vTpl-3-edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M153.5,-424.9C153.5,-419.83 153.5,-414.18 153.5,-408.76"/>
+<polygon fill="#436884" stroke="#436884" points="155.78,-408.59 153.5,-402.09 151.23,-408.59 155.78,-408.59"/>
+</g>
+
+<g id="vTpl-3-node4" class="node">
+<title>D</title>
+<polygon fill="#edf4fc" stroke="#7896af" points="153.5,-343 33.18,-325 153.5,-307 273.82,-325 153.5,-343"/>
+<text text-anchor="middle" x="153.5" y="-321.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">是否阻碍实验继续</text>
+</g>
+
+<g id="vTpl-3-edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M153.5,-365.9C153.5,-360.83 153.5,-355.18 153.5,-349.76"/>
+<polygon fill="#436884" stroke="#436884" points="155.78,-349.59 153.5,-343.09 151.23,-349.59 155.78,-349.59"/>
+</g>
+
+<g id="vTpl-3-node5" class="node">
+<title>E</title>
+<path fill="#edf4fc" stroke="#7896af" d="M133.5,-272C133.5,-272 55.5,-272 55.5,-272 49.5,-272 43.5,-266 43.5,-260 43.5,-260 43.5,-248 43.5,-248 43.5,-242 49.5,-236 55.5,-236 55.5,-236 133.5,-236 133.5,-236 139.5,-236 145.5,-242 145.5,-248 145.5,-248 145.5,-260 145.5,-260 145.5,-266 139.5,-272 133.5,-272"/>
+<text text-anchor="middle" x="94.5" y="-250.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">登记改善课题</text>
+</g>
+
+<g id="vTpl-3-edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M140.41,-308.69C132.54,-299.49 122.4,-287.63 113.65,-277.39"/>
+<polygon fill="#436884" stroke="#436884" points="115.17,-275.67 109.22,-272.21 111.71,-278.63 115.17,-275.67"/>
+<text text-anchor="middle" x="135" y="-286.4" font-family="Noto Sans CJK SC" font-size="12.00">否</text>
+</g>
+
+<g id="vTpl-3-node6" class="node">
+<title>F</title>
+<path fill="#ffcc80" stroke="#7896af" d="M262.5,-272C262.5,-272 184.5,-272 184.5,-272 178.5,-272 172.5,-266 172.5,-260 172.5,-260 172.5,-248 172.5,-248 172.5,-242 178.5,-236 184.5,-236 184.5,-236 262.5,-236 262.5,-236 268.5,-236 274.5,-242 274.5,-248 274.5,-248 274.5,-260 274.5,-260 274.5,-266 268.5,-272 262.5,-272"/>
+<text text-anchor="middle" x="223.5" y="-250.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">提出修正申请</text>
+</g>
+
+<g id="vTpl-3-edge5" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M168.69,-309.03C178.17,-299.68 190.55,-287.48 201.15,-277.04"/>
+<polygon fill="#436884" stroke="#436884" points="202.84,-278.56 205.87,-272.38 199.64,-275.32 202.84,-278.56"/>
+<text text-anchor="middle" x="201" y="-286.4" font-family="Noto Sans CJK SC" font-size="12.00">是</text>
+</g>
+
+<g id="vTpl-3-node11" class="node">
+<title>K</title>
+<path fill="#edf4fc" stroke="#7896af" d="M133,-213C133,-213 12,-213 12,-213 6,-213 0,-207 0,-201 0,-201 0,-189 0,-189 0,-183 6,-177 12,-177 12,-177 133,-177 133,-177 139,-177 145,-183 145,-189 145,-189 145,-201 145,-201 145,-207 139,-213 133,-213"/>
+<text text-anchor="middle" x="72.5" y="-191.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">实验结束后统一改善</text>
+</g>
+
+<g id="vTpl-3-edge10" class="edge">
+<title>E&#45;&gt;K</title>
+<path fill="none" stroke="#436884" d="M87.9,-235.9C85.9,-230.71 83.66,-224.92 81.53,-219.4"/>
+<polygon fill="#436884" stroke="#436884" points="83.56,-218.33 79.1,-213.09 79.31,-219.97 83.56,-218.33"/>
+</g>
+
+<g id="vTpl-3-node7" class="node">
+<title>G</title>
+<path fill="#edf4fc" stroke="#7896af" d="M296,-213C296,-213 173,-213 173,-213 167,-213 161,-207 161,-201 161,-201 161,-189 161,-189 161,-183 167,-177 173,-177 173,-177 296,-177 296,-177 302,-177 308,-183 308,-189 308,-189 308,-201 308,-201 308,-207 302,-213 296,-213"/>
+<text text-anchor="middle" x="234.5" y="-191.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">独立修正Framework</text>
+</g>
+
+<g id="vTpl-3-edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M226.8,-235.9C227.78,-230.83 228.87,-225.18 229.91,-219.76"/>
+<polygon fill="#436884" stroke="#436884" points="232.2,-219.9 231.2,-213.09 227.74,-219.04 232.2,-219.9"/>
+</g>
+
+<g id="vTpl-3-node8" class="node">
+<title>H</title>
+<path fill="#c6efce" stroke="#7896af" d="M296,-154C296,-154 173,-154 173,-154 167,-154 161,-148 161,-142 161,-142 161,-130 161,-130 161,-124 167,-118 173,-118 173,-118 296,-118 296,-118 302,-118 308,-124 308,-130 308,-130 308,-142 308,-142 308,-148 302,-154 296,-154"/>
+<text text-anchor="middle" x="234.5" y="-132.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">Framework回归验证</text>
+</g>
+
+<g id="vTpl-3-edge7" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M234.5,-176.9C234.5,-171.83 234.5,-166.18 234.5,-160.76"/>
+<polygon fill="#436884" stroke="#436884" points="236.78,-160.59 234.5,-154.09 232.23,-160.59 236.78,-160.59"/>
+</g>
+
+<g id="vTpl-3-node9" class="node">
+<title>I</title>
+<path fill="#edf4fc" stroke="#7896af" d="M273.5,-95C273.5,-95 195.5,-95 195.5,-95 189.5,-95 183.5,-89 183.5,-83 183.5,-83 183.5,-71 183.5,-71 183.5,-65 189.5,-59 195.5,-59 195.5,-59 273.5,-59 273.5,-59 279.5,-59 285.5,-65 285.5,-71 285.5,-71 285.5,-83 285.5,-83 285.5,-89 279.5,-95 273.5,-95"/>
+<text text-anchor="middle" x="234.5" y="-73.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">更新版本记录</text>
+</g>
+
+<g id="vTpl-3-edge8" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M234.5,-117.9C234.5,-112.83 234.5,-107.18 234.5,-101.76"/>
+<polygon fill="#436884" stroke="#436884" points="236.78,-101.59 234.5,-95.09 232.23,-101.59 236.78,-101.59"/>
+</g>
+
+<g id="vTpl-3-node10" class="node">
+<title>J</title>
+<path fill="#edf4fc" stroke="#7896af" d="M295,-36C295,-36 174,-36 174,-36 168,-36 162,-30 162,-24 162,-24 162,-12 162,-12 162,-6 168,0 174,0 174,0 295,0 295,0 301,0 307,-6 307,-12 307,-12 307,-24 307,-24 307,-30 301,-36 295,-36"/>
+<text text-anchor="middle" x="234.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">重新实施受影响工程</text>
+</g>
+
+<g id="vTpl-3-edge9" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M234.5,-58.9C234.5,-53.83 234.5,-48.18 234.5,-42.76"/>
+<polygon fill="#436884" stroke="#436884" points="236.78,-42.59 234.5,-36.09 232.23,-42.59 236.78,-42.59"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flowTpl-3">
+flowchart TD
+ A[发现Framework缺陷] --> B[保留本次失败实绩]
+ B --> C[分析缺陷及影响范围]
+ C --> D{是否阻碍实验继续}
+
+ D -->|否| E[登记改善课题]
+ D -->|是| F[提出修正申请]
+
+ F --> G[独立修正Framework]
+ G --> H[Framework回归验证]
+ H --> I[更新版本记录]
+ I --> J[重新实施受影响工程]
+
+ E --> K[实验结束后统一改善]
+
+ style A fill:#ffcdd2
+ style B fill:#fff2cc
+ style F fill:#ffcc80
+ style H fill:#c6efce
+</script></details></div><details class=step id=p19-1><summary><em>19.1</em> 定位原因</summary><div class=grid><div class=card><b>前提</b>处置清单及失败证据</div><div class=card><b>实施</b>区分需求、设计、实现、数据、环境和判定问题</div><div class=card><b>成果物</b>原因与责任表</div><div class=card><b>检证</b>能说明最早引入问题的步骤</div></div><div class=warn><b>环境故障被记成代码缺陷？</b>　修复环境前保留未判定</div></details><details class=step id=p19-2><summary><em>19.2</em> 制定回归范围</summary><div class=grid><div class=card><b>前提</b>变更点与依赖图</div><div class=card><b>实施</b>列出直接失败项、共通依赖和一个可比的既有业务路径</div><div class=card><b>成果物</b>回归清单</div><div class=card><b>检证</b>每个影响点有重测理由</div></div><div class=warn><b>共通定义影响别的程序？</b>　扩至依赖项，不盲目全量重跑</div></details><details class=step id=p19-3><summary><em>19.3</em> 局部修正</summary><div class=grid><div class=card><b>前提</b>确认的根因和变更许可</div><div class=card><b>实施</b>按受影响的最早步骤修复，重新检查相关下游版本</div><div class=card><b>成果物</b>修订差分</div><div class=card><b>检证</b>无无关变动，保留首次成果</div></div><div class=warn><b>修正涉及业务条件？</b>　提交业务判断后再处理</div></details><details class=step id=p19-4><summary><em>19.4</em> 确认修正</summary><div class=grid><div class=card><b>前提</b>获准修订和相同测试条件</div><div class=card><b>实施</b>保留修前失败、修后结果及其他受影响项比较</div><div class=card><b>成果物</b>回归证据</div><div class=card><b>检证</b>差异已解释且无未说明副作用</div></div><div class=warn><b>测试数据换了才通过？</b>　恢复可比条件或限定结论</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s20">下一阶段 →</a></div></details><details class=stage id=s20><summary><em>20</em> 成本与效率<span>ChatGPT 分析 · TL 取数 · 3 步</span></summary><div class=meta><b>控制全组费用并定位返工成本</b><br>按 999 合并核算<br><small>ChatGPT 分析，TL 提供事实　/　全程按事件更新　/　现有账单及任务记录</small></div><div class=round><b>ChatGPT 负责预算、测算与决策建议。Claude 只回传可核实的增量事实。</b><p>按实际记录区分共通准备、案件开发、实验评价、工具改善。第 06 项的费用从同一账目归集，禁止重复加总。历史缺证写未知。下案预测只在有可比规模及复用依据时列出。</p><h3>同一笔支出只计一次</h3><table><thead><tr><th>重点</th><th>统计与判断</th></tr></thead><tbody><tr><td>费用</td><td>分工程记录 AI 费用、人工分钟、实际历时及其中的重跑费用。重跑已在总额中。人工单价不明时不推算总人工成本。</td></tr><tr><td>预算</td><td>普通日目标 ¥3,000～5,000。实验日目标 ¥10,000、上限 ¥15,000，实验周 ¥40,000，月 ¥100,000。日周月各自剩余取最小值，再扣未入账预留。</td></tr><tr><td>控制</td><td>按工程节点取现有记录。预计触及上限先停，查高耗步骤、重复读写、等待和返工。不设 AI 定时任务。</td></tr><tr><td>输出</td><td>本次投入、常规案件成本、下案预测分别报告。按表、字段、程序、画面及 Case 计算单位成本，注明规模与复用前提。</td></tr></tbody></table><details><summary>成本归集</summary><p>一次只归入一类。常规案件中必需的验证与恢复也归案件开发。</p><div class=chart992><svg role="img" aria-label="成本归集" style="width:min(100%,1310px);min-width:min(1310px,580px);height:auto"
+ viewBox="0.00 0.00 1048.46 162.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="vTpl-4-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 156.48)">
+
+<g id="vTpl-4-node1" class="node">
+<title>A</title>
+<path fill="#edf4fc" stroke="#7896af" d="M585,-150C585,-150 493,-150 493,-150 487,-150 481,-144 481,-138 481,-138 481,-126 481,-126 481,-120 487,-114 493,-114 493,-114 585,-114 585,-114 591,-114 597,-120 597,-126 597,-126 597,-138 597,-138 597,-144 591,-150 585,-150"/>
+<text text-anchor="middle" x="539" y="-128.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">实验开发总成本</text>
+</g>
+
+<g id="vTpl-4-node2" class="node">
+<title>B</title>
+<path fill="#edf4fc" stroke="#7896af" d="M229,-93C229,-93 137,-93 137,-93 131,-93 125,-87 125,-81 125,-81 125,-69 125,-69 125,-63 131,-57 137,-57 137,-57 229,-57 229,-57 235,-57 241,-63 241,-69 241,-69 241,-81 241,-81 241,-87 235,-93 229,-93"/>
+<text text-anchor="middle" x="183" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">一次性准备成本</text>
+</g>
+
+<g id="vTpl-4-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M480.61,-121.98C416.63,-112.09 314.27,-96.28 247.84,-86.02"/>
+<polygon fill="#436884" stroke="#436884" points="247.89,-83.72 241.12,-84.98 247.2,-88.22 247.89,-83.72"/>
+</g>
+
+<g id="vTpl-4-node3" class="node">
+<title>C</title>
+<path fill="#c6efce" stroke="#7896af" d="M471,-93C471,-93 393,-93 393,-93 387,-93 381,-87 381,-81 381,-81 381,-69 381,-69 381,-63 387,-57 393,-57 393,-57 471,-57 471,-57 477,-57 483,-63 483,-69 483,-69 483,-81 483,-81 483,-87 477,-93 471,-93"/>
+<text text-anchor="middle" x="432" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">案件开发成本</text>
+</g>
+
+<g id="vTpl-4-edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M505.73,-113.9C494.76,-108.26 482.46,-101.94 471.09,-96.1"/>
+<polygon fill="#436884" stroke="#436884" points="472.07,-94.04 465.25,-93.09 469.99,-98.09 472.07,-94.04"/>
+</g>
+
+<g id="vTpl-4-node4" class="node">
+<title>D</title>
+<path fill="#cfe2f3" stroke="#7896af" d="M638,-93C638,-93 560,-93 560,-93 554,-93 548,-87 548,-81 548,-81 548,-69 548,-69 548,-63 554,-57 560,-57 560,-57 638,-57 638,-57 644,-57 650,-63 650,-69 650,-69 650,-81 650,-81 650,-87 644,-93 638,-93"/>
+<text text-anchor="middle" x="599" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">实验评价成本</text>
+</g>
+
+<g id="vTpl-4-edge3" class="edge">
+<title>A&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M557.66,-113.9C563.25,-108.77 569.45,-103.09 575.32,-97.71"/>
+<polygon fill="#436884" stroke="#436884" points="576.9,-99.35 580.15,-93.28 573.82,-95.99 576.9,-99.35"/>
+</g>
+
+<g id="vTpl-4-node5" class="node">
+<title>E</title>
+<path fill="#fff2cc" stroke="#7896af" d="M878,-93C878,-93 792,-93 792,-93 786,-93 780,-87 780,-81 780,-81 780,-69 780,-69 780,-63 786,-57 792,-57 792,-57 878,-57 878,-57 884,-57 890,-63 890,-69 890,-69 890,-81 890,-81 890,-87 884,-93 878,-93"/>
+<text text-anchor="middle" x="835" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">Agent改善成本</text>
+</g>
+
+<g id="vTpl-4-edge4" class="edge">
+<title>A&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M597.13,-120.2C647.83,-110.78 721.17,-97.15 772.98,-87.52"/>
+<polygon fill="#436884" stroke="#436884" points="773.54,-89.73 779.51,-86.31 772.7,-85.26 773.54,-89.73"/>
+</g>
+
+<g id="vTpl-4-node6" class="node">
+<title>B1</title>
+<path fill="#edf4fc" stroke="#7896af" d="M104,-36C104,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 104,0 104,0 110,0 116,-6 116,-12 116,-12 116,-24 116,-24 116,-30 110,-36 104,-36"/>
+<text text-anchor="middle" x="58" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">环境及工具整备</text>
+</g>
+
+<g id="vTpl-4-edge5" class="edge">
+<title>B&#45;&gt;B1</title>
+<path fill="none" stroke="#436884" d="M144.13,-56.9C131.08,-51.16 116.42,-44.7 102.94,-38.77"/>
+<polygon fill="#436884" stroke="#436884" points="103.71,-36.63 96.84,-36.09 101.87,-40.79 103.71,-36.63"/>
+</g>
+
+<g id="vTpl-4-node7" class="node">
+<title>B2</title>
+<path fill="#edf4fc" stroke="#7896af" d="M222,-36C222,-36 144,-36 144,-36 138,-36 132,-30 132,-24 132,-24 132,-12 132,-12 132,-6 138,0 144,0 144,0 222,0 222,0 228,0 234,-6 234,-12 234,-12 234,-24 234,-24 234,-30 228,-36 222,-36"/>
+<text text-anchor="middle" x="183" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">共通资料整备</text>
+</g>
+
+<g id="vTpl-4-edge6" class="edge">
+<title>B&#45;&gt;B2</title>
+<path fill="none" stroke="#436884" d="M183,-56.9C183,-52.49 183,-47.67 183,-42.98"/>
+<polygon fill="#436884" stroke="#436884" points="185.28,-42.78 183,-36.28 180.73,-42.78 185.28,-42.78"/>
+</g>
+
+<g id="vTpl-4-node8" class="node">
+<title>C1</title>
+<path fill="#edf4fc" stroke="#7896af" d="M312,-36C312,-36 262,-36 262,-36 256,-36 250,-30 250,-24 250,-24 250,-12 250,-12 250,-6 256,0 262,0 262,0 312,0 312,0 318,0 324,-6 324,-12 324,-12 324,-24 324,-24 324,-30 318,-36 312,-36"/>
+<text text-anchor="middle" x="287" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">案件准备</text>
+</g>
+
+<g id="vTpl-4-edge7" class="edge">
+<title>C&#45;&gt;C1</title>
+<path fill="none" stroke="#436884" d="M386.92,-56.9C369,-50.1 348.46,-42.31 330.68,-35.57"/>
+<polygon fill="#436884" stroke="#436884" points="331.15,-33.31 324.27,-33.14 329.54,-37.57 331.15,-33.31"/>
+</g>
+
+<g id="vTpl-4-node9" class="node">
+<title>C2</title>
+<path fill="#edf4fc" stroke="#7896af" d="M416,-36C416,-36 352,-36 352,-36 346,-36 340,-30 340,-24 340,-24 340,-12 340,-12 340,-6 346,0 352,0 352,0 416,0 416,0 422,0 428,-6 428,-12 428,-12 428,-24 428,-24 428,-30 422,-36 416,-36"/>
+<text text-anchor="middle" x="384" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">设计及制造</text>
+</g>
+
+<g id="vTpl-4-edge8" class="edge">
+<title>C&#45;&gt;C2</title>
+<path fill="none" stroke="#436884" d="M417.08,-56.9C412.78,-51.98 408.03,-46.54 403.51,-41.35"/>
+<polygon fill="#436884" stroke="#436884" points="405.07,-39.68 399.08,-36.28 401.64,-42.67 405.07,-39.68"/>
+</g>
+
+<g id="vTpl-4-node10" class="node">
+<title>C3</title>
+<path fill="#edf4fc" stroke="#7896af" d="M520,-36C520,-36 456,-36 456,-36 450,-36 444,-30 444,-24 444,-24 444,-12 444,-12 444,-6 450,0 456,0 456,0 520,0 520,0 526,0 532,-6 532,-12 532,-12 532,-24 532,-24 532,-30 526,-36 520,-36"/>
+<text text-anchor="middle" x="488" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">编译及测试</text>
+</g>
+
+<g id="vTpl-4-edge9" class="edge">
+<title>C&#45;&gt;C3</title>
+<path fill="none" stroke="#436884" d="M449.41,-56.9C454.52,-51.88 460.19,-46.31 465.57,-41.03"/>
+<polygon fill="#436884" stroke="#436884" points="467.36,-42.46 470.41,-36.28 464.17,-39.21 467.36,-42.46"/>
+</g>
+
+<g id="vTpl-4-node11" class="node">
+<title>D1</title>
+<path fill="#edf4fc" stroke="#7896af" d="M638,-36C638,-36 560,-36 560,-36 554,-36 548,-30 548,-24 548,-24 548,-12 548,-12 548,-6 554,0 560,0 560,0 638,0 638,0 644,0 650,-6 650,-12 650,-12 650,-24 650,-24 650,-30 644,-36 638,-36"/>
+<text text-anchor="middle" x="599" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">历史实绩比较</text>
+</g>
+
+<g id="vTpl-4-edge10" class="edge">
+<title>D&#45;&gt;D1</title>
+<path fill="none" stroke="#436884" d="M599,-56.9C599,-52.49 599,-47.67 599,-42.98"/>
+<polygon fill="#436884" stroke="#436884" points="601.28,-42.78 599,-36.28 596.73,-42.78 601.28,-42.78"/>
+</g>
+
+<g id="vTpl-4-node12" class="node">
+<title>D2</title>
+<path fill="#edf4fc" stroke="#7896af" d="M770,-36C770,-36 678,-36 678,-36 672,-36 666,-30 666,-24 666,-24 666,-12 666,-12 666,-6 672,0 678,0 678,0 770,0 770,0 776,0 782,-6 782,-12 782,-12 782,-24 782,-24 782,-30 776,-36 770,-36"/>
+<text text-anchor="middle" x="724" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">独立评价及报告</text>
+</g>
+
+<g id="vTpl-4-edge11" class="edge">
+<title>D&#45;&gt;D2</title>
+<path fill="none" stroke="#436884" d="M637.87,-56.9C650.92,-51.16 665.58,-44.7 679.06,-38.77"/>
+<polygon fill="#436884" stroke="#436884" points="680.13,-40.79 685.16,-36.09 678.29,-36.63 680.13,-40.79"/>
+</g>
+
+<g id="vTpl-4-node13" class="node">
+<title>E1</title>
+<path fill="#edf4fc" stroke="#7896af" d="M860,-36C860,-36 810,-36 810,-36 804,-36 798,-30 798,-24 798,-24 798,-12 798,-12 798,-6 804,0 810,0 810,0 860,0 860,0 866,0 872,-6 872,-12 872,-12 872,-24 872,-24 872,-30 866,-36 860,-36"/>
+<text text-anchor="middle" x="835" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">缺陷修正</text>
+</g>
+
+<g id="vTpl-4-edge12" class="edge">
+<title>E&#45;&gt;E1</title>
+<path fill="none" stroke="#436884" d="M835,-56.9C835,-52.49 835,-47.67 835,-42.98"/>
+<polygon fill="#436884" stroke="#436884" points="837.28,-42.78 835,-36.28 832.73,-42.78 837.28,-42.78"/>
+</g>
+
+<g id="vTpl-4-node14" class="node">
+<title>E2</title>
+<path fill="#edf4fc" stroke="#7896af" d="M1023.5,-36C1023.5,-36 900.5,-36 900.5,-36 894.5,-36 888.5,-30 888.5,-24 888.5,-24 888.5,-12 888.5,-12 888.5,-6 894.5,0 900.5,0 900.5,0 1023.5,0 1023.5,0 1029.5,0 1035.5,-6 1035.5,-12 1035.5,-12 1035.5,-24 1035.5,-24 1035.5,-30 1029.5,-36 1023.5,-36"/>
+<text text-anchor="middle" x="962" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">Framework回归验证</text>
+</g>
+
+<g id="vTpl-4-edge13" class="edge">
+<title>E&#45;&gt;E2</title>
+<path fill="none" stroke="#436884" d="M874.49,-56.9C887.75,-51.16 902.65,-44.7 916.34,-38.77"/>
+<polygon fill="#436884" stroke="#436884" points="917.48,-40.76 922.54,-36.09 915.67,-36.59 917.48,-40.76"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flowTpl-4">
+flowchart TD
+ A[实验开发总成本] --> B[一次性准备成本]
+ A --> C[案件开发成本]
+ A --> D[实验评价成本]
+ A --> E[Agent改善成本]
+
+ B --> B1[环境及工具整备]
+ B --> B2[共通资料整备]
+
+ C --> C1[案件准备]
+ C --> C2[设计及制造]
+ C --> C3[编译及测试]
+
+ D --> D1[历史实绩比较]
+ D --> D2[独立评价及报告]
+
+ E --> E1[缺陷修正]
+ E --> E2[Framework回归验证]
+
+ style C fill:#c6efce
+ style D fill:#cfe2f3
+ style E fill:#fff2cc
+</script></details><details><summary>时间归集</summary><p>并行工时与实际起止的历时分开。</p><div class=chart992><svg role="img" aria-label="时间归集" style="width:min(100%,885px);min-width:min(885px,580px);height:auto"
+ viewBox="0.00 0.00 708.46 162.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="vTpl-5-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 156.48)">
+
+<g id="vTpl-5-node1" class="node">
+<title>A</title>
+<path fill="#edf4fc" stroke="#7896af" d="M412.5,-150C412.5,-150 348.5,-150 348.5,-150 342.5,-150 336.5,-144 336.5,-138 336.5,-138 336.5,-126 336.5,-126 336.5,-120 342.5,-114 348.5,-114 348.5,-114 412.5,-114 412.5,-114 418.5,-114 424.5,-120 424.5,-126 424.5,-126 424.5,-138 424.5,-138 424.5,-144 418.5,-150 412.5,-150"/>
+<text text-anchor="middle" x="380.5" y="-128.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">案件总历时</text>
+</g>
+
+<g id="vTpl-5-node2" class="node">
+<title>B</title>
+<path fill="#edf4fc" stroke="#7896af" d="M194.5,-93C194.5,-93 116.5,-93 116.5,-93 110.5,-93 104.5,-87 104.5,-81 104.5,-81 104.5,-69 104.5,-69 104.5,-63 110.5,-57 116.5,-57 116.5,-57 194.5,-57 194.5,-57 200.5,-57 206.5,-63 206.5,-69 206.5,-69 206.5,-81 206.5,-81 206.5,-87 200.5,-93 194.5,-93"/>
+<text text-anchor="middle" x="155.5" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">实际处理时间</text>
+</g>
+
+<g id="vTpl-5-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M336.32,-120.2C301.11,-111.59 251.54,-99.48 213.2,-90.1"/>
+<polygon fill="#436884" stroke="#436884" points="213.52,-87.84 206.67,-88.51 212.44,-92.26 213.52,-87.84"/>
+</g>
+
+<g id="vTpl-5-node3" class="node">
+<title>C</title>
+<path fill="#fff2cc" stroke="#7896af" d="M405.5,-93C405.5,-93 355.5,-93 355.5,-93 349.5,-93 343.5,-87 343.5,-81 343.5,-81 343.5,-69 343.5,-69 343.5,-63 349.5,-57 355.5,-57 355.5,-57 405.5,-57 405.5,-57 411.5,-57 417.5,-63 417.5,-69 417.5,-69 417.5,-81 417.5,-81 417.5,-87 411.5,-93 405.5,-93"/>
+<text text-anchor="middle" x="380.5" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">等待时间</text>
+</g>
+
+<g id="vTpl-5-edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M380.5,-113.9C380.5,-109.49 380.5,-104.67 380.5,-99.98"/>
+<polygon fill="#436884" stroke="#436884" points="382.78,-99.78 380.5,-93.28 378.23,-99.78 382.78,-99.78"/>
+</g>
+
+<g id="vTpl-5-node4" class="node">
+<title>D</title>
+<path fill="#ffcdd2" stroke="#7896af" d="M603.5,-93C603.5,-93 553.5,-93 553.5,-93 547.5,-93 541.5,-87 541.5,-81 541.5,-81 541.5,-69 541.5,-69 541.5,-63 547.5,-57 553.5,-57 553.5,-57 603.5,-57 603.5,-57 609.5,-57 615.5,-63 615.5,-69 615.5,-69 615.5,-81 615.5,-81 615.5,-87 609.5,-93 603.5,-93"/>
+<text text-anchor="middle" x="578.5" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">返工时间</text>
+</g>
+
+<g id="vTpl-5-edge3" class="edge">
+<title>A&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M424.94,-118.66C457.75,-109.54 502.2,-97.19 534.83,-88.13"/>
+<polygon fill="#436884" stroke="#436884" points="535.54,-90.29 541.19,-86.36 534.32,-85.91 535.54,-90.29"/>
+</g>
+
+<g id="vTpl-5-node5" class="node">
+<title>E</title>
+<path fill="#edf4fc" stroke="#7896af" d="M45,-36C45,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 45,0 45,0 51,0 57,-6 57,-12 57,-12 57,-24 57,-24 57,-30 51,-36 45,-36"/>
+<text text-anchor="middle" x="28.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">AI处理</text>
+</g>
+
+<g id="vTpl-5-edge4" class="edge">
+<title>B&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M114.16,-56.86C98.83,-50.43 81.33,-42.98 65.5,-36 64.74,-35.66 63.96,-35.32 63.19,-34.98"/>
+<polygon fill="#436884" stroke="#436884" points="64.01,-32.85 57.14,-32.27 62.14,-37 64.01,-32.85"/>
+</g>
+
+<g id="vTpl-5-node6" class="node">
+<title>F</title>
+<path fill="#edf4fc" stroke="#7896af" d="M135.5,-36C135.5,-36 85.5,-36 85.5,-36 79.5,-36 73.5,-30 73.5,-24 73.5,-24 73.5,-12 73.5,-12 73.5,-6 79.5,0 85.5,0 85.5,0 135.5,0 135.5,0 141.5,0 147.5,-6 147.5,-12 147.5,-12 147.5,-24 147.5,-24 147.5,-30 141.5,-36 135.5,-36"/>
+<text text-anchor="middle" x="110.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">脚本执行</text>
+</g>
+
+<g id="vTpl-5-edge5" class="edge">
+<title>B&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M141.51,-56.9C137.48,-51.98 133.03,-46.54 128.79,-41.35"/>
+<polygon fill="#436884" stroke="#436884" points="130.51,-39.87 124.64,-36.28 126.99,-42.75 130.51,-39.87"/>
+</g>
+
+<g id="vTpl-5-node7" class="node">
+<title>G</title>
+<path fill="#edf4fc" stroke="#7896af" d="M225.5,-36C225.5,-36 175.5,-36 175.5,-36 169.5,-36 163.5,-30 163.5,-24 163.5,-24 163.5,-12 163.5,-12 163.5,-6 169.5,0 175.5,0 175.5,0 225.5,0 225.5,0 231.5,0 237.5,-6 237.5,-12 237.5,-12 237.5,-24 237.5,-24 237.5,-30 231.5,-36 225.5,-36"/>
+<text text-anchor="middle" x="200.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">人工操作</text>
+</g>
+
+<g id="vTpl-5-edge6" class="edge">
+<title>B&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M169.49,-56.9C173.52,-51.98 177.97,-46.54 182.21,-41.35"/>
+<polygon fill="#436884" stroke="#436884" points="184.01,-42.75 186.36,-36.28 180.49,-39.87 184.01,-42.75"/>
+</g>
+
+<g id="vTpl-5-node8" class="node">
+<title>H</title>
+<path fill="#edf4fc" stroke="#7896af" d="M315.5,-36C315.5,-36 265.5,-36 265.5,-36 259.5,-36 253.5,-30 253.5,-24 253.5,-24 253.5,-12 253.5,-12 253.5,-6 259.5,0 265.5,0 265.5,0 315.5,0 315.5,0 321.5,0 327.5,-6 327.5,-12 327.5,-12 327.5,-24 327.5,-24 327.5,-30 321.5,-36 315.5,-36"/>
+<text text-anchor="middle" x="290.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">等待承认</text>
+</g>
+
+<g id="vTpl-5-edge7" class="edge">
+<title>C&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M352.52,-56.9C343.54,-51.42 333.51,-45.28 324.17,-39.58"/>
+<polygon fill="#436884" stroke="#436884" points="325.2,-37.54 318.47,-36.09 322.83,-41.42 325.2,-37.54"/>
+</g>
+
+<g id="vTpl-5-node9" class="node">
+<title>I</title>
+<path fill="#edf4fc" stroke="#7896af" d="M405.5,-36C405.5,-36 355.5,-36 355.5,-36 349.5,-36 343.5,-30 343.5,-24 343.5,-24 343.5,-12 343.5,-12 343.5,-6 349.5,0 355.5,0 355.5,0 405.5,0 405.5,0 411.5,0 417.5,-6 417.5,-12 417.5,-12 417.5,-24 417.5,-24 417.5,-30 411.5,-36 405.5,-36"/>
+<text text-anchor="middle" x="380.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">等待环境</text>
+</g>
+
+<g id="vTpl-5-edge8" class="edge">
+<title>C&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M380.5,-56.9C380.5,-52.49 380.5,-47.67 380.5,-42.98"/>
+<polygon fill="#436884" stroke="#436884" points="382.78,-42.78 380.5,-36.28 378.23,-42.78 382.78,-42.78"/>
+</g>
+
+<g id="vTpl-5-node10" class="node">
+<title>J</title>
+<path fill="#edf4fc" stroke="#7896af" d="M523.5,-36C523.5,-36 445.5,-36 445.5,-36 439.5,-36 433.5,-30 433.5,-24 433.5,-24 433.5,-12 433.5,-12 433.5,-6 439.5,0 445.5,0 445.5,0 523.5,0 523.5,0 529.5,0 535.5,-6 535.5,-12 535.5,-12 535.5,-24 535.5,-24 535.5,-30 529.5,-36 523.5,-36"/>
+<text text-anchor="middle" x="484.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">等待其他工程</text>
+</g>
+
+<g id="vTpl-5-edge9" class="edge">
+<title>C&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M412.84,-56.9C423.4,-51.31 435.24,-45.05 446.2,-39.26"/>
+<polygon fill="#436884" stroke="#436884" points="447.5,-41.14 452.18,-36.09 445.37,-37.12 447.5,-41.14"/>
+</g>
+
+<g id="vTpl-5-node11" class="node">
+<title>K</title>
+<path fill="#edf4fc" stroke="#7896af" d="M593.5,-36C593.5,-36 563.5,-36 563.5,-36 557.5,-36 551.5,-30 551.5,-24 551.5,-24 551.5,-12 551.5,-12 551.5,-6 557.5,0 563.5,0 563.5,0 593.5,0 593.5,0 599.5,0 605.5,-6 605.5,-12 605.5,-12 605.5,-24 605.5,-24 605.5,-30 599.5,-36 593.5,-36"/>
+<text text-anchor="middle" x="578.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">修正</text>
+</g>
+
+<g id="vTpl-5-edge10" class="edge">
+<title>D&#45;&gt;K</title>
+<path fill="none" stroke="#436884" d="M578.5,-56.9C578.5,-52.49 578.5,-47.67 578.5,-42.98"/>
+<polygon fill="#436884" stroke="#436884" points="580.78,-42.78 578.5,-36.28 576.23,-42.78 580.78,-42.78"/>
+</g>
+
+<g id="vTpl-5-node12" class="node">
+<title>L</title>
+<path fill="#edf4fc" stroke="#7896af" d="M683.5,-36C683.5,-36 633.5,-36 633.5,-36 627.5,-36 621.5,-30 621.5,-24 621.5,-24 621.5,-12 621.5,-12 621.5,-6 627.5,0 633.5,0 633.5,0 683.5,0 683.5,0 689.5,0 695.5,-6 695.5,-12 695.5,-12 695.5,-24 695.5,-24 695.5,-30 689.5,-36 683.5,-36"/>
+<text text-anchor="middle" x="658.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">重新执行</text>
+</g>
+
+<g id="vTpl-5-edge11" class="edge">
+<title>D&#45;&gt;L</title>
+<path fill="none" stroke="#436884" d="M603.37,-56.9C611.2,-51.52 619.93,-45.52 628.1,-39.9"/>
+<polygon fill="#436884" stroke="#436884" points="629.57,-41.65 633.64,-36.09 627,-37.9 629.57,-41.65"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flowTpl-5">
+flowchart TD
+ A[案件总历时] --> B[实际处理时间]
+ A --> C[等待时间]
+ A --> D[返工时间]
+
+ B --> E[AI处理]
+ B --> F[脚本执行]
+ B --> G[人工操作]
+
+ C --> H[等待承认]
+ C --> I[等待环境]
+ C --> J[等待其他工程]
+
+ D --> K[修正]
+ D --> L[重新执行]
+
+ style C fill:#fff2cc
+ style D fill:#ffcdd2
+</script></details><details><summary>按工程节点控制费用</summary><p>不定时监视。结算延迟时先扣除在途预留。</p><div class=chart992><svg role="img" aria-label="按工程节点控制费用" style="width:min(100%,415px);min-width:min(415px,580px);height:auto"
+ viewBox="0.00 0.00 331.78 544.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="vTpl-6-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 538.48)">
+
+<g id="vTpl-6-node1" class="node">
+<title>A</title>
+<path fill="#edf4fc" stroke="#7896af" d="M230.41,-532C230.41,-532 166.41,-532 166.41,-532 160.41,-532 154.41,-526 154.41,-520 154.41,-520 154.41,-508 154.41,-508 154.41,-502 160.41,-496 166.41,-496 166.41,-496 230.41,-496 230.41,-496 236.41,-496 242.41,-502 242.41,-508 242.41,-508 242.41,-520 242.41,-520 242.41,-526 236.41,-532 230.41,-532"/>
+<text text-anchor="middle" x="198.41" y="-510.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">工程开始前</text>
+</g>
+
+<g id="vTpl-6-node2" class="node">
+<title>B</title>
+<path fill="#edf4fc" stroke="#7896af" d="M244.41,-473C244.41,-473 152.41,-473 152.41,-473 146.41,-473 140.41,-467 140.41,-461 140.41,-461 140.41,-449 140.41,-449 140.41,-443 146.41,-437 152.41,-437 152.41,-437 244.41,-437 244.41,-437 250.41,-437 256.41,-443 256.41,-449 256.41,-449 256.41,-461 256.41,-461 256.41,-467 250.41,-473 244.41,-473"/>
+<text text-anchor="middle" x="198.41" y="-451.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">估算本工程费用</text>
+</g>
+
+<g id="vTpl-6-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M198.41,-495.9C198.41,-490.83 198.41,-485.18 198.41,-479.76"/>
+<polygon fill="#436884" stroke="#436884" points="200.68,-479.59 198.41,-473.09 196.13,-479.59 200.68,-479.59"/>
+</g>
+
+<g id="vTpl-6-node3" class="node">
+<title>C</title>
+<polygon fill="#fff2cc" stroke="#7896af" points="198.41,-414 78.09,-396 198.41,-378 318.73,-396 198.41,-414"/>
+<text text-anchor="middle" x="198.41" y="-392.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">剩余预算是否充足</text>
+</g>
+
+<g id="vTpl-6-edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M198.41,-436.9C198.41,-431.83 198.41,-426.18 198.41,-420.76"/>
+<polygon fill="#436884" stroke="#436884" points="200.68,-420.59 198.41,-414.09 196.13,-420.59 200.68,-420.59"/>
+</g>
+
+<g id="vTpl-6-node4" class="node">
+<title>D</title>
+<path fill="#edf4fc" stroke="#7896af" d="M145.41,-343C145.41,-343 95.41,-343 95.41,-343 89.41,-343 83.41,-337 83.41,-331 83.41,-331 83.41,-319 83.41,-319 83.41,-313 89.41,-307 95.41,-307 95.41,-307 145.41,-307 145.41,-307 151.41,-307 157.41,-313 157.41,-319 157.41,-319 157.41,-331 157.41,-331 157.41,-337 151.41,-343 145.41,-343"/>
+<text text-anchor="middle" x="120.41" y="-321.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">执行工程</text>
+</g>
+
+<g id="vTpl-6-edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M181.87,-380.37C171.07,-370.81 156.78,-358.18 144.7,-347.49"/>
+<polygon fill="#436884" stroke="#436884" points="146.05,-345.65 139.68,-343.05 143.04,-349.06 146.05,-345.65"/>
+<text text-anchor="middle" x="172.91" y="-357.4" font-family="Noto Sans CJK SC" font-size="12.00">是</text>
+</g>
+
+<g id="vTpl-6-node5" class="node">
+<title>E</title>
+<path fill="#edf4fc" stroke="#7896af" d="M263.41,-343C263.41,-343 185.41,-343 185.41,-343 179.41,-343 173.41,-337 173.41,-331 173.41,-331 173.41,-319 173.41,-319 173.41,-313 179.41,-307 185.41,-307 185.41,-307 263.41,-307 263.41,-307 269.41,-307 275.41,-313 275.41,-319 275.41,-319 275.41,-331 275.41,-331 275.41,-337 269.41,-343 263.41,-343"/>
+<text text-anchor="middle" x="224.41" y="-321.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">调整实施方案</text>
+</g>
+
+<g id="vTpl-6-edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M204.57,-378.65C207.87,-369.89 212,-358.94 215.63,-349.31"/>
+<polygon fill="#436884" stroke="#436884" points="217.77,-350.08 217.93,-343.2 213.51,-348.48 217.77,-350.08"/>
+<text text-anchor="middle" x="219.91" y="-357.4" font-family="Noto Sans CJK SC" font-size="12.00">否</text>
+</g>
+
+<g id="vTpl-6-node6" class="node">
+<title>F</title>
+<path fill="#edf4fc" stroke="#7896af" d="M145.41,-284C145.41,-284 95.41,-284 95.41,-284 89.41,-284 83.41,-278 83.41,-272 83.41,-272 83.41,-260 83.41,-260 83.41,-254 89.41,-248 95.41,-248 95.41,-248 145.41,-248 145.41,-248 151.41,-248 157.41,-254 157.41,-260 157.41,-260 157.41,-272 157.41,-272 157.41,-278 151.41,-284 145.41,-284"/>
+<text text-anchor="middle" x="120.41" y="-262.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">工程结束</text>
+</g>
+
+<g id="vTpl-6-edge5" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M120.41,-306.9C120.41,-301.83 120.41,-296.18 120.41,-290.76"/>
+<polygon fill="#436884" stroke="#436884" points="122.68,-290.59 120.41,-284.09 118.13,-290.59 122.68,-290.59"/>
+</g>
+
+<g id="vTpl-6-node7" class="node">
+<title>G</title>
+<path fill="#edf4fc" stroke="#7896af" d="M159.41,-225C159.41,-225 81.41,-225 81.41,-225 75.41,-225 69.41,-219 69.41,-213 69.41,-213 69.41,-201 69.41,-201 69.41,-195 75.41,-189 81.41,-189 81.41,-189 159.41,-189 159.41,-189 165.41,-189 171.41,-195 171.41,-201 171.41,-201 171.41,-213 171.41,-213 171.41,-219 165.41,-225 159.41,-225"/>
+<text text-anchor="middle" x="120.41" y="-203.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">取得实际费用</text>
+</g>
+
+<g id="vTpl-6-edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M120.41,-247.9C120.41,-242.83 120.41,-237.18 120.41,-231.76"/>
+<polygon fill="#436884" stroke="#436884" points="122.68,-231.59 120.41,-225.09 118.13,-231.59 122.68,-231.59"/>
+</g>
+
+<g id="vTpl-6-node8" class="node">
+<title>H</title>
+<path fill="#edf4fc" stroke="#7896af" d="M159.41,-166C159.41,-166 81.41,-166 81.41,-166 75.41,-166 69.41,-160 69.41,-154 69.41,-154 69.41,-142 69.41,-142 69.41,-136 75.41,-130 81.41,-130 81.41,-130 159.41,-130 159.41,-130 165.41,-130 171.41,-136 171.41,-142 171.41,-142 171.41,-154 171.41,-154 171.41,-160 165.41,-166 159.41,-166"/>
+<text text-anchor="middle" x="120.41" y="-144.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">更新累计费用</text>
+</g>
+
+<g id="vTpl-6-edge7" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M120.41,-188.9C120.41,-183.83 120.41,-178.18 120.41,-172.76"/>
+<polygon fill="#436884" stroke="#436884" points="122.68,-172.59 120.41,-166.09 118.13,-172.59 122.68,-172.59"/>
+</g>
+
+<g id="vTpl-6-node9" class="node">
+<title>I</title>
+<polygon fill="#fff2cc" stroke="#7896af" points="120.41,-107 0.09,-89 120.41,-71 240.73,-89 120.41,-107"/>
+<text text-anchor="middle" x="120.41" y="-85.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">后续预算是否充足</text>
+</g>
+
+<g id="vTpl-6-edge8" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M120.41,-129.9C120.41,-124.83 120.41,-119.18 120.41,-113.76"/>
+<polygon fill="#436884" stroke="#436884" points="122.68,-113.59 120.41,-107.09 118.13,-113.59 122.68,-113.59"/>
+</g>
+
+<g id="vTpl-6-node10" class="node">
+<title>J</title>
+<path fill="#edf4fc" stroke="#7896af" d="M104.41,-36C104.41,-36 26.41,-36 26.41,-36 20.41,-36 14.41,-30 14.41,-24 14.41,-24 14.41,-12 14.41,-12 14.41,-6 20.41,0 26.41,0 26.41,0 104.41,0 104.41,0 110.41,0 116.41,-6 116.41,-12 116.41,-12 116.41,-24 116.41,-24 116.41,-30 110.41,-36 104.41,-36"/>
+<text text-anchor="middle" x="65.41" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">进入下一工程</text>
+</g>
+
+<g id="vTpl-6-edge9" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M108.2,-72.69C100.87,-63.49 91.42,-51.63 83.26,-41.39"/>
+<polygon fill="#436884" stroke="#436884" points="84.96,-39.88 79.13,-36.21 81.4,-42.71 84.96,-39.88"/>
+<text text-anchor="middle" x="104.91" y="-50.4" font-family="Noto Sans CJK SC" font-size="12.00">是</text>
+</g>
+
+<g id="vTpl-6-node11" class="node">
+<title>K</title>
+<path fill="#ffcdd2" stroke="#7896af" d="M208.41,-36C208.41,-36 144.41,-36 144.41,-36 138.41,-36 132.41,-30 132.41,-24 132.41,-24 132.41,-12 132.41,-12 132.41,-6 138.41,0 144.41,0 144.41,0 208.41,0 208.41,0 214.41,0 220.41,-6 220.41,-12 220.41,-12 220.41,-24 220.41,-24 220.41,-30 214.41,-36 208.41,-36"/>
+<text text-anchor="middle" x="176.41" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">暂停并报告</text>
+</g>
+
+<g id="vTpl-6-edge10" class="edge">
+<title>I&#45;&gt;K</title>
+<path fill="none" stroke="#436884" d="M132.84,-72.69C140.3,-63.49 149.93,-51.63 158.24,-41.39"/>
+<polygon fill="#436884" stroke="#436884" points="160.11,-42.69 162.44,-36.21 156.58,-39.82 160.11,-42.69"/>
+<text text-anchor="middle" x="160.91" y="-50.4" font-family="Noto Sans CJK SC" font-size="12.00">否</text>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flowTpl-6">
+flowchart TD
+ A[工程开始前] --> B[估算本工程费用]
+ B --> C{剩余预算是否充足}
+
+ C -->|是| D[执行工程]
+ C -->|否| E[调整实施方案]
+
+ D --> F[工程结束]
+ F --> G[取得实际费用]
+ G --> H[更新累计费用]
+ H --> I{后续预算是否充足}
+
+ I -->|是| J[进入下一工程]
+ I -->|否| K[暂停并报告]
+
+ style C fill:#fff2cc
+ style I fill:#fff2cc
+ style K fill:#ffcdd2
+</script></details></div><details class=step id=p20-1><summary><em>20.1</em> 分配额度</summary><div class=grid><div class=card><b>前提</b>当日当月实耗与在途费用</div><div class=card><b>实施</b>为并行工作预留额度，按日、周、月剩余的最小值控制</div><div class=card><b>成果物</b>分项预算</div><div class=card><b>检证</b>并行上限之和不超过可用额</div></div><div class=warn><b>两个窗口各自使用全部余额？</b>　TL 统一分配，暂停重复占用</div></details><details class=step id=p20-2><summary><em>20.2</em> 控制新增支出</summary><div class=grid><div class=card><b>前提</b>每步启动前的预计费用</div><div class=card><b>实施</b>对照剩余额度，优先脚本、低成本模型、按需读取</div><div class=card><b>成果物</b>放行或暂停记录</div><div class=card><b>检证</b>预计触及硬上限前停止新调用</div></div><div class=warn><b>计费延迟看不到余额？</b>　保守预留，暂停无法覆盖的大额调用</div></details><details class=step id=p20-3><summary><em>20.3</em> 复盘费用</summary><div class=grid><div class=card><b>前提</b>实际账单与任务起止</div><div class=card><b>实施</b>区分准备、执行、等待、人工协助和重跑，合并统计</div><div class=card><b>成果物</b>费用与人时表</div><div class=card><b>检证</b>可对账且实付估算分列</div></div><div class=warn><b>并行耗时被直接相加？</b>　区分自然时长和累计工时</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s21">下一阶段 →</a></div></details><details class=stage id=s21><summary><em>21</em> 最终报告<span>ChatGPT 起草，018＋TL 核实 · 3 步</span></summary><div class=meta><b>让负责人快速判断可用范围</b><br>提前搭框架，实绩保持空白<br><small>ChatGPT 起草，018＋TL 核实　/　D5 草拟 · 关闭后定稿　/　既有内部门户</small></div><div class=round><span class=tag>方针已确认</span>　<b>一份事实记录，中文内部分析与正式日文汇报共用。</b><p>ChatGPT 设计模板、核算费用并起草双语报告。Claude 只补充现场数据及脱敏证据号。TL 与 018 核实事实。未取得实绩时只出待填稿。</p><h3>一份报告，三种阅读深度</h3><table><thead><tr><th>阅读层次</th><th>交付内容</th></tr></thead><tbody><tr><td>1 分钟 · 结论</td></tr><tr><td>验证范围、M0～M5、M1 首次和最终正确率、自动化、人工介入、历时、费用、风险及建议。</td></tr><tr><td>5 分钟 · 工程评价</td></tr><tr><td>历史人工与 AI 同口径对照。展示设计、制造、部署、实测、障碍及回归。历史缺证不计算改善率。</td></tr><tr><td>按需 · 证据</td></tr><tr><td>商品 → 表 → 字段 → 程序 → 改修点。按逻辑左右对齐，引用 M1 既有差分、依据和结论。原件留内部。</td></tr></tbody></table><details><summary>结论、限制与推广判断</summary><p>分别披露独立完成、正常承认、权限操作、规格确认、提醒遗漏、人工指导与直接修正。核对历史障碍复发、AI 新增问题和自主发现情况。说明下案所需人数、工作日、人时、费用、条件与不能自动化的环节。</p><p>推广建议与实验合格等级分开。A 进入正式案件试运行，B 有条件限用，C 改善后再验证，D 暂不投入。单案结论限定在已验证范围。两种语言必须核对同一版次、数值、未测项和剩余风险。环境交还前保留草稿。</p></details><details><summary>报告的三个阅读层次</summary><p>先看结论，再到工程评价，最后定位证据。</p><div class=chart992><svg role="img" aria-label="报告的三个阅读层次" style="width:min(100%,1184px);min-width:min(1184px,580px);height:auto"
+ viewBox="0.00 0.00 946.96 162.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="vTpl-7-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 156.48)">
+
+<g id="vTpl-7-node1" class="node">
+<title>A</title>
+<path fill="#edf4fc" stroke="#7896af" d="M513.5,-150C513.5,-150 406.5,-150 406.5,-150 400.5,-150 394.5,-144 394.5,-138 394.5,-138 394.5,-126 394.5,-126 394.5,-120 400.5,-114 406.5,-114 406.5,-114 513.5,-114 513.5,-114 519.5,-114 525.5,-120 525.5,-126 525.5,-126 525.5,-138 525.5,-138 525.5,-144 519.5,-150 513.5,-150"/>
+<text text-anchor="middle" x="460" y="-128.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">实验开发最终报告</text>
+</g>
+
+<g id="vTpl-7-node2" class="node">
+<title>B</title>
+<path fill="#c6efce" stroke="#7896af" d="M258.5,-93C258.5,-93 163.5,-93 163.5,-93 157.5,-93 151.5,-87 151.5,-81 151.5,-81 151.5,-69 151.5,-69 151.5,-63 157.5,-57 163.5,-57 163.5,-57 258.5,-57 258.5,-57 264.5,-57 270.5,-63 270.5,-69 270.5,-69 270.5,-81 270.5,-81 270.5,-87 264.5,-93 258.5,-93"/>
+<text text-anchor="middle" x="211" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">第一层 结论总览</text>
+</g>
+
+<g id="vTpl-7-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M394.25,-116.48C358.17,-108.51 313.55,-98.65 277.37,-90.66"/>
+<polygon fill="#436884" stroke="#436884" points="277.55,-88.37 270.72,-89.19 276.57,-92.81 277.55,-88.37"/>
+</g>
+
+<g id="vTpl-7-node3" class="node">
+<title>C</title>
+<path fill="#cfe2f3" stroke="#7896af" d="M515,-93C515,-93 405,-93 405,-93 399,-93 393,-87 393,-81 393,-81 393,-69 393,-69 393,-63 399,-57 405,-57 405,-57 515,-57 515,-57 521,-57 527,-63 527,-69 527,-69 527,-81 527,-81 527,-87 521,-93 515,-93"/>
+<text text-anchor="middle" x="460" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">第二层 各工程评价</text>
+</g>
+
+<g id="vTpl-7-edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M460,-113.9C460,-109.49 460,-104.67 460,-99.98"/>
+<polygon fill="#436884" stroke="#436884" points="462.28,-99.78 460,-93.28 457.73,-99.78 462.28,-99.78"/>
+</g>
+
+<g id="vTpl-7-node4" class="node">
+<title>D</title>
+<path fill="#fff2cc" stroke="#7896af" d="M763.5,-93C763.5,-93 668.5,-93 668.5,-93 662.5,-93 656.5,-87 656.5,-81 656.5,-81 656.5,-69 656.5,-69 656.5,-63 662.5,-57 668.5,-57 668.5,-57 763.5,-57 763.5,-57 769.5,-57 775.5,-63 775.5,-69 775.5,-69 775.5,-81 775.5,-81 775.5,-87 769.5,-93 763.5,-93"/>
+<text text-anchor="middle" x="716" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">第三层 详细证据</text>
+</g>
+
+<g id="vTpl-7-edge3" class="edge">
+<title>A&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M525.59,-116.91C563.69,-108.72 611.54,-98.44 649.74,-90.24"/>
+<polygon fill="#436884" stroke="#436884" points="650.4,-92.42 656.27,-88.83 649.44,-87.97 650.4,-92.42"/>
+</g>
+
+<g id="vTpl-7-node5" class="node">
+<title>E</title>
+<path fill="#edf4fc" stroke="#7896af" d="M90,-36C90,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 90,0 90,0 96,0 102,-6 102,-12 102,-12 102,-24 102,-24 102,-30 96,-36 90,-36"/>
+<text text-anchor="middle" x="51" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">品质与实用性</text>
+</g>
+
+<g id="vTpl-7-edge4" class="edge">
+<title>B&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M161.25,-56.9C144.09,-51 124.76,-44.36 107.13,-38.29"/>
+<polygon fill="#436884" stroke="#436884" points="107.6,-36.05 100.72,-36.09 106.12,-40.35 107.6,-36.05"/>
+</g>
+
+<g id="vTpl-7-node6" class="node">
+<title>F</title>
+<path fill="#edf4fc" stroke="#7896af" d="M194,-36C194,-36 130,-36 130,-36 124,-36 118,-30 118,-24 118,-24 118,-12 118,-12 118,-6 124,0 130,0 130,0 194,0 194,0 200,0 206,-6 206,-12 206,-12 206,-24 206,-24 206,-30 200,-36 194,-36"/>
+<text text-anchor="middle" x="162" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">成本与效率</text>
+</g>
+
+<g id="vTpl-7-edge5" class="edge">
+<title>B&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M195.76,-56.9C191.38,-51.98 186.54,-46.54 181.91,-41.35"/>
+<polygon fill="#436884" stroke="#436884" points="183.42,-39.62 177.39,-36.28 180.02,-42.65 183.42,-39.62"/>
+</g>
+
+<g id="vTpl-7-node7" class="node">
+<title>G</title>
+<path fill="#edf4fc" stroke="#7896af" d="M284,-36C284,-36 234,-36 234,-36 228,-36 222,-30 222,-24 222,-24 222,-12 222,-12 222,-6 228,0 234,0 234,0 284,0 284,0 290,0 296,-6 296,-12 296,-12 296,-24 296,-24 296,-30 290,-36 284,-36"/>
+<text text-anchor="middle" x="259" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">推广建议</text>
+</g>
+
+<g id="vTpl-7-edge6" class="edge">
+<title>B&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M225.92,-56.9C230.22,-51.98 234.97,-46.54 239.49,-41.35"/>
+<polygon fill="#436884" stroke="#436884" points="241.36,-42.67 243.92,-36.28 237.93,-39.68 241.36,-42.67"/>
+</g>
+
+<g id="vTpl-7-node8" class="node">
+<title>H</title>
+<path fill="#edf4fc" stroke="#7896af" d="M388,-36C388,-36 324,-36 324,-36 318,-36 312,-30 312,-24 312,-24 312,-12 312,-12 312,-6 318,0 324,0 324,0 388,0 388,0 394,0 400,-6 400,-12 400,-12 400,-24 400,-24 400,-30 394,-36 388,-36"/>
+<text text-anchor="middle" x="356" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">设计及制造</text>
+</g>
+
+<g id="vTpl-7-edge7" class="edge">
+<title>C&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M427.66,-56.9C417.1,-51.31 405.26,-45.05 394.3,-39.26"/>
+<polygon fill="#436884" stroke="#436884" points="395.13,-37.12 388.32,-36.09 393,-41.14 395.13,-37.12"/>
+</g>
+
+<g id="vTpl-7-node9" class="node">
+<title>I</title>
+<path fill="#edf4fc" stroke="#7896af" d="M492,-36C492,-36 428,-36 428,-36 422,-36 416,-30 416,-24 416,-24 416,-12 416,-12 416,-6 422,0 428,0 428,0 492,0 492,0 498,0 504,-6 504,-12 504,-12 504,-24 504,-24 504,-30 498,-36 492,-36"/>
+<text text-anchor="middle" x="460" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">编译及测试</text>
+</g>
+
+<g id="vTpl-7-edge8" class="edge">
+<title>C&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M460,-56.9C460,-52.49 460,-47.67 460,-42.98"/>
+<polygon fill="#436884" stroke="#436884" points="462.28,-42.78 460,-36.28 457.73,-42.78 462.28,-42.78"/>
+</g>
+
+<g id="vTpl-7-node10" class="node">
+<title>J</title>
+<path fill="#edf4fc" stroke="#7896af" d="M596,-36C596,-36 532,-36 532,-36 526,-36 520,-30 520,-24 520,-24 520,-12 520,-12 520,-6 526,0 532,0 532,0 596,0 596,0 602,0 608,-6 608,-12 608,-12 608,-24 608,-24 608,-30 602,-36 596,-36"/>
+<text text-anchor="middle" x="564" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">障碍及回归</text>
+</g>
+
+<g id="vTpl-7-edge9" class="edge">
+<title>C&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M492.34,-56.9C502.9,-51.31 514.74,-45.05 525.7,-39.26"/>
+<polygon fill="#436884" stroke="#436884" points="527,-41.14 531.68,-36.09 524.87,-37.12 527,-41.14"/>
+</g>
+
+<g id="vTpl-7-node11" class="node">
+<title>K</title>
+<path fill="#edf4fc" stroke="#7896af" d="M700,-36C700,-36 636,-36 636,-36 630,-36 624,-30 624,-24 624,-24 624,-12 624,-12 624,-6 630,0 636,0 636,0 700,0 700,0 706,0 712,-6 712,-12 712,-12 712,-24 712,-24 712,-30 706,-36 700,-36"/>
+<text text-anchor="middle" x="668" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">实际成果物</text>
+</g>
+
+<g id="vTpl-7-edge10" class="edge">
+<title>D&#45;&gt;K</title>
+<path fill="none" stroke="#436884" d="M701.08,-56.9C696.78,-51.98 692.03,-46.54 687.51,-41.35"/>
+<polygon fill="#436884" stroke="#436884" points="689.07,-39.68 683.08,-36.28 685.64,-42.67 689.07,-39.68"/>
+</g>
+
+<g id="vTpl-7-node12" class="node">
+<title>L</title>
+<path fill="#edf4fc" stroke="#7896af" d="M790,-36C790,-36 740,-36 740,-36 734,-36 728,-30 728,-24 728,-24 728,-12 728,-12 728,-6 734,0 740,0 740,0 790,0 790,0 796,0 802,-6 802,-12 802,-12 802,-24 802,-24 802,-30 796,-36 790,-36"/>
+<text text-anchor="middle" x="765" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">差分比较</text>
+</g>
+
+<g id="vTpl-7-edge11" class="edge">
+<title>D&#45;&gt;L</title>
+<path fill="none" stroke="#436884" d="M731.24,-56.9C735.62,-51.98 740.46,-46.54 745.09,-41.35"/>
+<polygon fill="#436884" stroke="#436884" points="746.98,-42.65 749.61,-36.28 743.58,-39.62 746.98,-42.65"/>
+</g>
+
+<g id="vTpl-7-node13" class="node">
+<title>M</title>
+<path fill="#edf4fc" stroke="#7896af" d="M922,-36C922,-36 830,-36 830,-36 824,-36 818,-30 818,-24 818,-24 818,-12 818,-12 818,-6 824,0 830,0 830,0 922,0 922,0 928,0 934,-6 934,-12 934,-12 934,-24 934,-24 934,-30 928,-36 922,-36"/>
+<text text-anchor="middle" x="876" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">测试及执行记录</text>
+</g>
+
+<g id="vTpl-7-edge12" class="edge">
+<title>D&#45;&gt;M</title>
+<path fill="none" stroke="#436884" d="M765.75,-56.9C782.91,-51 802.24,-44.36 819.87,-38.29"/>
+<polygon fill="#436884" stroke="#436884" points="820.88,-40.35 826.28,-36.09 819.4,-36.05 820.88,-40.35"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flowTpl-7">
+flowchart TD
+ A[实验开发最终报告] --> B[第一层 结论总览]
+ A --> C[第二层 各工程评价]
+ A --> D[第三层 详细证据]
+
+ B --> E[品质与实用性]
+ B --> F[成本与效率]
+ B --> G[推广建议]
+
+ C --> H[设计及制造]
+ C --> I[编译及测试]
+ C --> J[障碍及回归]
+
+ D --> K[实际成果物]
+ D --> L[差分比较]
+ D --> M[测试及执行记录]
+
+ style B fill:#c6efce
+ style C fill:#cfe2f3
+ style D fill:#fff2cc
+</script></details><details><summary>里程碑总览</summary><p>原图强调 M1 的重要性。各阶段状态以放行记录为准。</p><div class=chart992><svg role="img" aria-label="里程碑总览" style="width:min(100%,209px);min-width:min(209px,580px);height:auto"
+ viewBox="0.00 0.00 166.96 333.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="vTpl-8-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 327.48)">
+
+<g id="vTpl-8-node1" class="node">
+<title>A</title>
+<path fill="#edf4fc" stroke="#7896af" d="M134,-321C134,-321 20,-321 20,-321 14,-321 8,-315 8,-309 8,-309 8,-297 8,-297 8,-291 14,-285 20,-285 20,-285 134,-285 134,-285 140,-285 146,-291 146,-297 146,-297 146,-309 146,-309 146,-315 140,-321 134,-321"/>
+<text text-anchor="middle" x="77" y="-299.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">M0 环境及事前准备</text>
+</g>
+
+<g id="vTpl-8-node2" class="node">
+<title>B</title>
+<path fill="#ffcc80" stroke="#e65100" stroke-width="4" d="M142,-264C142,-264 12,-264 12,-264 6,-264 0,-258 0,-252 0,-252 0,-240 0,-240 0,-234 6,-228 12,-228 12,-228 142,-228 142,-228 148,-228 154,-234 154,-240 154,-240 154,-252 154,-252 154,-258 148,-264 142,-264"/>
+<text text-anchor="middle" x="77" y="-242.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">M1 Source正确性评价</text>
+</g>
+
+<g id="vTpl-8-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M77,-284.9C77,-280.49 77,-275.67 77,-270.98"/>
+<polygon fill="#436884" stroke="#436884" points="79.28,-270.78 77,-264.28 74.73,-270.78 79.28,-270.78"/>
+</g>
+
+<g id="vTpl-8-node3" class="node">
+<title>C</title>
+<path fill="#edf4fc" stroke="#7896af" d="M112.5,-207C112.5,-207 41.5,-207 41.5,-207 35.5,-207 29.5,-201 29.5,-195 29.5,-195 29.5,-183 29.5,-183 29.5,-177 35.5,-171 41.5,-171 41.5,-171 112.5,-171 112.5,-171 118.5,-171 124.5,-177 124.5,-183 124.5,-183 124.5,-195 124.5,-195 124.5,-201 118.5,-207 112.5,-207"/>
+<text text-anchor="middle" x="77" y="-185.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">M2 编译部署</text>
+</g>
+
+<g id="vTpl-8-edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M77,-227.9C77,-223.49 77,-218.67 77,-213.98"/>
+<polygon fill="#436884" stroke="#436884" points="79.28,-213.78 77,-207.28 74.73,-213.78 79.28,-213.78"/>
+</g>
+
+<g id="vTpl-8-node4" class="node">
+<title>D</title>
+<path fill="#edf4fc" stroke="#7896af" d="M112.5,-150C112.5,-150 41.5,-150 41.5,-150 35.5,-150 29.5,-144 29.5,-138 29.5,-138 29.5,-126 29.5,-126 29.5,-120 35.5,-114 41.5,-114 41.5,-114 112.5,-114 112.5,-114 118.5,-114 124.5,-120 124.5,-126 124.5,-126 124.5,-138 124.5,-138 124.5,-144 118.5,-150 112.5,-150"/>
+<text text-anchor="middle" x="77" y="-128.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">M3 单体测试</text>
+</g>
+
+<g id="vTpl-8-edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M77,-170.9C77,-166.49 77,-161.67 77,-156.98"/>
+<polygon fill="#436884" stroke="#436884" points="79.28,-156.78 77,-150.28 74.73,-156.78 79.28,-156.78"/>
+</g>
+
+<g id="vTpl-8-node5" class="node">
+<title>E</title>
+<path fill="#edf4fc" stroke="#7896af" d="M112.5,-93C112.5,-93 41.5,-93 41.5,-93 35.5,-93 29.5,-87 29.5,-81 29.5,-81 29.5,-69 29.5,-69 29.5,-63 35.5,-57 41.5,-57 41.5,-57 112.5,-57 112.5,-57 118.5,-57 124.5,-63 124.5,-69 124.5,-69 124.5,-81 124.5,-81 124.5,-87 118.5,-93 112.5,-93"/>
+<text text-anchor="middle" x="77" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">M4 连接测试</text>
+</g>
+
+<g id="vTpl-8-edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M77,-113.9C77,-109.49 77,-104.67 77,-99.98"/>
+<polygon fill="#436884" stroke="#436884" points="79.28,-99.78 77,-93.28 74.73,-99.78 79.28,-99.78"/>
+</g>
+
+<g id="vTpl-8-node6" class="node">
+<title>F</title>
+<path fill="#cfe2f3" stroke="#7896af" d="M112.5,-36C112.5,-36 41.5,-36 41.5,-36 35.5,-36 29.5,-30 29.5,-24 29.5,-24 29.5,-12 29.5,-12 29.5,-6 35.5,0 41.5,0 41.5,0 112.5,0 112.5,0 118.5,0 124.5,-6 124.5,-12 124.5,-12 124.5,-24 124.5,-24 124.5,-30 118.5,-36 112.5,-36"/>
+<text text-anchor="middle" x="77" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">M5 最终评价</text>
+</g>
+
+<g id="vTpl-8-edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M77,-56.9C77,-52.49 77,-47.67 77,-42.98"/>
+<polygon fill="#436884" stroke="#436884" points="79.28,-42.78 77,-36.28 74.73,-42.78 79.28,-42.78"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flowTpl-8">
+flowchart TD
+ A[M0 环境及事前准备] --> B[M1 Source正确性评价]
+ B --> C[M2 编译部署]
+ C --> D[M3 单体测试]
+ D --> E[M4 连接测试]
+ E --> F[M5 最终评价]
+
+ style B fill:#ffcc80,stroke:#e65100,stroke-width:4px
+ style F fill:#cfe2f3
+</script></details><details><summary>改修点与证据</summary><p>引用隔离核验侧的 M1 差分编号，不重复比对。</p><div class=chart992><svg role="img" aria-label="改修点与证据" style="width:min(100%,334px);min-width:min(334px,580px);height:auto"
+ viewBox="0.00 0.00 266.96 447.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="vTpl-9-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 441.48)">
+
+<g id="vTpl-9-node1" class="node">
+<title>A</title>
+<path fill="#edf4fc" stroke="#7896af" d="M142,-435C142,-435 112,-435 112,-435 106,-435 100,-429 100,-423 100,-423 100,-411 100,-411 100,-405 106,-399 112,-399 112,-399 142,-399 142,-399 148,-399 154,-405 154,-411 154,-411 154,-423 154,-423 154,-429 148,-435 142,-435"/>
+<text text-anchor="middle" x="127" y="-413.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">商品</text>
+</g>
+
+<g id="vTpl-9-node2" class="node">
+<title>B</title>
+<path fill="#edf4fc" stroke="#7896af" d="M144.5,-378C144.5,-378 109.5,-378 109.5,-378 103.5,-378 97.5,-372 97.5,-366 97.5,-366 97.5,-354 97.5,-354 97.5,-348 103.5,-342 109.5,-342 109.5,-342 144.5,-342 144.5,-342 150.5,-342 156.5,-348 156.5,-354 156.5,-354 156.5,-366 156.5,-366 156.5,-372 150.5,-378 144.5,-378"/>
+<text text-anchor="middle" x="127" y="-356.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">对象表</text>
+</g>
+
+<g id="vTpl-9-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M127,-398.9C127,-394.49 127,-389.67 127,-384.98"/>
+<polygon fill="#436884" stroke="#436884" points="129.28,-384.78 127,-378.28 124.73,-384.78 129.28,-384.78"/>
+</g>
+
+<g id="vTpl-9-node3" class="node">
+<title>C</title>
+<path fill="#edf4fc" stroke="#7896af" d="M152,-321C152,-321 102,-321 102,-321 96,-321 90,-315 90,-309 90,-309 90,-297 90,-297 90,-291 96,-285 102,-285 102,-285 152,-285 152,-285 158,-285 164,-291 164,-297 164,-297 164,-309 164,-309 164,-315 158,-321 152,-321"/>
+<text text-anchor="middle" x="127" y="-299.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">追加项目</text>
+</g>
+
+<g id="vTpl-9-edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M127,-341.9C127,-337.49 127,-332.67 127,-327.98"/>
+<polygon fill="#436884" stroke="#436884" points="129.28,-327.78 127,-321.28 124.73,-327.78 129.28,-327.78"/>
+</g>
+
+<g id="vTpl-9-node4" class="node">
+<title>D</title>
+<path fill="#edf4fc" stroke="#7896af" d="M152,-264C152,-264 102,-264 102,-264 96,-264 90,-258 90,-252 90,-252 90,-240 90,-240 90,-234 96,-228 102,-228 102,-228 152,-228 152,-228 158,-228 164,-234 164,-240 164,-240 164,-252 164,-252 164,-258 158,-264 152,-264"/>
+<text text-anchor="middle" x="127" y="-242.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">改修程序</text>
+</g>
+
+<g id="vTpl-9-edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M127,-284.9C127,-280.49 127,-275.67 127,-270.98"/>
+<polygon fill="#436884" stroke="#436884" points="129.28,-270.78 127,-264.28 124.73,-270.78 129.28,-270.78"/>
+</g>
+
+<g id="vTpl-9-node5" class="node">
+<title>E</title>
+<path fill="#fff2cc" stroke="#7896af" d="M159,-207C159,-207 95,-207 95,-207 89,-207 83,-201 83,-195 83,-195 83,-183 83,-183 83,-177 89,-171 95,-171 95,-171 159,-171 159,-171 165,-171 171,-177 171,-183 171,-183 171,-195 171,-195 171,-201 165,-207 159,-207"/>
+<text text-anchor="middle" x="127" y="-185.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">具体改修点</text>
+</g>
+
+<g id="vTpl-9-edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M127,-227.9C127,-223.49 127,-218.67 127,-213.98"/>
+<polygon fill="#436884" stroke="#436884" points="129.28,-213.78 127,-207.28 124.73,-213.78 129.28,-213.78"/>
+</g>
+
+<g id="vTpl-9-node6" class="node">
+<title>F</title>
+<path fill="#edf4fc" stroke="#7896af" d="M111,-150C111,-150 17,-150 17,-150 11,-150 5,-144 5,-138 5,-138 5,-126 5,-126 5,-120 11,-114 17,-114 17,-114 111,-114 111,-114 117,-114 123,-120 123,-126 123,-126 123,-138 123,-138 123,-144 117,-150 111,-150"/>
+<text text-anchor="middle" x="64" y="-128.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">历史Source差分</text>
+</g>
+
+<g id="vTpl-9-edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M107.41,-170.9C101.54,-165.77 95.03,-160.09 88.86,-154.71"/>
+<polygon fill="#436884" stroke="#436884" points="90.19,-152.84 83.79,-150.28 87.19,-156.27 90.19,-152.84"/>
+</g>
+
+<g id="vTpl-9-node7" class="node">
+<title>G</title>
+<path fill="#edf4fc" stroke="#7896af" d="M231,-150C231,-150 151,-150 151,-150 145,-150 139,-144 139,-138 139,-138 139,-126 139,-126 139,-120 145,-114 151,-114 151,-114 231,-114 231,-114 237,-114 243,-120 243,-126 243,-126 243,-138 243,-138 243,-144 237,-150 231,-150"/>
+<text text-anchor="middle" x="191" y="-128.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">AI Source差分</text>
+</g>
+
+<g id="vTpl-9-edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M146.9,-170.9C152.86,-165.77 159.48,-160.09 165.74,-154.71"/>
+<polygon fill="#436884" stroke="#436884" points="167.45,-156.24 170.89,-150.28 164.48,-152.79 167.45,-156.24"/>
+</g>
+
+<g id="vTpl-9-node8" class="node">
+<title>H</title>
+<path fill="#cfe2f3" stroke="#7896af" d="M173,-93C173,-93 81,-93 81,-93 75,-93 69,-87 69,-81 69,-81 69,-69 69,-69 69,-63 75,-57 81,-57 81,-57 173,-57 173,-57 179,-57 185,-63 185,-69 185,-69 185,-81 185,-81 185,-87 179,-93 173,-93"/>
+<text text-anchor="middle" x="127" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">左右对照及评价</text>
+</g>
+
+<g id="vTpl-9-edge7" class="edge">
+<title>F&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M83.59,-113.9C89.46,-108.77 95.97,-103.09 102.14,-97.71"/>
+<polygon fill="#436884" stroke="#436884" points="103.81,-99.27 107.21,-93.28 100.81,-95.84 103.81,-99.27"/>
+</g>
+
+<g id="vTpl-9-edge8" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M171.1,-113.9C165.14,-108.77 158.52,-103.09 152.26,-97.71"/>
+<polygon fill="#436884" stroke="#436884" points="153.52,-95.79 147.11,-93.28 150.55,-99.24 153.52,-95.79"/>
+</g>
+
+<g id="vTpl-9-node9" class="node">
+<title>I</title>
+<path fill="#edf4fc" stroke="#7896af" d="M62,-36C62,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 62,0 62,0 68,0 74,-6 74,-12 74,-12 74,-24 74,-24 74,-30 68,-36 62,-36"/>
+<text text-anchor="middle" x="37" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">改修依据</text>
+</g>
+
+<g id="vTpl-9-edge9" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M99.02,-56.9C90.04,-51.42 80.01,-45.28 70.67,-39.58"/>
+<polygon fill="#436884" stroke="#436884" points="71.7,-37.54 64.97,-36.09 69.33,-41.42 71.7,-37.54"/>
+</g>
+
+<g id="vTpl-9-node10" class="node">
+<title>J</title>
+<path fill="#edf4fc" stroke="#7896af" d="M152,-36C152,-36 102,-36 102,-36 96,-36 90,-30 90,-24 90,-24 90,-12 90,-12 90,-6 96,0 102,0 102,0 152,0 152,0 158,0 164,-6 164,-12 164,-12 164,-24 164,-24 164,-30 158,-36 152,-36"/>
+<text text-anchor="middle" x="127" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">差异原因</text>
+</g>
+
+<g id="vTpl-9-edge10" class="edge">
+<title>H&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M127,-56.9C127,-52.49 127,-47.67 127,-42.98"/>
+<polygon fill="#436884" stroke="#436884" points="129.28,-42.78 127,-36.28 124.73,-42.78 129.28,-42.78"/>
+</g>
+
+<g id="vTpl-9-node11" class="node">
+<title>K</title>
+<path fill="#c6efce" stroke="#7896af" d="M242,-36C242,-36 192,-36 192,-36 186,-36 180,-30 180,-24 180,-24 180,-12 180,-12 180,-6 186,0 192,0 192,0 242,0 242,0 248,0 254,-6 254,-12 254,-12 254,-24 254,-24 254,-30 248,-36 242,-36"/>
+<text text-anchor="middle" x="217" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">最终判定</text>
+</g>
+
+<g id="vTpl-9-edge11" class="edge">
+<title>H&#45;&gt;K</title>
+<path fill="none" stroke="#436884" d="M154.98,-56.9C163.96,-51.42 173.99,-45.28 183.33,-39.58"/>
+<polygon fill="#436884" stroke="#436884" points="184.67,-41.42 189.03,-36.09 182.3,-37.54 184.67,-41.42"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flowTpl-9">
+flowchart TD
+ A[商品] --> B[对象表]
+ B --> C[追加项目]
+ C --> D[改修程序]
+ D --> E[具体改修点]
+
+ E --> F[历史Source差分]
+ E --> G[AI Source差分]
+
+ F --> H[左右对照及评价]
+ G --> H
+
+ H --> I[改修依据]
+ H --> J[差异原因]
+ H --> K[最终判定]
+
+ style E fill:#fff2cc
+ style H fill:#cfe2f3
+ style K fill:#c6efce
+</script></details><details><summary>从模板到最终报告</summary><p>Claude 仅负责现场事实和内部证据。分析、双语成稿与建议由 ChatGPT 负责。</p><div class=chart992><svg role="img" aria-label="从模板到最终报告" style="width:min(100%,251px);min-width:min(251px,580px);height:auto"
+ viewBox="0.00 0.00 200.96 561.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="vTpl-10-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 555.48)">
+
+<g id="vTpl-10-node1" class="node">
+<title>A</title>
+<path fill="#c6efce" stroke="#7896af" d="M175.5,-549C175.5,-549 12.5,-549 12.5,-549 6.5,-549 0.5,-543 0.5,-537 0.5,-537 0.5,-525 0.5,-525 0.5,-519 6.5,-513 12.5,-513 12.5,-513 175.5,-513 175.5,-513 181.5,-513 187.5,-519 187.5,-525 187.5,-525 187.5,-537 187.5,-537 187.5,-543 181.5,-549 175.5,-549"/>
+<text text-anchor="middle" x="94" y="-527.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">ChatGPT事前制作完整模板</text>
+</g>
+
+<g id="vTpl-10-node2" class="node">
+<title>B</title>
+<path fill="#edf4fc" stroke="#7896af" d="M147.5,-492C147.5,-492 40.5,-492 40.5,-492 34.5,-492 28.5,-486 28.5,-480 28.5,-480 28.5,-468 28.5,-468 28.5,-462 34.5,-456 40.5,-456 40.5,-456 147.5,-456 147.5,-456 153.5,-456 159.5,-462 159.5,-468 159.5,-468 159.5,-480 159.5,-480 159.5,-486 153.5,-492 147.5,-492"/>
+<text text-anchor="middle" x="94" y="-470.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">确定全部评价指标</text>
+</g>
+
+<g id="vTpl-10-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M94,-512.9C94,-508.49 94,-503.67 94,-498.98"/>
+<polygon fill="#436884" stroke="#436884" points="96.28,-498.78 94,-492.28 91.73,-498.78 96.28,-498.78"/>
+</g>
+
+<g id="vTpl-10-node3" class="node">
+<title>C</title>
+<path fill="#edf4fc" stroke="#7896af" d="M176,-435C176,-435 12,-435 12,-435 6,-435 0,-429 0,-423 0,-423 0,-411 0,-411 0,-405 6,-399 12,-399 12,-399 176,-399 176,-399 182,-399 188,-405 188,-411 188,-411 188,-423 188,-423 188,-429 182,-435 176,-435"/>
+<text text-anchor="middle" x="94" y="-413.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">确定每一步需要取得的数据</text>
+</g>
+
+<g id="vTpl-10-edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M94,-455.9C94,-451.49 94,-446.67 94,-441.98"/>
+<polygon fill="#436884" stroke="#436884" points="96.28,-441.78 94,-435.28 91.73,-441.78 96.28,-441.78"/>
+</g>
+
+<g id="vTpl-10-node4" class="node">
+<title>D</title>
+<path fill="#cfe2f3" stroke="#7896af" d="M141.5,-378C141.5,-378 46.5,-378 46.5,-378 40.5,-378 34.5,-372 34.5,-366 34.5,-366 34.5,-354 34.5,-354 34.5,-348 40.5,-342 46.5,-342 46.5,-342 141.5,-342 141.5,-342 147.5,-342 153.5,-348 153.5,-354 153.5,-354 153.5,-366 153.5,-366 153.5,-372 147.5,-378 141.5,-378"/>
+<text text-anchor="middle" x="94" y="-356.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">交给Claude实施</text>
+</g>
+
+<g id="vTpl-10-edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M94,-398.9C94,-394.49 94,-389.67 94,-384.98"/>
+<polygon fill="#436884" stroke="#436884" points="96.28,-384.78 94,-378.28 91.73,-384.78 96.28,-384.78"/>
+</g>
+
+<g id="vTpl-10-node5" class="node">
+<title>E</title>
+<path fill="#edf4fc" stroke="#7896af" d="M154.5,-321C154.5,-321 33.5,-321 33.5,-321 27.5,-321 21.5,-315 21.5,-309 21.5,-309 21.5,-297 21.5,-297 21.5,-291 27.5,-285 33.5,-285 33.5,-285 154.5,-285 154.5,-285 160.5,-285 166.5,-291 166.5,-297 166.5,-297 166.5,-309 166.5,-309 166.5,-315 160.5,-321 154.5,-321"/>
+<text text-anchor="middle" x="94" y="-299.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">各工程填写实际数据</text>
+</g>
+
+<g id="vTpl-10-edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M94,-341.9C94,-337.49 94,-332.67 94,-327.98"/>
+<polygon fill="#436884" stroke="#436884" points="96.28,-327.78 94,-321.28 91.73,-327.78 96.28,-327.78"/>
+</g>
+
+<g id="vTpl-10-node6" class="node">
+<title>F</title>
+<path fill="#edf4fc" stroke="#7896af" d="M147.5,-264C147.5,-264 40.5,-264 40.5,-264 34.5,-264 28.5,-258 28.5,-252 28.5,-252 28.5,-240 28.5,-240 28.5,-234 34.5,-228 40.5,-228 40.5,-228 147.5,-228 147.5,-228 153.5,-228 159.5,-234 159.5,-240 159.5,-240 159.5,-252 159.5,-252 159.5,-258 153.5,-264 147.5,-264"/>
+<text text-anchor="middle" x="94" y="-242.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">保留成果物及证据</text>
+</g>
+
+<g id="vTpl-10-edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M94,-284.9C94,-280.49 94,-275.67 94,-270.98"/>
+<polygon fill="#436884" stroke="#436884" points="96.28,-270.78 94,-264.28 91.73,-270.78 96.28,-270.78"/>
+</g>
+
+<g id="vTpl-10-node7" class="node">
+<title>G</title>
+<path fill="#c6efce" stroke="#7896af" d="M154,-207C154,-207 34,-207 34,-207 28,-207 22,-201 22,-195 22,-195 22,-183 22,-183 22,-177 28,-171 34,-171 34,-171 154,-171 154,-171 160,-171 166,-177 166,-183 166,-183 166,-195 166,-195 166,-201 160,-207 154,-207"/>
+<text text-anchor="middle" x="94" y="-185.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">ChatGPT汇总及分析</text>
+</g>
+
+<g id="vTpl-10-edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M94,-227.9C94,-223.49 94,-218.67 94,-213.98"/>
+<polygon fill="#436884" stroke="#436884" points="96.28,-213.78 94,-207.28 91.73,-213.78 96.28,-213.78"/>
+</g>
+
+<g id="vTpl-10-node8" class="node">
+<title>H</title>
+<path fill="#edf4fc" stroke="#7896af" d="M133,-150C133,-150 55,-150 55,-150 49,-150 43,-144 43,-138 43,-138 43,-126 43,-126 43,-120 49,-114 55,-114 55,-114 133,-114 133,-114 139,-114 145,-120 145,-126 145,-126 145,-138 145,-138 145,-144 139,-150 133,-150"/>
+<text text-anchor="middle" x="94" y="-128.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">生成最终评价</text>
+</g>
+
+<g id="vTpl-10-edge7" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M94,-170.9C94,-166.49 94,-161.67 94,-156.98"/>
+<polygon fill="#436884" stroke="#436884" points="96.28,-156.78 94,-150.28 91.73,-156.78 96.28,-156.78"/>
+</g>
+
+<g id="vTpl-10-node9" class="node">
+<title>I</title>
+<path fill="#edf4fc" stroke="#7896af" d="M141,-93C141,-93 47,-93 47,-93 41,-93 35,-87 35,-81 35,-81 35,-69 35,-69 35,-63 41,-57 47,-57 47,-57 141,-57 141,-57 147,-57 153,-63 153,-69 153,-69 153,-81 153,-81 153,-87 147,-93 141,-93"/>
+<text text-anchor="middle" x="94" y="-71.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">TL核实现场事实</text>
+</g>
+
+<g id="vTpl-10-edge8" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M94,-113.9C94,-109.49 94,-104.67 94,-99.98"/>
+<polygon fill="#436884" stroke="#436884" points="96.28,-99.78 94,-93.28 91.73,-99.78 96.28,-99.78"/>
+</g>
+
+<g id="vTpl-10-node10" class="node">
+<title>J</title>
+<path fill="#ffcc80" stroke="#7896af" d="M133,-36C133,-36 55,-36 55,-36 49,-36 43,-30 43,-24 43,-24 43,-12 43,-12 43,-6 49,0 55,0 55,0 133,0 133,0 139,0 145,-6 145,-12 145,-12 145,-24 145,-24 145,-30 139,-36 133,-36"/>
+<text text-anchor="middle" x="94" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">最终报告完成</text>
+</g>
+
+<g id="vTpl-10-edge9" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M94,-56.9C94,-52.49 94,-47.67 94,-42.98"/>
+<polygon fill="#436884" stroke="#436884" points="96.28,-42.78 94,-36.28 91.73,-42.78 96.28,-42.78"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flowTpl-10">
+flowchart TD
+ A[ChatGPT事前制作完整模板] --> B[确定全部评价指标]
+ B --> C[确定每一步需要取得的数据]
+ C --> D[交给Claude实施]
+
+ D --> E[各工程填写实际数据]
+ E --> F[保留成果物及证据]
+ F --> G[ChatGPT汇总及分析]
+
+ G --> H[生成最终评价]
+ H --> I[TL核实现场事实]
+ I --> J[最终报告完成]
+
+ style A fill:#c6efce
+ style D fill:#cfe2f3
+ style G fill:#c6efce
+ style J fill:#ffcc80
+</script></details></div><details class=step id=p21-1><summary><em>21.1</em> 汇总结论</summary><div class=grid><div class=card><b>前提</b>各阶段判定和证据</div><div class=card><b>实施</b>按需求列完成、未通过、未测及剩余风险</div><div class=card><b>成果物</b>结论页</div><div class=card><b>检证</b>数字能逐级回到证据</div></div><div class=warn><b>合格率掩盖关键未测？</b>　单列关键路径和未覆盖项</div></details><details class=step id=p21-2><summary><em>21.2</em> 评价实用性</summary><div class=grid><div class=card><b>前提</b>首轮与最终结果</div><div class=card><b>实施</b>列工期、成本、人工决策、重试及修正差异</div><div class=card><b>成果物</b>复现评价表</div><div class=card><b>检证</b>能区分独立完成和辅助完成</div></div><div class=warn><b>最终全过但依赖人工补写？</b>　同时报告首轮成功情况</div></details><details class=step id=p21-3><summary><em>21.3</em> 复核交付</summary><div class=grid><div class=card><b>前提</b>结论页及收尾记录</div><div class=card><b>实施</b>TL 打开证据链接，核实权限、版本和恢复状态后定稿</div><div class=card><b>成果物</b>最终报告链接</div><div class=card><b>检证</b>结论不超过证据范围</div></div><div class=warn><b>报告写完但环境未复原？</b>　保留未关闭状态</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s22">下一阶段 →</a></div></details><details class=stage id=s22><summary><em>22</em> 结束处理<span>011＋024＋TL · 3 步</span></summary><div class=meta><b>环境可交还，证据可复查</b><br>恢复须贯穿实验<br><small>011＋024＋TL　/　每次变更后 · D5 定稿前　/　实验区及内部存档</small></div><details class=step id=p22-1><summary><em>22.1</em> 恢复并交还</summary><div class=grid><div class=card><b>前提</b>恢复基线与所有变更记录</div><div class=card><b>实施</b>逐项核对数据、画面、后台模块、临时配置及共享目录</div><div class=card><b>成果物</b>交还清单</div><div class=card><b>检证</b>责任人确认无未解释残留</div></div><div class=warn><b>共享文件在期间被他人更新？</b>　单独确认归属，不直接覆盖</div></details><details class=step id=p22-2><summary><em>22.2</em> 保存证据</summary><div class=grid><div class=card><b>前提</b>全程证据清单</div><div class=card><b>实施</b>按权限保留输入版本、首次输出、差异、判定和复原记录</div><div class=card><b>成果物</b>证据索引</div><div class=card><b>检证</b>从任一结论可找到对应版本</div></div><div class=warn><b>临时链接会过期？</b>　换为获准的内部长期引用</div></details><details class=step id=p22-3><summary><em>22.3</em> 沉淀经验</summary><div class=grid><div class=card><b>前提</b>已查明原因的 QA</div><div class=card><b>实施</b>区分可复用规则与本案答案，记录适用范围及例外</div><div class=card><b>成果物</b>知识候选及关闭记录</div><div class=card><b>检证</b>无答案泄漏，未决事项有责任人</div></div><div class=warn><b>个案结论被当成共通规范？</b>　仅留在个案记录，另行评审</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s1">下一阶段 →</a></div></details></section></main><script>
 const stages=[...document.querySelectorAll('.stage,.priority')],box=document.querySelector('#find'),count=document.querySelector('#count');
 function show(n){box.value='';count.textContent='';document.querySelectorAll('details').forEach(d=>{d.hidden=false;d.open=n===2||n===1&&(d.classList.contains('stage')||d.classList.contains('priority'))})}
 box.oninput=()=>{let q=box.value.trim().toLowerCase(),k=0;for(let s of stages){let r=s.querySelector('.round');let common=(s.firstElementChild.textContent+s.querySelector('.meta').textContent+(r?r.textContent:'')).toLowerCase().includes(q);s.hidden=!s.textContent.toLowerCase().includes(q);s.open=!!q&&!s.hidden;for(let d of s.querySelectorAll('details')){d.hidden=!common&&!d.textContent.toLowerCase().includes(q);d.open=!!q&&!d.hidden;if(!d.hidden)k++}}count.textContent=q?'相关条目 '+stages.filter(s=>!s.hidden).length+' 个':'';((q&&stages.find(s=>!s.hidden&&s.classList.contains('priority')))||document.querySelector('#list')).scrollIntoView()};
