@@ -288,11 +288,500 @@ flowchart TD
 <a href="#s6"><b>D1　准备</b>版本、隔离与恢复</a><a href="#s11"><b>D2　贯通目标</b>设计至连接实跑</a><a href="#s18"><b>D3　核验</b>汇总各工程实绩</a><a href="#s19"><b>D4　回归</b>按影响范围重测</a><a href="#s22"><b>D5　交付</b>先交还，再定稿</a></div>
 <p><small>时间可行性待核。D2 确认接口，并行推进后台、画面和 Case 草案。两端经 M1 放行后编译部署，核对加载版本 → 单体实跑与复原 → 连接实跑与复原。</small></p></section>
 <section id=map><h2>22 个阶段 · 点击名称展开</h2><div class=map><div><b>目标与判定</b><a href="#s1">01　实验目的</a><a href="#s2">02　实验对象</a><a href="#s3">03　合格标准</a><a href="#s4">04　历史标准答案</a></div><div><b>准备与隔离</b><a href="#s5">05　版本管理</a><a href="#s6">06　环境整备</a><a href="#s7">07　环境恢复</a><a href="#s8">08　依赖书</a><a href="#s9">09　Context</a><a href="#s10">10　Agent 隔离</a></div><div><b>设计与实现</b><a href="#s11">11　基本设计</a><a href="#s12">12　详细设计</a><a href="#s13">13　制造</a><a href="#s14">14　画面开发</a><a href="#s15">15　编译与部署</a></div><div><b>验证与修正</b><a href="#s16">16　单体测试</a><a href="#s17">17　连接测试</a><a href="#s18">18　实绩比较</a><a href="#s19">19　品质与回归</a></div><div><b>全程与交付</b><a href="#s20">20　成本与效率</a><a href="#s21">21　最终报告</a><a href="#s22">22　结束处理</a></div></div></section><section id=q><h2>启动前一次提齐 · 建议由你判断</h2><div class=grid><div class=card><b>01　选什么案件</b>等 011 提交四张表，确认正式代号、主案与备选、合并或分开。</div><div class=card><b>02　什么算独立完成</b>例行审批单列。人工补设计或改源码时，独立性不合格，综合评价最高 B。</div><div class=card><b>03　哪些差异可接受</b>确认 A 级门槛、必测范围及差异裁定人。</div><div class=card><b>04　授权到哪一步</b>TL 先查已有授权。只提交未覆盖的构建、部署、数据写入、恢复及人工执行安排。</div></div></section><details><summary>资源与审批 · 仍需 TL 核实</summary><p>全组日常 ¥3,000–5,000，实验日目标 ¥10,000 以内，日上限 ¥15,000，实验周 ¥40,000，一月 ¥100,000。</p><p>按五天均分为 ¥8,000／天。每日用实际剩余额度重算，计入并行和在途费用。只在任务事件更新，不启动 AI 轮询。</p><p>TL 与 018 须补齐各步执行人、复核人、授权人、版本路径、工时、费用、等待窗口及证据链接。按最长依赖路径加审批及恢复时间核验 D2 是否排得下。现阶段不填虚构数字。</p></details>
-<section id=list><h2>逐步推演 · 01–22 已复议 · 执行条件另核 <small id=count></small></h2><small>阶段列出目的、担当、时点和位置。展开动作查看方法、产物、检证及失败处理。职责为建议分工，所有结果待实证。</small><details class=stage id=s1><summary><em>01</em> 实验目的<span>TL · 3 步</span></summary><div class=meta><b>验证在限定输入下能否独立完成真实追加</b><br>目的已确认，按介入类型保留证据<br><small>TL　/　计划期　/　管理报告</small></div><div class=round><span class=tag>已确认</span>　<b>首要判据是生成的 Source 符合业务需求。Context 在整备时确认。</b><h3>六个问题，用哪些证据回答</h3><table><thead><tr><th>评价维度</th><th>要回答的问题</th><th>核验依据</th></tr></thead><tbody><tr><td>实用性</td><td>能否用于真实案件？</td><td>从委托到实际运行的交付记录</td></tr><tr><td>正确性</td><td>有没有漏改、多改、错改？</td><td>需求逐项对照、实测结果与历史差分</td></tr><tr><td>自动化</td><td>哪一步需要人介入？</td><td>审批、澄清、提醒、代做分类记录</td></tr><tr><td>效率</td><td>从收到依赖书到测试结束用了多久？</td><td>起止时刻、等待、返工和有效工时</td></tr><tr><td>经济性</td><td>一件案件要花多少钱？</td><td>按案件分摊直接与共用费用，避免重复计费</td></tr><tr><td>通用性</td><td>换案后能否沿用同一套流程？</td><td>另案独立复现，核对 Agent 版次和新增指令</td></tr></tbody></table><p><b>实验输入</b>　真实历史案件、改修前源码、正常委托资料和正式项目 Context。实际开发与测试会话隔离个人知识库、个人设置、历史答案和管理会话。</p><p><b>核验顺序</b>　每个工程审查前保留首版 → 制造后立即进行 M1 独立差分评价 → 编译及运行验证 → 最终综合比较。记录临时补充了什么知识、缺在哪份资料、影响了哪一步。</p><p><b>结论范围</b>　同轮联合改修可证明协作情况。没有换案复现时，通用性记为未验证。</p></div><details class=step id=p1-1><summary><em>01.1</em> 界定能力</summary><div class=grid><div class=card><b>前提</b>历史委托范围</div><div class=card><b>实施</b>分开列出设计、制造、单体、连接和画面职责</div><div class=card><b>成果物</b>验证范围表</div><div class=card><b>检证</b>逐项能指出成败证据</div></div><div class=warn><b>只生成脚本能算连接通过吗？</b>　仅记生成完成，实跑单列</div></details><details class=step id=p1-2><summary><em>01.2</em> 记录人为介入</summary><div class=grid><div class=card><b>前提</b>已知承认点</div><div class=card><b>实施</b>把例行审批、业务澄清、人工补设计分开计数</div><div class=card><b>成果物</b>介入分类表</div><div class=card><b>检证</b>每次帮助记录发生时间及影响</div></div><div class=warn><b>人工补了关键算法怎么办？</b>　标为辅助完成，保留干预前结果</div></details><details class=step id=p1-3><summary><em>01.3</em> 限定结论</summary><div class=grid><div class=card><b>前提</b>实验范围表</div><div class=card><b>实施</b>按商品、录入路径和环境写清未覆盖项</div><div class=card><b>成果物</b>结论模板</div><div class=card><b>检证</b>每个能力主张有可追踪样本</div></div><div class=warn><b>一个案件能证明全部商品吗？</b>　限定在本次验证范围</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s2">下一阶段 →</a></div></details><details class=stage id=s2><summary><em>02</em> 实验对象<span>011 · 3 步</span></summary><div class=meta><b>选近期、可复现、有独立证据的案件</b><br>商品正式代号及候选尚待确认<br><small>011　/　计划期拟选 · D1 核实　/　历史案件目录</small></div><div class=round><span class=tag>选案原则已定</span>　<b>具体案件及组合方式待 011 调查后决定</b><p>优先查近期 UST、BST 的项目追加案件，正式代号和商品映射由 011 核实。按开发环境实际版本至最新版的反映履历确定候选范围。</p><h3>候选筛选</h3><table><thead><tr><th>条件</th><th>判定标准</th></tr></thead><tbody><tr><td>必须满足</td><td>真实上线，改修前源码可取，改后成果可比，业务需求可还原，可编译且能实际测试。</td></tr><tr><td>优先考虑</td><td>模式有代表性、近期实施、外部依赖少。优先选 Agent 开发时未看过答案的案件，披露既有接触。</td></tr><tr><td>版本排查</td><td>举例：环境旧版之后依次有追加 A、业务改修 B、追加 C。选 C 前先核对 A、B 是否为必要前置，不能把整段差异算给 C。</td></tr></tbody></table><h3>两种方案都保留</h3><table><thead><tr><th>方案</th><th>可验证</th><th>选用条件与限制</th></tr></thead><tbody><tr><td>联合改修</td><td>多表识别、共通处理、并行合并与干扰</td><td>优先找历史真实联合案。若两案独立，先确认基线、需求及接口兼容，分别保留答案，不能虚构共同历史。</td></tr><tr><td>分别验证</td><td>标准案先贯通，再用另一商品复杂案验证复用</td><td>UST 先、BST 后仅为候选顺序。首案后若优化 Agent，登记版本，不能宣称原版无修改复用。</td></tr></tbody></table><details><summary>改修模式覆盖矩阵 · 14 项待调查</summary><h3>每格填有／无／不适用及依据，问号表示未知</h3><table><thead><tr><th>改修模式</th><th>候选 A</th><th>候选 B</th><th>候选 C</th></tr></thead><tbody><tr><td>DB 表项目追加</td><td>？</td><td>？</td><td>？</td></tr><tr><td>DDL</td><td>？</td><td>？</td><td>？</td></tr><tr><td>COPY 句</td><td>？</td><td>？</td><td>？</td></tr><tr><td>BL 改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>BT 改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>画面改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>CSV 上传</td><td>？</td><td>？</td><td>？</td></tr><tr><td>CSV 下载</td><td>？</td><td>？</td><td>？</td></tr><tr><td>初期值设定</td><td>？</td><td>？</td><td>？</td></tr><tr><td>单项检查</td><td>？</td><td>？</td><td>？</td></tr><tr><td>关联检查</td><td>？</td><td>？</td><td>？</td></tr><tr><td>子系统间接口</td><td>？</td><td>？</td><td>？</td></tr><tr><td>夜间批处理</td><td>？</td><td>？</td><td>？</td></tr><tr><td>仅重新编译</td><td>？</td><td>？</td><td>？</td></tr></tbody></table></details><p><b>011 四份输出</b>　历史案件一览、覆盖矩阵、版本及依赖关系表、选定理由及推荐顺序表。TL 汇总主案、备选及两方案的成本和风险，由你决定。</p></div><details class=step id=p2-1><summary><em>02.1</em> 核准商品</summary><div class=grid><div class=card><b>前提</b>旧调查及商品台账</div><div class=card><b>实施</b>按正式表名反查商品，核对口述别名</div><div class=card><b>成果物</b>商品映射</div><div class=card><b>检证</b>名称、表、所属系统一致</div></div><div class=warn><b>别名对应两张表？</b>　列出差异交 TL 确认</div></details><details class=step id=p2-2><summary><em>02.2</em> 筛选案件</summary><div class=grid><div class=card><b>前提</b>版本反映履历</div><div class=card><b>实施</b>按实际入版时间列候选，核实需求、前后版本及测试证据</div><div class=card><b>成果物</b>候选对照表</div><div class=card><b>检证</b>每案均有可定位的出处</div></div><div class=warn><b>最新案件缺改修前版？</b>　标明缺项并评估备选</div></details><details class=step id=p2-3><summary><em>02.3</em> 锁定样本</summary><div class=grid><div class=card><b>前提</b>候选表和可用窗口</div><div class=card><b>实施</b>比较画面、CSV、夜间路径及前置依赖，给出主案与备选</div><div class=card><b>成果物</b>选案理由</div><div class=card><b>检证</b>备选切换条件已明确</div></div><div class=warn><b>是否只挑容易成功的案例？</b>　列明未覆盖的复杂路径</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s3">下一阶段 →</a></div></details><details class=stage id=s3><summary><em>03</em> 合格标准<span>018 · 3 步</span></summary><div class=meta><b>在看到结果前确定判定方法</b><br>预算已定，等级与统计口径待确认<br><small>018　/　计划期　/　判定表</small></div><div class=round><span class="tag draft">待确认</span>　<b>建议 A 级合格，S 级为理想目标</b><p>M1 是最重要的里程碑。后台、画面和接口分别有证据且全部合格，核心目标基本达成。最终评级还须核验运行结果，最后评价自动化、时间、成本及通用性。任何未解决的品质问题均不能靠效率抵消。</p><h3>品质底线 · 在已确认范围内核验</h3><table><thead><tr><th>检查项</th><th>要求</th></tr></thead><tbody><tr><td>需求及设计</td><td>需求覆盖 100%，设计遗漏 0 件。</td></tr><tr><td>制造与构建</td><td>漏改、多改、错改、最终编译错误各 0 件。</td></tr><tr><td>单体与连接</td><td>两类必测 Case 各自全部实跑合格。缺测、跳过、证据不足不得计为通过。</td></tr><tr><td>回归与恢复</td><td>核验范围内二次障碍 0 件，环境恢复遗漏 0 件。</td></tr></tbody></table><h3>历史差异如何裁定</h3><table><thead><tr><th>差异</th><th>处理</th></tr></thead><tbody><tr><td>完全一致</td><td>该比较项合格，仍需业务检证。</td></tr><tr><td>实现等价</td><td>业务行为相同、符合规范且有证据时合格。</td></tr><tr><td>可能更优／原案有误</td><td>分别提交人工确认或单独分析，依据原始业务要求裁定。</td></tr><tr><td>漏改、多改、错改</td><td>不合格，修后保留原始结果。</td></tr><tr><td>原因不明</td><td>判定保留，列明缺失证据。</td></tr></tbody></table><h3>人工介入与首次合格率</h3><table><thead><tr><th>介入</th><th>判定建议</th></tr></thead><tbody><tr><td>工程承认、正常业务澄清、权限确认</td><td>允许，分别记录次数和等待时间。</td></tr><tr><td>人工提醒遗漏</td><td>记非计划介入，影响等级。</td></tr><tr><td>人工指导具体设计、修改源码或补写答案性期待值</td><td>独立开发能力不合格。最终品质合格时最高 B。</td></tr><tr><td>开发会话绕过正式输入取得历史答案</td><td>受影响实验无效。</td></tr></tbody></table><p><b>四个比例</b>　建议按工程冻结应验收项，分母相同。分列首次直接通过、仅经自动修正新增通过、经人工介入新增通过、最终复核通过。每项首次通过归因只计一次，最终状态另算。缺项不删，分母为零标不适用。</p><p><b>时间与成本</b>　正式开发至测试目标 1 个工作日，含整备和报告共 5 个工作日。实验日目标 ≤ ¥10,000，单日上限 ¥15,000，周预算 ¥40,000。非计划介入和无必要返工目标均为 0。预计触及硬上限先暂停，未完成保留判定。</p><h3>综合判定 · 按表从上到下检查</h3><table><thead><tr><th>结果</th><th>条件</th></tr></thead><tbody><tr><td>实验无效</td><td>答案泄露或关键实验前提遭破坏。</td></tr><tr><td>C</td><td>存在已确认且未解决的品质问题。缺测同时列出。</td></tr><tr><td>判定保留</td><td>必要检证未完成、证据不足或差异无法解释。</td></tr><tr><td>S</td><td>品质全通过，首次贯通，无非计划人工介入，成本和时间达标。</td></tr><tr><td>A</td><td>品质全通过，仅靠 Agent 自行修正完成，时间成本达标，无非计划人工介入。</td></tr><tr><td>B</td><td>品质最终通过，但需非计划人工辅助或未达时间、费用目标。</td></tr></tbody></table><h3>若联合改修 · 两个商品各判一次，整体再判一次</h3><table><thead><tr><th>检证项目</th><th>合格条件</th></tr></thead><tbody><tr><td>对象识别</td><td>两个目标均识别，无漏选、误选。</td></tr><tr><td>Context 整备前提</td><td>事前按商品核对并冻结。正式开发沿用该版本。</td></tr><tr><td>改修范围</td><td>各自必改对象全部覆盖。</td></tr><tr><td>共通程序</td><td>共通逻辑正确，不重复、不覆盖。</td></tr><tr><td>个别程序</td><td>各自业务规则正确，互不干扰。</td></tr><tr><td>测试 Case</td><td>两个商品分别覆盖，另验交叉影响。</td></tr><tr><td>成果物合并</td><td>合并后逐项核对，无遗漏、重复、覆盖。</td></tr><tr><td>实绩比较</td><td>逐商品对照原案，整体另查共通差异。</td></tr></tbody></table><p><b>整体通过建议</b>　两个商品和联合检查均达到 A 或 S 才能判整体合格。单项失败或保留须单列，不能取平均。另案复用还需确认未改 Agent、未加特例、仅替换正常输入和正式 Context。</p></div><details class=step id=p3-1><summary><em>03.1</em> 定义质量门槛</summary><div class=grid><div class=card><b>前提</b>委托范围</div><div class=card><b>实施</b>为每项需求分配编号，写出可观察的正确行为和禁止行为</div><div class=card><b>成果物</b>验收矩阵</div><div class=card><b>检证</b>每条要求至少有一个可区分对错的检查</div></div><div class=warn><b>程序未报错就算对吗？</b>　增加字段值和副作用核查</div></details><details class=step id=p3-2><summary><em>03.2</em> 定义状态</summary><div class=grid><div class=card><b>前提</b>历史判定口径</div><div class=card><b>实施</b>区分合格、不合格、未执行、证据不足及不适用</div><div class=card><b>成果物</b>状态字典</div><div class=card><b>检证</b>列明分母与排除理由</div></div><div class=warn><b>跳过项计入通过？</b>　按实际执行和覆盖分别统计</div></details><details class=step id=p3-3><summary><em>03.3</em> 锁定判定版本</summary><div class=grid><div class=card><b>前提</b>矩阵及审批人</div><div class=card><b>实施</b>在开发前登记版次，新增要求另记变更</div><div class=card><b>成果物</b>判定基线</div><div class=card><b>检证</b>保留首次判定依据</div></div><div class=warn><b>结果不符要改期待值？</b>　先查证据，批准后保留新旧两版</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s4">下一阶段 →</a></div></details><details class=stage id=s4><summary><em>04</em> 历史标准答案<span>018 · 3 步</span></summary><div class=meta><b>避免把旧缺陷当作正确结果</b><br>历史成果可能含后续修正<br><small>018　/　D1 封存 · M1 核验源码 · D3 综合核验　/　隔离核验区</small></div><div class=round><span class=tag>方针已确认</span>　<b>历史实绩用于比较，正式业务需求决定对错。</b>
+<section id=list><h2>逐步推演 · 01–22 已复议 · 执行条件另核 <small id=count></small></h2><small>阶段列出目的、担当、时点和位置。展开动作查看方法、产物、检证及失败处理。职责为建议分工，所有结果待实证。</small><details class=stage id=s1><summary><em>01</em> 实验目的<span>TL · 3 步</span></summary><div class=meta><b>验证在限定输入下能否独立完成真实追加</b><br>目的已确认，按介入类型保留证据<br><small>TL　/　计划期　/　管理报告</small></div><div class=round><span class=tag>已确认</span>　<b>首要判据是生成的 Source 符合业务需求。Context 在整备时确认。</b><h3>六个问题，用哪些证据回答</h3><table><thead><tr><th>评价维度</th><th>要回答的问题</th><th>核验依据</th></tr></thead><tbody><tr><td>实用性</td><td>能否用于真实案件？</td><td>从委托到实际运行的交付记录</td></tr><tr><td>正确性</td><td>有没有漏改、多改、错改？</td><td>需求逐项对照、实测结果与历史差分</td></tr><tr><td>自动化</td><td>哪一步需要人介入？</td><td>审批、澄清、提醒、代做分类记录</td></tr><tr><td>效率</td><td>从收到依赖书到测试结束用了多久？</td><td>起止时刻、等待、返工和有效工时</td></tr><tr><td>经济性</td><td>一件案件要花多少钱？</td><td>按案件分摊直接与共用费用，避免重复计费</td></tr><tr><td>通用性</td><td>换案后能否沿用同一套流程？</td><td>另案独立复现，核对 Agent 版次和新增指令</td></tr></tbody></table><p><b>实验输入</b>　真实历史案件、改修前源码、正常委托资料和正式项目 Context。实际开发与测试会话隔离个人知识库、个人设置、历史答案和管理会话。</p><p><b>核验顺序</b>　每个工程审查前保留首版 → 制造后立即进行 M1 独立差分评价 → 编译及运行验证 → 最终综合比较。记录临时补充了什么知识、缺在哪份资料、影响了哪一步。</p><p><b>结论范围</b>　同轮联合改修可证明协作情况。没有换案复现时，通用性记为未验证。</p></div><details class=step id=p1-1><summary><em>01.1</em> 界定能力</summary><div class=grid><div class=card><b>前提</b>历史委托范围</div><div class=card><b>实施</b>分开列出设计、制造、单体、连接和画面职责</div><div class=card><b>成果物</b>验证范围表</div><div class=card><b>检证</b>逐项能指出成败证据</div></div><div class=warn><b>只生成脚本能算连接通过吗？</b>　仅记生成完成，实跑单列</div></details><details class=step id=p1-2><summary><em>01.2</em> 记录人为介入</summary><div class=grid><div class=card><b>前提</b>已知承认点</div><div class=card><b>实施</b>把例行审批、业务澄清、人工补设计分开计数</div><div class=card><b>成果物</b>介入分类表</div><div class=card><b>检证</b>每次帮助记录发生时间及影响</div></div><div class=warn><b>人工补了关键算法怎么办？</b>　标为辅助完成，保留干预前结果</div></details><details class=step id=p1-3><summary><em>01.3</em> 限定结论</summary><div class=grid><div class=card><b>前提</b>实验范围表</div><div class=card><b>实施</b>按商品、录入路径和环境写清未覆盖项</div><div class=card><b>成果物</b>结论模板</div><div class=card><b>检证</b>每个能力主张有可追踪样本</div></div><div class=warn><b>一个案件能证明全部商品吗？</b>　限定在本次验证范围</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s2">下一阶段 →</a></div></details><details class=stage id=s2><summary><em>02</em> 实验对象<span>011 · 3 步</span></summary><div class=meta><b>选近期、可复现、有独立证据的案件</b><br>商品正式代号及候选尚待确认<br><small>011　/　计划期拟选 · D1 核实　/　历史案件目录</small></div><div class=round><span class=tag>选案原则已定</span>　<b>具体案件及组合方式待 011 调查后决定</b><p>按<a href="#s5">第 5 项版本优先级</a>复用 011 的候选清单。优先查近期 UST、BST 的项目追加案件，正式代号和商品映射由 011 核实。按开发环境实际版本至最新版的反映履历确定候选范围。</p><h3>候选筛选</h3><table><thead><tr><th>条件</th><th>判定标准</th></tr></thead><tbody><tr><td>必须满足</td><td>真实上线，改修前源码可取，改后成果可比，业务需求可还原，可编译且能实际测试。</td></tr><tr><td>优先考虑</td><td>模式有代表性、近期实施、外部依赖少。优先选 Agent 开发时未看过答案的案件，披露既有接触。</td></tr><tr><td>版本排查</td><td>举例：环境旧版之后依次有追加 A、业务改修 B、追加 C。选 C 前先核对 A、B 是否为必要前置，不能把整段差异算给 C。</td></tr></tbody></table><h3>两种方案都保留</h3><table><thead><tr><th>方案</th><th>可验证</th><th>选用条件与限制</th></tr></thead><tbody><tr><td>联合改修</td><td>多表识别、共通处理、并行合并与干扰</td><td>优先找历史真实联合案。若两案独立，先确认基线、需求及接口兼容，分别保留答案，不能虚构共同历史。</td></tr><tr><td>分别验证</td><td>标准案先贯通，再用另一商品复杂案验证复用</td><td>UST 先、BST 后仅为候选顺序。首案后若优化 Agent，登记版本，不能宣称原版无修改复用。</td></tr></tbody></table><details><summary>改修模式覆盖矩阵 · 14 项待调查</summary><h3>每格填有／无／不适用及依据，问号表示未知</h3><table><thead><tr><th>改修模式</th><th>候选 A</th><th>候选 B</th><th>候选 C</th></tr></thead><tbody><tr><td>DB 表项目追加</td><td>？</td><td>？</td><td>？</td></tr><tr><td>DDL</td><td>？</td><td>？</td><td>？</td></tr><tr><td>COPY 句</td><td>？</td><td>？</td><td>？</td></tr><tr><td>BL 改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>BT 改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>画面改修</td><td>？</td><td>？</td><td>？</td></tr><tr><td>CSV 上传</td><td>？</td><td>？</td><td>？</td></tr><tr><td>CSV 下载</td><td>？</td><td>？</td><td>？</td></tr><tr><td>初期值设定</td><td>？</td><td>？</td><td>？</td></tr><tr><td>单项检查</td><td>？</td><td>？</td><td>？</td></tr><tr><td>关联检查</td><td>？</td><td>？</td><td>？</td></tr><tr><td>子系统间接口</td><td>？</td><td>？</td><td>？</td></tr><tr><td>夜间批处理</td><td>？</td><td>？</td><td>？</td></tr><tr><td>仅重新编译</td><td>？</td><td>？</td><td>？</td></tr></tbody></table></details><p><b>011 四份输出</b>　历史案件一览、覆盖矩阵、版本及依赖关系表、选定理由及推荐顺序表。TL 汇总主案、备选及两方案的成本和风险，由你决定。</p></div><details class=step id=p2-1><summary><em>02.1</em> 核准商品</summary><div class=grid><div class=card><b>前提</b>旧调查及商品台账</div><div class=card><b>实施</b>按正式表名反查商品，核对口述别名</div><div class=card><b>成果物</b>商品映射</div><div class=card><b>检证</b>名称、表、所属系统一致</div></div><div class=warn><b>别名对应两张表？</b>　列出差异交 TL 确认</div></details><details class=step id=p2-2><summary><em>02.2</em> 筛选案件</summary><div class=grid><div class=card><b>前提</b>版本反映履历</div><div class=card><b>实施</b>按实际入版时间列候选，核实需求、前后版本及测试证据</div><div class=card><b>成果物</b>候选对照表</div><div class=card><b>检证</b>每案均有可定位的出处</div></div><div class=warn><b>最新案件缺改修前版？</b>　标明缺项并评估备选</div></details><details class=step id=p2-3><summary><em>02.3</em> 锁定样本</summary><div class=grid><div class=card><b>前提</b>候选表和可用窗口</div><div class=card><b>实施</b>比较画面、CSV、夜间路径及前置依赖，给出主案与备选</div><div class=card><b>成果物</b>选案理由</div><div class=card><b>检证</b>备选切换条件已明确</div></div><div class=warn><b>是否只挑容易成功的案例？</b>　列明未覆盖的复杂路径</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s3">下一阶段 →</a></div></details><details class=stage id=s3><summary><em>03</em> 合格标准<span>018 · 3 步</span></summary><div class=meta><b>在看到结果前确定判定方法</b><br>预算已定，等级与统计口径待确认<br><small>018　/　计划期　/　判定表</small></div><div class=round><span class="tag draft">待确认</span>　<b>建议 A 级合格，S 级为理想目标</b><p>M1 是最重要的里程碑。后台、画面和接口分别有证据且全部合格，核心目标基本达成。最终评级还须核验运行结果，最后评价自动化、时间、成本及通用性。任何未解决的品质问题均不能靠效率抵消。</p><h3>品质底线 · 在已确认范围内核验</h3><table><thead><tr><th>检查项</th><th>要求</th></tr></thead><tbody><tr><td>需求及设计</td><td>需求覆盖 100%，设计遗漏 0 件。</td></tr><tr><td>制造与构建</td><td>漏改、多改、错改、最终编译错误各 0 件。</td></tr><tr><td>单体与连接</td><td>两类必测 Case 各自全部实跑合格。缺测、跳过、证据不足不得计为通过。</td></tr><tr><td>回归与恢复</td><td>核验范围内二次障碍 0 件，环境恢复遗漏 0 件。</td></tr></tbody></table><h3>历史差异如何裁定</h3><table><thead><tr><th>差异</th><th>处理</th></tr></thead><tbody><tr><td>完全一致</td><td>该比较项合格，仍需业务检证。</td></tr><tr><td>实现等价</td><td>业务行为相同、符合规范且有证据时合格。</td></tr><tr><td>可能更优／原案有误</td><td>分别提交人工确认或单独分析，依据原始业务要求裁定。</td></tr><tr><td>漏改、多改、错改</td><td>不合格，修后保留原始结果。</td></tr><tr><td>原因不明</td><td>判定保留，列明缺失证据。</td></tr></tbody></table><h3>人工介入与首次合格率</h3><table><thead><tr><th>介入</th><th>判定建议</th></tr></thead><tbody><tr><td>工程承认、正常业务澄清、权限确认</td><td>允许，分别记录次数和等待时间。</td></tr><tr><td>人工提醒遗漏</td><td>记非计划介入，影响等级。</td></tr><tr><td>人工指导具体设计、修改源码或补写答案性期待值</td><td>独立开发能力不合格。最终品质合格时最高 B。</td></tr><tr><td>开发会话绕过正式输入取得历史答案</td><td>受影响实验无效。</td></tr></tbody></table><p><b>四个比例</b>　建议按工程冻结应验收项，分母相同。分列首次直接通过、仅经自动修正新增通过、经人工介入新增通过、最终复核通过。每项首次通过归因只计一次，最终状态另算。缺项不删，分母为零标不适用。</p><p><b>时间与成本</b>　正式开发至测试目标 1 个工作日，含整备和报告共 5 个工作日。实验日目标 ≤ ¥10,000，单日上限 ¥15,000，周预算 ¥40,000。非计划介入和无必要返工目标均为 0。预计触及硬上限先暂停，未完成保留判定。</p><h3>综合判定 · 按表从上到下检查</h3><table><thead><tr><th>结果</th><th>条件</th></tr></thead><tbody><tr><td>实验无效</td><td>答案泄露或关键实验前提遭破坏。</td></tr><tr><td>C</td><td>存在已确认且未解决的品质问题。缺测同时列出。</td></tr><tr><td>判定保留</td><td>必要检证未完成、证据不足或差异无法解释。</td></tr><tr><td>S</td><td>品质全通过，首次贯通，无非计划人工介入，成本和时间达标。</td></tr><tr><td>A</td><td>品质全通过，仅靠 Agent 自行修正完成，时间成本达标，无非计划人工介入。</td></tr><tr><td>B</td><td>品质最终通过，但需非计划人工辅助或未达时间、费用目标。</td></tr></tbody></table><h3>若联合改修 · 两个商品各判一次，整体再判一次</h3><table><thead><tr><th>检证项目</th><th>合格条件</th></tr></thead><tbody><tr><td>对象识别</td><td>两个目标均识别，无漏选、误选。</td></tr><tr><td>Context 整备前提</td><td>事前按商品核对并冻结。正式开发沿用该版本。</td></tr><tr><td>改修范围</td><td>各自必改对象全部覆盖。</td></tr><tr><td>共通程序</td><td>共通逻辑正确，不重复、不覆盖。</td></tr><tr><td>个别程序</td><td>各自业务规则正确，互不干扰。</td></tr><tr><td>测试 Case</td><td>两个商品分别覆盖，另验交叉影响。</td></tr><tr><td>成果物合并</td><td>合并后逐项核对，无遗漏、重复、覆盖。</td></tr><tr><td>实绩比较</td><td>逐商品对照原案，整体另查共通差异。</td></tr></tbody></table><p><b>整体通过建议</b>　两个商品和联合检查均达到 A 或 S 才能判整体合格。单项失败或保留须单列，不能取平均。另案复用还需确认未改 Agent、未加特例、仅替换正常输入和正式 Context。</p></div><details class=step id=p3-1><summary><em>03.1</em> 定义质量门槛</summary><div class=grid><div class=card><b>前提</b>委托范围</div><div class=card><b>实施</b>为每项需求分配编号，写出可观察的正确行为和禁止行为</div><div class=card><b>成果物</b>验收矩阵</div><div class=card><b>检证</b>每条要求至少有一个可区分对错的检查</div></div><div class=warn><b>程序未报错就算对吗？</b>　增加字段值和副作用核查</div></details><details class=step id=p3-2><summary><em>03.2</em> 定义状态</summary><div class=grid><div class=card><b>前提</b>历史判定口径</div><div class=card><b>实施</b>区分合格、不合格、未执行、证据不足及不适用</div><div class=card><b>成果物</b>状态字典</div><div class=card><b>检证</b>列明分母与排除理由</div></div><div class=warn><b>跳过项计入通过？</b>　按实际执行和覆盖分别统计</div></details><details class=step id=p3-3><summary><em>03.3</em> 锁定判定版本</summary><div class=grid><div class=card><b>前提</b>矩阵及审批人</div><div class=card><b>实施</b>在开发前登记版次，新增要求另记变更</div><div class=card><b>成果物</b>判定基线</div><div class=card><b>检证</b>保留首次判定依据</div></div><div class=warn><b>结果不符要改期待值？</b>　先查证据，批准后保留新旧两版</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s4">下一阶段 →</a></div></details><details class=stage id=s4><summary><em>04</em> 历史标准答案<span>018 · 3 步</span></summary><div class=meta><b>避免把旧缺陷当作正确结果</b><br>历史成果可能含后续修正<br><small>018　/　D1 封存 · M1 核验源码 · D3 综合核验　/　隔离核验区</small></div><div class=round><span class=tag>方针已确认</span>　<b>历史实绩用于比较，正式业务需求决定对错。</b>
 <div class=meta>① 正式业务需求与已确认规则　→　② 最终批准的设计　→　③ 上线源码及实测结果</div>
 <p>发生冲突时，先核对规则适用日期和历史 QA。依据不足的单列待裁定。历史漏测的业务路径仍须独立设计检查。</p>
-<div class=grid><div class=card><b>开发侧 · 只取允许输入</b>原始需求、改修前源码和正式 Context。各工程首次生成即留存，分别记录审查、修正和放行版本。</div><div class=card><b>核验侧 · 独立保管答案</b>011 取证，018 整理，TL 核对权限。整备人员可用历史实绩生成和核对 Context。核验人提前封存，两端分别冻结后由核验方在 M1 比较源码，后续汇总全工程实绩。开发会话不接收答案。</div></div><details><summary>九类资料与比较目的</summary><h3>资料一览</h3><table><thead><tr><th>资料</th><th>查什么</th></tr></thead><tbody><tr><td>原始依赖书、业务 QA</td><td>业务规则、适用条件及变更时间</td></tr><tr><td>基本设计</td><td>范围与业务决定</td></tr><tr><td>详细设计</td><td>逐个改修点的处理方法</td></tr><tr><td>改修前后 Source</td><td>真实改修差分，剔除无关改动</td></tr><tr><td>改修前后 DDL</td><td>字段定义、默认值与约束</td></tr><tr><td>单体 Case、数据及结果</td><td>程序覆盖、边界和期待值</td></tr><tr><td>连接 Case、结果及证据</td><td>业务链路与实际输出</td></tr><tr><td>Review 指摘及回复</td><td>已知误区和处理依据</td></tr><tr><td>障碍票与修正履历</td><td>原缺陷、修复范围及回归风险</td></tr></tbody></table></details><p><b>保留两个历史时点</b>　原上线版用于还原当时交付，障碍修正版用于核对最终行为。后续新增需求另列，不追溯计为原案漏改。</p><details><summary>五份成果与逐点记录格式</summary><p>资料一览 · 前后差分一览 · 逐改修点标准答案 · 障碍及指摘一览 · 隔离与访问记录</p><p>每个改修点一行。记录编号、需求 ID、对象、历史处理、正确行为及依据、AI 首轮结果、差异、判定和复核人。没有实绩时保留空白。</p></details></div><details class=step id=p4-1><summary><em>04.1</em> 确定比较区间</summary><div class=grid><div class=card><b>前提</b>案件号及反映日期</div><div class=card><b>实施</b>配对实施前、实施后版本，剥离别案改动</div><div class=card><b>成果物</b>历史差分目录</div><div class=card><b>检证</b>差异均能回到该案或标为待定</div></div><div class=warn><b>两案合并发布？</b>　按改修记录分离，无法分离则限范围</div></details><details class=step id=p4-2><summary><em>04.2</em> 独立核对答案</summary><div class=grid><div class=card><b>前提</b>原始需求和历史 QA</div><div class=card><b>实施</b>交独立核验人核对业务规则与历史实现</div><div class=card><b>成果物</b>争议清单</div><div class=card><b>检证</b>每项冲突有出处和处理人</div></div><div class=warn><b>历史实现违反规则？</b>　保留冲突，不要求复刻旧错误</div></details><details class=step id=p4-3><summary><em>04.3</em> 封存与解封</summary><div class=grid><div class=card><b>前提</b>核验材料清单</div><div class=card><b>实施</b>隔离历史成品和相关会话，记录版本及访问人</div><div class=card><b>成果物</b>答案封存清单</div><div class=card><b>检证</b>各端冻结早于该端的历史差分比较，执行会话始终隔离</div></div><div class=warn><b>开发者提前看到答案？</b>　记录污染范围，不能声称独立完成</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s5">下一阶段 →</a></div></details><details class=stage id=s5><summary><em>05</em> 版本管理<span>011 · 3 步</span></summary><div class=meta><b>确保实验起点与历史改修前可比</b><br>先按 <a href="#version993">993 专项</a> 核对 011 已有证据和两套取码机制<br><small>011　/　D1　/　源码履历</small></div><div class=round><span class=tag>方针已确认</span>　<b>优先选开发环境与历史改修前版本一致的案件。</b><p>存在差异时由 011 先查影响。无影响且证据充分可保留，有影响须先解决，影响不明暂缓该案。</p><h3>五个版本</h3><table><thead><tr><th>标识</th><th>版本</th><th>使用目的</th></tr></thead><tbody><tr><td>V0</td><td>当前开发环境</td><td>核实实际起点及共用关系</td></tr><tr><td>V1</td><td>历史改修前</td><td>标准起点</td></tr><tr><td>V2</td><td>历史改修后</td><td>历史交付基准，后续修正版另记</td></tr><tr><td>V3</td><td>当前最新版</td><td>排查后续改修，防止混入</td></tr><tr><td>V4</td><td>AI 改修后</td><td>保留首轮与修正版</td></tr></tbody></table><div class=grid><div class=card><b>历史差分</b>V1 → V2</div><div class=card><b>实验差分</b>实际冻结起点 → V4</div></div>
-<p>起点与 V1 相同时直接比较两组差分。若保留经核实无影响的版差，另记实际起点与 V1 的差异，避免把已有差异计为 AI 改修。</p><details><summary>三种处理方案与冻结清单</summary><p>优先换选起点一致的案件。其次在隔离副本只补必要前置依赖。整环境回退风险高，须另做影响评价和授权。</p><p>先查前置业务改修、共通程序及接口依赖。每个对象记录 V0～V4 的来源、路径、取得日期、大小、校验值、版本证据、影响及处置。联合案对共通对象单独核对。</p><h3>分工</h3><table><thead><tr><th>担当</th><th>对象</th></tr></thead><tbody><tr><td>011</td><td>BL、BT、COPY、SQL、DDL、编译模块、部署与实际加载路径</td></tr><tr><td>024</td><td>画面源码、构建依赖、部署资源与实际加载版本</td></tr><tr><td>018</td><td>三份 Context、Agent、Skill、脚本及规则</td></tr><tr><td>各工程担当</td><td>测试框架、工具及其配置</td></tr><tr><td>TL</td><td>核准依赖书、运行配置及整体冻结清单</td></tr></tbody></table><p>正式开发前冻结上述版本。变更时登记原因、改前改后版本、影响范围、批准记录和重验项目，保留首次结果。</p></details></div><details class=step id=p5-1><summary><em>05.1</em> 核对三份源码及版本库定位点</summary><div class=grid><div class=card><b>前提</b>环境、实际参照、历史前版与版本库定位记录</div><div class=card><b>实施</b>按相对路径比对版本、内容指纹和关键字段</div><div class=card><b>成果物</b>三方差异表</div><div class=card><b>检证</b>每个目标文件有来源</div></div><div class=warn><b>时间戳相同就能用？</b>　核对内容与变更历史</div></details><details class=step id=p5-2><summary><em>05.2</em> 拆出中间改修</summary><div class=grid><div class=card><b>前提</b>历次发布记录</div><div class=card><b>实施</b>区分前置依赖、无关变更及后续变更</div><div class=card><b>成果物</b>依赖清单</div><div class=card><b>检证</b>关键接口和表结构能互相匹配</div></div><div class=warn><b>旧版缺前置字段？</b>　改选兼容起点或备选案</div></details><details class=step id=p5-3><summary><em>05.3</em> 固定输入版本</summary><div class=grid><div class=card><b>前提</b>已核准源码</div><div class=card><b>实施</b>在隔离目录建立改修前参照，核验实际链接目标</div><div class=card><b>成果物</b>输入清单</div><div class=card><b>检证</b>不存在误读最新版的路径</div></div><div class=warn><b>符号链接指向共享最新版？</b>　阻止该输入交付，修正隔离方案</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s6">下一阶段 →</a></div></details><details class=stage id=s6><summary><em>06</em> 环境整备<span>011 · 3 步</span></summary><div class=meta><b>保证各端运行在同一实验条件下</b><br>现用环境需先释放<br><small>011　/　D1　/　开发环境与隔离区</small></div><div class=round><span class=tag>方针已确认</span>　<b>验证可开发、可编译、可测试、可恢复，并保护共享环境。</b>
+<div class=grid><div class=card><b>开发侧 · 只取允许输入</b>原始需求、改修前源码和正式 Context。各工程首次生成即留存，分别记录审查、修正和放行版本。</div><div class=card><b>核验侧 · 独立保管答案</b>011 取证，018 整理，TL 核对权限。整备人员可用历史实绩生成和核对 Context。核验人提前封存，两端分别冻结后由核验方在 M1 比较源码，后续汇总全工程实绩。开发会话不接收答案。</div></div><details><summary>九类资料与比较目的</summary><h3>资料一览</h3><table><thead><tr><th>资料</th><th>查什么</th></tr></thead><tbody><tr><td>原始依赖书、业务 QA</td><td>业务规则、适用条件及变更时间</td></tr><tr><td>基本设计</td><td>范围与业务决定</td></tr><tr><td>详细设计</td><td>逐个改修点的处理方法</td></tr><tr><td>改修前后 Source</td><td>真实改修差分，剔除无关改动</td></tr><tr><td>改修前后 DDL</td><td>字段定义、默认值与约束</td></tr><tr><td>单体 Case、数据及结果</td><td>程序覆盖、边界和期待值</td></tr><tr><td>连接 Case、结果及证据</td><td>业务链路与实际输出</td></tr><tr><td>Review 指摘及回复</td><td>已知误区和处理依据</td></tr><tr><td>障碍票与修正履历</td><td>原缺陷、修复范围及回归风险</td></tr></tbody></table></details><p><b>保留两个历史时点</b>　原上线版用于还原当时交付，障碍修正版用于核对最终行为。后续新增需求另列，不追溯计为原案漏改。</p><details><summary>五份成果与逐点记录格式</summary><p>资料一览 · 前后差分一览 · 逐改修点标准答案 · 障碍及指摘一览 · 隔离与访问记录</p><p>每个改修点一行。记录编号、需求 ID、对象、历史处理、正确行为及依据、AI 首轮结果、差异、判定和复核人。没有实绩时保留空白。</p></details></div><details class=step id=p4-1><summary><em>04.1</em> 确定比较区间</summary><div class=grid><div class=card><b>前提</b>案件号及反映日期</div><div class=card><b>实施</b>配对实施前、实施后版本，剥离别案改动</div><div class=card><b>成果物</b>历史差分目录</div><div class=card><b>检证</b>差异均能回到该案或标为待定</div></div><div class=warn><b>两案合并发布？</b>　按改修记录分离，无法分离则限范围</div></details><details class=step id=p4-2><summary><em>04.2</em> 独立核对答案</summary><div class=grid><div class=card><b>前提</b>原始需求和历史 QA</div><div class=card><b>实施</b>交独立核验人核对业务规则与历史实现</div><div class=card><b>成果物</b>争议清单</div><div class=card><b>检证</b>每项冲突有出处和处理人</div></div><div class=warn><b>历史实现违反规则？</b>　保留冲突，不要求复刻旧错误</div></details><details class=step id=p4-3><summary><em>04.3</em> 封存与解封</summary><div class=grid><div class=card><b>前提</b>核验材料清单</div><div class=card><b>实施</b>隔离历史成品和相关会话，记录版本及访问人</div><div class=card><b>成果物</b>答案封存清单</div><div class=card><b>检证</b>各端冻结早于该端的历史差分比较，执行会话始终隔离</div></div><div class=warn><b>开发者提前看到答案？</b>　记录污染范围，不能声称独立完成</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s5">下一阶段 →</a></div></details><details class=stage id=s5><summary><em>05</em> 版本管理<span>011 · 3 步</span></summary><div class=meta><b>确保实验起点与历史改修前可比</b><br>先按 <a href="#version993">993 专项</a> 核对 011 已有证据和两套取码机制<br><small>011　/　D1　/　源码履历</small></div><div class=round><span class=tag>方针已确认</span>　<b>优先选开发环境与历史改修前版本一致的案件。</b><p>TL 先索引 011 已有调查。证据适用即复用，仅补缺失、过期或发生变化的部分。</p><h3>第三轮 01　版本一致性 · 988</h3><h3>M0 如何选案</h3><table><thead><tr><th>类别</th><th>准入依据</th></tr></thead><tbody><tr><td>优先采用</td><td>本次改修和依赖范围内，历史改前与开发环境、Framework 实际读取内容完全一致，能追溯到版本库定位点。</td></tr><tr><td>可采用</td><td>逐项列明差异、受影响路径、排除影响的理由及证据号。核实不改变追加范围、接口、编译结果或预期业务行为，单列原有差异。</td></tr><tr><td>暂缓</td><td>无法排除影响或缺少必要证据。已知有影响时评估隔离重现的成本，难以重现或代价过高则换案。不得自行回退共享环境。</td></tr></tbody></table><details><summary>图一　历史起点与实验起点</summary><p>图示为完全一致的优先路径。证据充分的无影响差异按下图处理。</p><div class=chart992><svg role="img" aria-label="图一　历史起点与实验起点" style="width:min(100%,906px);min-width:min(906px,580px);height:auto"
+ viewBox="0.00 0.00 724.96 390.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="v988-1-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 384.48)">
+
+<g id="v988-1-node1" class="node">
+<title>A</title>
+<path fill="#ffcc80" stroke="#d97706" stroke-width="3" d="M155,-378C155,-378 12,-378 12,-378 6,-378 0,-372 0,-366 0,-366 0,-354 0,-354 0,-348 6,-342 12,-342 12,-342 155,-342 155,-342 161,-342 167,-348 167,-354 167,-354 167,-366 167,-366 167,-372 161,-378 155,-378"/>
+<text text-anchor="middle" x="83.5" y="-356.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">过去Tema改修前的版本</text>
+</g>
+
+<g id="v988-1-node2" class="node">
+<title>B</title>
+<path fill="#edf4fc" stroke="#7896af" d="M122.5,-319C122.5,-319 44.5,-319 44.5,-319 38.5,-319 32.5,-313 32.5,-307 32.5,-307 32.5,-295 32.5,-295 32.5,-289 38.5,-283 44.5,-283 44.5,-283 122.5,-283 122.5,-283 128.5,-283 134.5,-289 134.5,-295 134.5,-295 134.5,-307 134.5,-307 134.5,-313 128.5,-319 122.5,-319"/>
+<text text-anchor="middle" x="83.5" y="-297.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">过去人工开发</text>
+</g>
+
+<g id="v988-1-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M83.5,-341.9C83.5,-336.83 83.5,-331.18 83.5,-325.76"/>
+<polygon fill="#436884" stroke="#436884" points="85.78,-325.59 83.5,-319.09 81.23,-325.59 85.78,-325.59"/>
+</g>
+
+<g id="v988-1-node5" class="node">
+<title>G</title>
+<polygon fill="#edf4fc" stroke="#7896af" points="257.5,-319 150.76,-301 257.5,-283 364.24,-301 257.5,-319"/>
+<text text-anchor="middle" x="257.5" y="-297.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">版本一致性确认</text>
+</g>
+
+<g id="v988-1-edge6" class="edge">
+<title>A&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M135.71,-341.9C161.71,-333.38 192.68,-323.23 216.88,-315.3"/>
+<polygon fill="#436884" stroke="#436884" points="217.73,-317.42 223.2,-313.24 216.32,-313.1 217.73,-317.42"/>
+</g>
+
+<g id="v988-1-node3" class="node">
+<title>C</title>
+<path fill="#edf4fc" stroke="#7896af" d="M212,-201C212,-201 69,-201 69,-201 63,-201 57,-195 57,-189 57,-189 57,-177 57,-177 57,-171 63,-165 69,-165 69,-165 212,-165 212,-165 218,-165 224,-171 224,-177 224,-177 224,-189 224,-189 224,-195 218,-201 212,-201"/>
+<text text-anchor="middle" x="140.5" y="-179.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">过去Tema改修后的版本</text>
+</g>
+
+<g id="v988-1-edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M91.91,-282.88C101.76,-262.84 118.13,-229.53 129.11,-207.18"/>
+<polygon fill="#436884" stroke="#436884" points="131.23,-208.02 132.05,-201.19 127.15,-206.02 131.23,-208.02"/>
+</g>
+
+<g id="v988-1-node11" class="node">
+<title>K</title>
+<polygon fill="#dbeafe" stroke="#7896af" points="159.5,-36 72.36,-18 159.5,0 246.64,-18 159.5,-36"/>
+<text text-anchor="middle" x="159.5" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">M1 差分比较</text>
+</g>
+
+<g id="v988-1-edge10" class="edge">
+<title>C&#45;&gt;K</title>
+<path fill="none" stroke="#436884" d="M142.5,-164.86C145.91,-135.56 152.88,-75.78 156.75,-42.57"/>
+<polygon fill="#436884" stroke="#436884" points="159.04,-42.63 157.53,-35.91 154.52,-42.1 159.04,-42.63"/>
+</g>
+
+<g id="v988-1-node4" class="node">
+<title>D</title>
+<path fill="#edf4fc" stroke="#7896af" d="M302,-378C302,-378 195,-378 195,-378 189,-378 183,-372 183,-366 183,-366 183,-354 183,-354 183,-348 189,-342 195,-342 195,-342 302,-342 302,-342 308,-342 314,-348 314,-354 314,-354 314,-366 314,-366 314,-372 308,-378 302,-378"/>
+<text text-anchor="middle" x="248.5" y="-356.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">当前开发环境版本</text>
+</g>
+
+<g id="v988-1-edge3" class="edge">
+<title>D&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M251.2,-341.9C252.02,-336.73 252.93,-330.97 253.79,-325.47"/>
+<polygon fill="#436884" stroke="#436884" points="256.1,-325.47 254.86,-318.7 251.6,-324.76 256.1,-325.47"/>
+</g>
+
+<g id="v988-1-node8" class="node">
+<title>H</title>
+<path fill="#bbf7d0" stroke="#7896af" d="M306,-248C306,-248 199,-248 199,-248 193,-248 187,-242 187,-236 187,-236 187,-224 187,-224 187,-218 193,-212 199,-212 199,-212 306,-212 306,-212 312,-212 318,-218 318,-224 318,-224 318,-236 318,-236 318,-242 312,-248 306,-248"/>
+<text text-anchor="middle" x="252.5" y="-226.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">本次实验开发起点</text>
+</g>
+
+<g id="v988-1-edge7" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M256.26,-282.94C255.65,-274.47 254.9,-264.08 254.23,-254.83"/>
+<polygon fill="#436884" stroke="#436884" points="256.5,-254.66 253.76,-248.34 251.96,-254.99 256.5,-254.66"/>
+<text text-anchor="middle" x="280" y="-262.4" font-family="Noto Sans CJK SC" font-size="12.00">确认一致</text>
+</g>
+
+<g id="v988-1-node6" class="node">
+<title>E</title>
+<path fill="#edf4fc" stroke="#7896af" d="M524.5,-378C524.5,-378 342.5,-378 342.5,-378 336.5,-378 330.5,-372 330.5,-366 330.5,-366 330.5,-354 330.5,-354 330.5,-348 336.5,-342 342.5,-342 342.5,-342 524.5,-342 524.5,-342 530.5,-342 536.5,-348 536.5,-354 536.5,-354 536.5,-366 536.5,-366 536.5,-372 530.5,-378 524.5,-378"/>
+<text text-anchor="middle" x="433.5" y="-356.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">Framework取得的参照Source</text>
+</g>
+
+<g id="v988-1-edge4" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M380.69,-341.9C354.39,-333.38 323.06,-323.23 298.58,-315.3"/>
+<polygon fill="#436884" stroke="#436884" points="299.08,-313.07 292.19,-313.24 297.67,-317.4 299.08,-313.07"/>
+</g>
+
+<g id="v988-1-node7" class="node">
+<title>F</title>
+<path fill="#edf4fc" stroke="#7896af" d="M700,-378C700,-378 565,-378 565,-378 559,-378 553,-372 553,-366 553,-366 553,-354 553,-354 553,-348 559,-342 565,-342 565,-342 700,-342 700,-342 706,-342 712,-348 712,-354 712,-354 712,-366 712,-366 712,-372 706,-378 700,-378"/>
+<text text-anchor="middle" x="632.5" y="-356.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">版本管理系统指定版本</text>
+</g>
+
+<g id="v988-1-edge5" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M552.91,-343.43C550.07,-342.94 547.26,-342.46 544.5,-342 468.52,-329.38 380.77,-317.54 322.5,-310.07"/>
+<polygon fill="#436884" stroke="#436884" points="322.64,-307.8 315.9,-309.23 322.06,-312.31 322.64,-307.8"/>
+</g>
+
+<g id="v988-1-node9" class="node">
+<title>I</title>
+<path fill="#edf4fc" stroke="#7896af" d="M280.5,-154C280.5,-154 194.5,-154 194.5,-154 188.5,-154 182.5,-148 182.5,-142 182.5,-142 182.5,-130 182.5,-130 182.5,-124 188.5,-118 194.5,-118 194.5,-118 280.5,-118 280.5,-118 286.5,-118 292.5,-124 292.5,-130 292.5,-130 292.5,-142 292.5,-142 292.5,-148 286.5,-154 280.5,-154"/>
+<text text-anchor="middle" x="237.5" y="-132.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">Agent自主开发</text>
+</g>
+
+<g id="v988-1-edge8" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M249.68,-211.7C247.33,-197.3 243.97,-176.67 241.37,-160.74"/>
+<polygon fill="#436884" stroke="#436884" points="243.6,-160.28 240.31,-154.23 239.11,-161.01 243.6,-160.28"/>
+</g>
+
+<g id="v988-1-node10" class="node">
+<title>J</title>
+<path fill="#edf4fc" stroke="#7896af" d="M269.5,-95C269.5,-95 191.5,-95 191.5,-95 185.5,-95 179.5,-89 179.5,-83 179.5,-83 179.5,-71 179.5,-71 179.5,-65 185.5,-59 191.5,-59 191.5,-59 269.5,-59 269.5,-59 275.5,-59 281.5,-65 281.5,-71 281.5,-71 281.5,-83 281.5,-83 281.5,-89 275.5,-95 269.5,-95"/>
+<text text-anchor="middle" x="230.5" y="-73.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">本次开发成果</text>
+</g>
+
+<g id="v988-1-edge9" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M235.4,-117.9C234.78,-112.83 234.08,-107.18 233.42,-101.76"/>
+<polygon fill="#436884" stroke="#436884" points="235.65,-101.26 232.6,-95.09 231.13,-101.82 235.65,-101.26"/>
+</g>
+
+<g id="v988-1-edge11" class="edge">
+<title>J&#45;&gt;K</title>
+<path fill="none" stroke="#436884" d="M209.2,-58.9C200.54,-51.95 190.53,-43.91 181.77,-36.88"/>
+<polygon fill="#436884" stroke="#436884" points="183,-34.95 176.51,-32.65 180.15,-38.5 183,-34.95"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flow988-1">
+flowchart TD
+    A[过去Tema改修前的版本] --> B[过去人工开发]
+    B --> C[过去Tema改修后的版本]
+
+    D[当前开发环境版本] --> G{版本一致性确认}
+    E[Framework取得的参照Source] --> G
+    F[版本管理系统指定版本] --> G
+    A --> G
+
+    G -->|确认一致| H[本次实验开发起点]
+    H --> I[Agent自主开发]
+    I --> J[本次开发成果]
+
+    C --> K{M1 差分比较}
+    J --> K
+
+    style A fill:#ffcc80,stroke:#d97706,stroke-width:3px
+    style H fill:#bbf7d0
+    style K fill:#dbeafe
+</script></details><details><summary>图二　差异判定与换案</summary><p>与本次追加无关的差异必须保留可复查依据。无法判断时暂停选用。</p><div class=chart992><svg role="img" aria-label="图二　差异判定与换案" style="width:min(100%,659px);min-width:min(659px,580px);height:auto"
+ viewBox="0.00 0.00 526.96 521.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="v988-2-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 515.48)">
+
+<g id="v988-2-node1" class="node">
+<title>A</title>
+<path fill="#edf4fc" stroke="#7896af" d="M204.5,-509C204.5,-509 75.5,-509 75.5,-509 69.5,-509 63.5,-503 63.5,-497 63.5,-497 63.5,-485 63.5,-485 63.5,-479 69.5,-473 75.5,-473 75.5,-473 204.5,-473 204.5,-473 210.5,-473 216.5,-479 216.5,-485 216.5,-485 216.5,-497 216.5,-497 216.5,-503 210.5,-509 204.5,-509"/>
+<text text-anchor="middle" x="140" y="-487.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">取得011已有调查结果</text>
+</g>
+
+<g id="v988-2-node2" class="node">
+<title>B</title>
+<polygon fill="#edf4fc" stroke="#7896af" points="140,-450 46.49,-432 140,-414 233.51,-432 140,-450"/>
+<text text-anchor="middle" x="140" y="-428.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">证据是否充分</text>
+</g>
+
+<g id="v988-2-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M140,-472.9C140,-467.83 140,-462.18 140,-456.76"/>
+<polygon fill="#436884" stroke="#436884" points="142.28,-456.59 140,-450.09 137.73,-456.59 142.28,-456.59"/>
+</g>
+
+<g id="v988-2-node3" class="node">
+<title>C</title>
+<path fill="#edf4fc" stroke="#7896af" d="M141,-379C141,-379 49,-379 49,-379 43,-379 37,-373 37,-367 37,-367 37,-355 37,-355 37,-349 43,-343 49,-343 49,-343 141,-343 141,-343 147,-343 153,-349 153,-355 153,-355 153,-367 153,-367 153,-373 147,-379 141,-379"/>
+<text text-anchor="middle" x="95" y="-357.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">仅补充缺失部分</text>
+</g>
+
+<g id="v988-2-edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M130.01,-415.69C124.07,-406.57 116.42,-394.84 109.79,-384.67"/>
+<polygon fill="#436884" stroke="#436884" points="111.68,-383.41 106.22,-379.21 107.87,-385.9 111.68,-383.41"/>
+<text text-anchor="middle" x="134.5" y="-393.4" font-family="Noto Sans CJK SC" font-size="12.00">不足</text>
+</g>
+
+<g id="v988-2-node4" class="node">
+<title>D</title>
+<polygon fill="#edf4fc" stroke="#7896af" points="140,-320 46.49,-302 140,-284 233.51,-302 140,-320"/>
+<text text-anchor="middle" x="140" y="-298.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">版本是否一致</text>
+</g>
+
+<g id="v988-2-edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M148.07,-415.55C152.87,-405.45 158.51,-391.81 161,-379 164.05,-363.29 164.83,-358.53 161,-343 159.43,-336.62 156.64,-330.14 153.6,-324.3"/>
+<polygon fill="#436884" stroke="#436884" points="155.38,-322.83 150.24,-318.25 151.4,-325.04 155.38,-322.83"/>
+<text text-anchor="middle" x="176.5" y="-357.9" font-family="Noto Sans CJK SC" font-size="12.00">充分</text>
+</g>
+
+<g id="v988-2-edge4" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M108.5,-342.9C113.44,-336.65 119.06,-329.52 124.18,-323.04"/>
+<polygon fill="#436884" stroke="#436884" points="126.09,-324.29 128.34,-317.77 122.52,-321.47 126.09,-324.29"/>
+</g>
+
+<g id="v988-2-node5" class="node">
+<title>E</title>
+<path fill="#bbf7d0" stroke="#7896af" d="M130,-249C130,-249 80,-249 80,-249 74,-249 68,-243 68,-237 68,-237 68,-225 68,-225 68,-219 74,-213 80,-213 80,-213 130,-213 130,-213 136,-213 142,-219 142,-225 142,-225 142,-237 142,-237 142,-243 136,-249 130,-249"/>
+<text text-anchor="middle" x="105" y="-227.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">优先采用</text>
+</g>
+
+<g id="v988-2-edge5" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M132.06,-285.34C127.51,-276.39 121.73,-264.99 116.68,-255.03"/>
+<polygon fill="#436884" stroke="#436884" points="118.62,-253.81 113.65,-249.05 114.56,-255.87 118.62,-253.81"/>
+<text text-anchor="middle" x="150.5" y="-263.4" font-family="Noto Sans CJK SC" font-size="12.00">完全一致</text>
+</g>
+
+<g id="v988-2-node6" class="node">
+<title>F</title>
+<polygon fill="#edf4fc" stroke="#7896af" points="278,-249 157.68,-231 278,-213 398.32,-231 278,-249"/>
+<text text-anchor="middle" x="278" y="-227.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">是否影响本次追加</text>
+</g>
+
+<g id="v988-2-edge6" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M164.67,-288.66C187.26,-277.37 220.83,-260.59 245.57,-248.21"/>
+<polygon fill="#436884" stroke="#436884" points="246.87,-250.11 251.66,-245.17 244.83,-246.04 246.87,-250.11"/>
+<text text-anchor="middle" x="245.5" y="-263.4" font-family="Noto Sans CJK SC" font-size="12.00">存在差异</text>
+</g>
+
+<g id="v988-2-node7" class="node">
+<title>G</title>
+<path fill="#fef3c7" stroke="#7896af" d="M104,-178C104,-178 12,-178 12,-178 6,-178 0,-172 0,-166 0,-166 0,-154 0,-154 0,-148 6,-142 12,-142 12,-142 104,-142 104,-142 110,-142 116,-148 116,-154 116,-154 116,-166 116,-166 116,-172 110,-178 104,-178"/>
+<text text-anchor="middle" x="58" y="-156.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">记录理由后采用</text>
+</g>
+
+<g id="v988-2-edge7" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M241.18,-218.45C207.74,-207.96 157.79,-192.3 118.49,-179.97"/>
+<polygon fill="#436884" stroke="#436884" points="119.16,-177.8 112.28,-178.02 117.8,-182.14 119.16,-177.8"/>
+<text text-anchor="middle" x="229.5" y="-192.4" font-family="Noto Sans CJK SC" font-size="12.00">无影响且有证据</text>
+</g>
+
+<g id="v988-2-node8" class="node">
+<title>H</title>
+<polygon fill="#edf4fc" stroke="#7896af" points="278,-178 131.71,-160 278,-142 424.29,-160 278,-178"/>
+<text text-anchor="middle" x="278" y="-156.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">能否隔离重现历史版本</text>
+</g>
+
+<g id="v988-2-edge8" class="edge">
+<title>F&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M278,-212.94C278,-204.55 278,-194.28 278,-185.1"/>
+<polygon fill="#436884" stroke="#436884" points="280.28,-184.84 278,-178.34 275.73,-184.84 280.28,-184.84"/>
+<text text-anchor="middle" x="296.5" y="-192.4" font-family="Noto Sans CJK SC" font-size="12.00">有影响</text>
+</g>
+
+<g id="v988-2-node9" class="node">
+<title>I</title>
+<path fill="#edf4fc" stroke="#7896af" d="M502,-178C502,-178 452,-178 452,-178 446,-178 440,-172 440,-166 440,-166 440,-154 440,-154 440,-148 446,-142 452,-142 452,-142 502,-142 502,-142 508,-142 514,-148 514,-154 514,-154 514,-166 514,-166 514,-172 508,-178 502,-178"/>
+<text text-anchor="middle" x="477" y="-156.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">暂缓采用</text>
+</g>
+
+<g id="v988-2-edge9" class="edge">
+<title>F&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M313.91,-218.28C345.2,-207.96 391.74,-192.4 432,-178 432.47,-177.83 432.95,-177.66 433.42,-177.49"/>
+<polygon fill="#436884" stroke="#436884" points="434.38,-179.56 439.71,-175.2 432.83,-175.29 434.38,-179.56"/>
+<text text-anchor="middle" x="422.5" y="-192.4" font-family="Noto Sans CJK SC" font-size="12.00">无法判断</text>
+</g>
+
+<g id="v988-2-node10" class="node">
+<title>J</title>
+<path fill="#edf4fc" stroke="#7896af" d="M264,-107C264,-107 186,-107 186,-107 180,-107 174,-101 174,-95 174,-95 174,-83 174,-83 174,-77 180,-71 186,-71 186,-71 264,-71 264,-71 270,-71 276,-77 276,-83 276,-83 276,-95 276,-95 276,-101 270,-107 264,-107"/>
+<text text-anchor="middle" x="225" y="-85.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">评估重现成本</text>
+</g>
+
+<g id="v988-2-edge10" class="edge">
+<title>H&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M265.97,-143.34C258.96,-134.22 250.01,-122.56 242.25,-112.46"/>
+<polygon fill="#436884" stroke="#436884" points="243.86,-110.81 238.09,-107.05 240.25,-113.59 243.86,-110.81"/>
+<text text-anchor="middle" x="268.5" y="-121.4" font-family="Noto Sans CJK SC" font-size="12.00">可以</text>
+</g>
+
+<g id="v988-2-node11" class="node">
+<title>K</title>
+<path fill="#fecaca" stroke="#7896af" d="M347,-36C347,-36 269,-36 269,-36 263,-36 257,-30 257,-24 257,-24 257,-12 257,-12 257,-6 263,0 269,0 269,0 347,0 347,0 353,0 359,-6 359,-12 359,-12 359,-24 359,-24 359,-30 353,-36 347,-36"/>
+<text text-anchor="middle" x="308" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">更换实验案件</text>
+</g>
+
+<g id="v988-2-edge11" class="edge">
+<title>H&#45;&gt;K</title>
+<path fill="none" stroke="#436884" d="M282.26,-142.45C283.19,-138.69 284.15,-134.71 285,-131 291.91,-100.65 298.98,-65.47 303.43,-42.76"/>
+<polygon fill="#436884" stroke="#436884" points="305.71,-42.94 304.72,-36.13 301.24,-42.07 305.71,-42.94"/>
+<text text-anchor="middle" x="315.5" y="-85.9" font-family="Noto Sans CJK SC" font-size="12.00">不可以</text>
+</g>
+
+<g id="v988-2-edge13" class="edge">
+<title>J&#45;&gt;K</title>
+<path fill="none" stroke="#436884" d="M230.77,-70.78C234.17,-62.73 239.17,-53.51 246,-47 248.73,-44.4 251.74,-42.02 254.91,-39.84"/>
+<polygon fill="#436884" stroke="#436884" points="256.52,-41.52 260.79,-36.12 254.08,-37.67 256.52,-41.52"/>
+<text text-anchor="middle" x="270.5" y="-50.4" font-family="Noto Sans CJK SC" font-size="12.00">成本过高</text>
+</g>
+
+<g id="v988-2-node12" class="node">
+<title>L</title>
+<path fill="#dbeafe" stroke="#7896af" d="M228.5,-36C228.5,-36 121.5,-36 121.5,-36 115.5,-36 109.5,-30 109.5,-24 109.5,-24 109.5,-12 109.5,-12 109.5,-6 115.5,0 121.5,0 121.5,0 228.5,0 228.5,0 234.5,0 240.5,-6 240.5,-12 240.5,-12 240.5,-24 240.5,-24 240.5,-30 234.5,-36 228.5,-36"/>
+<text text-anchor="middle" x="175" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">隔离准备历史版本</text>
+</g>
+
+<g id="v988-2-edge12" class="edge">
+<title>J&#45;&gt;L</title>
+<path fill="none" stroke="#436884" d="M185.75,-70.96C181.91,-67.84 178.51,-64.21 176,-60 172.96,-54.9 171.79,-48.78 171.6,-42.83"/>
+<polygon fill="#436884" stroke="#436884" points="173.88,-42.57 171.77,-36.01 169.33,-42.45 173.88,-42.57"/>
+<text text-anchor="middle" x="200.5" y="-50.4" font-family="Noto Sans CJK SC" font-size="12.00">成本合理</text>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flow988-2">
+flowchart TD
+    A[取得011已有调查结果] --> B{证据是否充分}
+    B -->|不足| C[仅补充缺失部分]
+    B -->|充分| D{版本是否一致}
+    C --> D
+
+    D -->|完全一致| E[优先采用]
+    D -->|存在差异| F{是否影响本次追加}
+
+    F -->|无影响且有证据| G[记录理由后采用]
+    F -->|有影响| H{能否隔离重现历史版本}
+    F -->|无法判断| I[暂缓采用]
+
+    H -->|可以| J[评估重现成本]
+    H -->|不可以| K[更换实验案件]
+
+    J -->|成本合理| L[隔离准备历史版本]
+    J -->|成本过高| K
+
+    style E fill:#bbf7d0
+    style G fill:#fef3c7
+    style K fill:#fecaca
+    style L fill:#dbeafe
+</script></details><details><summary>图三　版本冻结与变化确认</summary><p>核对清单用于发现变化，复查只覆盖有变化的对象及其影响范围。</p><div class=chart992><svg role="img" aria-label="图三　版本冻结与变化确认" style="width:min(100%,361px);min-width:min(361px,580px);height:auto"
+ viewBox="0.00 0.00 289.21 532.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="v988-3-graph0" class="graph" transform="scale(1 1) rotate(0) translate(6.48 526.48)">
+
+<g id="v988-3-node1" class="node">
+<title>A</title>
+<path fill="#edf4fc" stroke="#7896af" d="M203.25,-520C203.25,-520 102.25,-520 102.25,-520 96.25,-520 90.25,-514 90.25,-508 90.25,-508 90.25,-496 90.25,-496 90.25,-490 96.25,-484 102.25,-484 102.25,-484 203.25,-484 203.25,-484 209.25,-484 215.25,-490 215.25,-496 215.25,-496 215.25,-508 215.25,-508 215.25,-514 209.25,-520 203.25,-520"/>
+<text text-anchor="middle" x="152.75" y="-498.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">011已有调查结果</text>
+</g>
+
+<g id="v988-3-node2" class="node">
+<title>B</title>
+<path fill="#edf4fc" stroke="#7896af" d="M206.25,-461C206.25,-461 99.25,-461 99.25,-461 93.25,-461 87.25,-455 87.25,-449 87.25,-449 87.25,-437 87.25,-437 87.25,-431 93.25,-425 99.25,-425 99.25,-425 206.25,-425 206.25,-425 212.25,-425 218.25,-431 218.25,-437 218.25,-437 218.25,-449 218.25,-449 218.25,-455 212.25,-461 206.25,-461"/>
+<text text-anchor="middle" x="152.75" y="-439.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">确定实验版本清单</text>
+</g>
+
+<g id="v988-3-edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#436884" d="M152.75,-483.9C152.75,-478.83 152.75,-473.18 152.75,-467.76"/>
+<polygon fill="#436884" stroke="#436884" points="155.03,-467.59 152.75,-461.09 150.48,-467.59 155.03,-467.59"/>
+</g>
+
+<g id="v988-3-node3" class="node">
+<title>C</title>
+<path fill="#edf4fc" stroke="#7896af" d="M213.25,-402C213.25,-402 92.25,-402 92.25,-402 86.25,-402 80.25,-396 80.25,-390 80.25,-390 80.25,-378 80.25,-378 80.25,-372 86.25,-366 92.25,-366 92.25,-366 213.25,-366 213.25,-366 219.25,-366 225.25,-372 225.25,-378 225.25,-378 225.25,-390 225.25,-390 225.25,-396 219.25,-402 213.25,-402"/>
+<text text-anchor="middle" x="152.75" y="-380.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">保存基准及内容指纹</text>
+</g>
+
+<g id="v988-3-edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#436884" d="M152.75,-424.9C152.75,-419.83 152.75,-414.18 152.75,-408.76"/>
+<polygon fill="#436884" stroke="#436884" points="155.03,-408.59 152.75,-402.09 150.48,-408.59 155.03,-408.59"/>
+</g>
+
+<g id="v988-3-node4" class="node">
+<title>D</title>
+<path fill="#edf4fc" stroke="#7896af" d="M213.25,-343C213.25,-343 92.25,-343 92.25,-343 86.25,-343 80.25,-337 80.25,-331 80.25,-331 80.25,-319 80.25,-319 80.25,-313 86.25,-307 92.25,-307 92.25,-307 213.25,-307 213.25,-307 219.25,-307 225.25,-313 225.25,-319 225.25,-319 225.25,-331 225.25,-331 225.25,-337 219.25,-343 213.25,-343"/>
+<text text-anchor="middle" x="152.75" y="-321.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">正式开发前自动核对</text>
+</g>
+
+<g id="v988-3-edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M152.75,-365.9C152.75,-360.83 152.75,-355.18 152.75,-349.76"/>
+<polygon fill="#436884" stroke="#436884" points="155.03,-349.59 152.75,-343.09 150.48,-349.59 155.03,-349.59"/>
+</g>
+
+<g id="v988-3-node5" class="node">
+<title>E</title>
+<polygon fill="#edf4fc" stroke="#7896af" points="93.75,-284 0.25,-266 93.75,-248 187.26,-266 93.75,-284"/>
+<text text-anchor="middle" x="93.75" y="-262.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">是否发生变化</text>
+</g>
+
+<g id="v988-3-edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#436884" d="M135.05,-306.9C128.21,-300.29 120.36,-292.7 113.35,-285.93"/>
+<polygon fill="#436884" stroke="#436884" points="114.91,-284.28 108.66,-281.4 111.75,-287.55 114.91,-284.28"/>
+</g>
+
+<g id="v988-3-node6" class="node">
+<title>F</title>
+<path fill="#bbf7d0" stroke="#7896af" d="M115.25,-213C115.25,-213 72.25,-213 72.25,-213 66.25,-213 60.25,-207 60.25,-201 60.25,-201 60.25,-189 60.25,-189 60.25,-183 66.25,-177 72.25,-177 72.25,-177 115.25,-177 115.25,-177 121.25,-177 127.25,-183 127.25,-189 127.25,-189 127.25,-201 127.25,-201 127.25,-207 121.25,-213 115.25,-213"/>
+<text text-anchor="middle" x="93.75" y="-191.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">M0 放行</text>
+</g>
+
+<g id="v988-3-edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#436884" d="M93.75,-247.94C93.75,-239.55 93.75,-229.28 93.75,-220.1"/>
+<polygon fill="#436884" stroke="#436884" points="96.03,-219.84 93.75,-213.34 91.48,-219.84 96.03,-219.84"/>
+<text text-anchor="middle" x="100.25" y="-227.4" font-family="Noto Sans CJK SC" font-size="12.00">否</text>
+</g>
+
+<g id="v988-3-node7" class="node">
+<title>G</title>
+<path fill="#fef3c7" stroke="#7896af" d="M264.25,-213C264.25,-213 157.25,-213 157.25,-213 151.25,-213 145.25,-207 145.25,-201 145.25,-201 145.25,-189 145.25,-189 145.25,-183 151.25,-177 157.25,-177 157.25,-177 264.25,-177 264.25,-177 270.25,-177 276.25,-183 276.25,-189 276.25,-189 276.25,-201 276.25,-201 276.25,-207 270.25,-213 264.25,-213"/>
+<text text-anchor="middle" x="210.75" y="-191.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">仅调查变化的对象</text>
+</g>
+
+<g id="v988-3-edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#436884" d="M115.49,-252.18C132.45,-242.18 156.34,-228.09 175.96,-216.52"/>
+<polygon fill="#436884" stroke="#436884" points="177.19,-218.43 181.63,-213.17 174.88,-214.52 177.19,-218.43"/>
+<text text-anchor="middle" x="169.25" y="-227.4" font-family="Noto Sans CJK SC" font-size="12.00">是</text>
+</g>
+
+<g id="v988-3-node8" class="node">
+<title>H</title>
+<path fill="#edf4fc" stroke="#7896af" d="M122.75,-154C122.75,-154 64.75,-154 64.75,-154 58.75,-154 52.75,-148 52.75,-142 52.75,-142 52.75,-130 52.75,-130 52.75,-124 58.75,-118 64.75,-118 64.75,-118 122.75,-118 122.75,-118 128.75,-118 134.75,-124 134.75,-130 134.75,-130 134.75,-142 134.75,-142 134.75,-148 128.75,-154 122.75,-154"/>
+<text text-anchor="middle" x="93.75" y="-132.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">Agent开发</text>
+</g>
+
+<g id="v988-3-edge8" class="edge">
+<title>F&#45;&gt;H</title>
+<path fill="none" stroke="#436884" d="M93.75,-176.9C93.75,-171.83 93.75,-166.18 93.75,-160.76"/>
+<polygon fill="#436884" stroke="#436884" points="96.03,-160.59 93.75,-154.09 91.48,-160.59 96.03,-160.59"/>
+</g>
+
+<g id="v988-3-edge7" class="edge">
+<title>G&#45;&gt;D</title>
+<path fill="none" stroke="#436884" d="M211.01,-213.26C210.59,-231.81 207.83,-261.64 195.75,-284 192.19,-290.59 187.13,-296.7 181.73,-302.05"/>
+<polygon fill="#436884" stroke="#436884" points="179.89,-300.65 176.7,-306.75 183,-303.97 179.89,-300.65"/>
+</g>
+
+<g id="v988-3-node9" class="node">
+<title>I</title>
+<path fill="#edf4fc" stroke="#7896af" d="M154.25,-95C154.25,-95 33.25,-95 33.25,-95 27.25,-95 21.25,-89 21.25,-83 21.25,-83 21.25,-71 21.25,-71 21.25,-65 27.25,-59 33.25,-59 33.25,-59 154.25,-59 154.25,-59 160.25,-59 166.25,-65 166.25,-71 166.25,-71 166.25,-83 166.25,-83 166.25,-89 160.25,-95 154.25,-95"/>
+<text text-anchor="middle" x="93.75" y="-73.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">编译前核对实际依赖</text>
+</g>
+
+<g id="v988-3-edge9" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#436884" d="M93.75,-117.9C93.75,-112.83 93.75,-107.18 93.75,-101.76"/>
+<polygon fill="#436884" stroke="#436884" points="96.03,-101.59 93.75,-95.09 91.48,-101.59 96.03,-101.59"/>
+</g>
+
+<g id="v988-3-node10" class="node">
+<title>J</title>
+<path fill="#edf4fc" stroke="#7896af" d="M168.25,-36C168.25,-36 19.25,-36 19.25,-36 13.25,-36 7.25,-30 7.25,-24 7.25,-24 7.25,-12 7.25,-12 7.25,-6 13.25,0 19.25,0 19.25,0 168.25,0 168.25,0 174.25,0 180.25,-6 180.25,-12 180.25,-12 180.25,-24 180.25,-24 180.25,-30 174.25,-36 168.25,-36"/>
+<text text-anchor="middle" x="93.75" y="-14.3" font-family="Noto Sans CJK SC" font-size="14.00" fill="#163452">部署后核对实际加载版本</text>
+</g>
+
+<g id="v988-3-edge10" class="edge">
+<title>I&#45;&gt;J</title>
+<path fill="none" stroke="#436884" d="M93.75,-58.9C93.75,-53.83 93.75,-48.18 93.75,-42.76"/>
+<polygon fill="#436884" stroke="#436884" points="96.03,-42.59 93.75,-36.09 91.48,-42.59 96.03,-42.59"/>
+</g>
+</g>
+</svg></div><script type="text/plain" id="flow988-3">
+flowchart TD
+    A[011已有调查结果] --> B[确定实验版本清单]
+    B --> C[保存基准及内容指纹]
+    C --> D[正式开发前自动核对]
+
+    D --> E{是否发生变化}
+    E -->|否| F[M0 放行]
+    E -->|是| G[仅调查变化的对象]
+    G --> D
+
+    F --> H[Agent开发]
+    H --> I[编译前核对实际依赖]
+    I --> J[部署后核对实际加载版本]
+
+    style F fill:#bbf7d0
+    style G fill:#fef3c7
+</script></details><details><summary>011 版本一致性管理表 · 复用现有记录</summary><h3>每个相关对象一行</h3><table><thead><tr><th>字段组</th><th>登记内容</th></tr></thead><tbody><tr><td>对象</td><td>案件、商品、模块、文件或表、改修与否、重编译依赖。</td></tr><tr><td>来源</td><td>历史改前、开发环境、实际读取路径及版本库定位点。记录日期、版本和内容指纹。画面核实 Tag 实指的提交。</td></tr><tr><td>影响</td><td>差分位置、依赖关系、业务影响、证据编号及判定人。DB 核实定义、顺序、类型、默认值和约束。COPY 查实际展开版本。</td></tr><tr><td>冻结</td><td>M0 前按清单核对，编译前核实依赖，部署后核实加载。变化影响原结论时退回相关判定。只在节点执行，不设定时监视。</td></tr></tbody></table></details><p>原图按资料用途区分来源。下表 V0～V4 沿用历史编号。实际参照文件及版本库定位点另记，不能默认 Agent 读取了最新版或开发环境版。</p><h3>五个版本 · 实绩比较用</h3><table><thead><tr><th>标识</th><th>版本</th><th>使用目的</th></tr></thead><tbody><tr><td>V0</td><td>当前开发环境</td><td>核实实际起点及共用关系</td></tr><tr><td>V1</td><td>历史改修前</td><td>标准起点</td></tr><tr><td>V2</td><td>历史改修后</td><td>历史交付基准，后续修正版另记</td></tr><tr><td>V3</td><td>当前最新版</td><td>排查后续改修，防止混入</td></tr><tr><td>V4</td><td>AI 改修后</td><td>保留首轮与修正版</td></tr></tbody></table><div class=grid><div class=card><b>历史差分</b>V1 → V2</div><div class=card><b>实验差分</b>实际冻结起点 → V4</div></div>
+<p>起点与 V1 相同时直接比较两组差分。若保留经核实无影响的版差，另记实际起点与 V1 的差异，避免把已有差异计为 AI 改修。</p><details><summary>三种处理方案与冻结清单</summary><p>优先完全一致，其次为已证明无影响的案件。有影响时再评估隔离补齐必要前置依赖或换案。整环境回退风险高，须另做影响评价和授权。</p><p>先查前置业务改修、共通程序及接口依赖。每个对象记录 V0～V4 的来源、路径、取得日期、大小、校验值、版本证据、影响及处置。联合案对共通对象单独核对。</p><h3>分工</h3><table><thead><tr><th>担当</th><th>对象</th></tr></thead><tbody><tr><td>011</td><td>BL、BT、COPY、SQL、DDL、编译模块、部署与实际加载路径</td></tr><tr><td>024</td><td>画面源码、构建依赖、部署资源与实际加载版本</td></tr><tr><td>018</td><td>三份 Context、Agent、Skill、脚本及规则</td></tr><tr><td>各工程担当</td><td>测试框架、工具及其配置</td></tr><tr><td>TL</td><td>核准依赖书、运行配置及整体冻结清单</td></tr></tbody></table><p>正式开发前冻结上述版本。变更时登记原因、改前改后版本、影响范围、批准记录和重验项目，保留首次结果。</p></details></div><details class=step id=p5-1><summary><em>05.1</em> 核对三份源码及版本库定位点</summary><div class=grid><div class=card><b>前提</b>环境、实际参照、历史前版与版本库定位记录</div><div class=card><b>实施</b>按相对路径比对版本、内容指纹和关键字段</div><div class=card><b>成果物</b>三方差异表</div><div class=card><b>检证</b>每个目标文件有来源</div></div><div class=warn><b>时间戳相同就能用？</b>　核对内容与变更历史</div></details><details class=step id=p5-2><summary><em>05.2</em> 拆出中间改修</summary><div class=grid><div class=card><b>前提</b>历次发布记录</div><div class=card><b>实施</b>区分前置依赖、无关变更及后续变更</div><div class=card><b>成果物</b>依赖清单</div><div class=card><b>检证</b>关键接口和表结构能互相匹配</div></div><div class=warn><b>旧版缺前置字段？</b>　改选兼容起点或备选案</div></details><details class=step id=p5-3><summary><em>05.3</em> 固定输入版本</summary><div class=grid><div class=card><b>前提</b>已核准源码</div><div class=card><b>实施</b>在隔离目录建立改修前参照，核验实际链接目标</div><div class=card><b>成果物</b>输入清单</div><div class=card><b>检证</b>不存在误读最新版的路径</div></div><div class=warn><b>符号链接指向共享最新版？</b>　阻止该输入交付，修正隔离方案</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s6">下一阶段 →</a></div></details><details class=stage id=s6><summary><em>06</em> 环境整备<span>011 · 3 步</span></summary><div class=meta><b>保证各端运行在同一实验条件下</b><br>现用环境需先释放<br><small>011　/　D1　/　开发环境与隔离区</small></div><div class=round><span class=tag>方针已确认</span>　<b>验证可开发、可编译、可测试、可恢复，并保护共享环境。</b>
 <div class=meta>确认环境与范围 → 核对版本及共用关系 → 确认备份恢复能力 → 隔离整备 → 事前验证 → 放行</div>
 <p>状态按对象记录。<b style="color:#aa3228">● 未整备</b>　<b style="color:#906100">● 已整备待验证</b>　<b style="color:#00775c">● 已验证</b>　○ 不适用（注明依据）。必要条件全部有有效证据才放行。当前未实查。</p><details><summary>12 类整备对象 · 责任分工</summary><h3>由 011 牵头，018 统合报告</h3><table><thead><tr><th>对象</th><th>核对内容</th><th>担当</th></tr></thead><tbody><tr><td>开发服务器</td><td>连通、用户、权限、可用窗口</td><td>011</td></tr><tr><td>源码</td><td>BL、BT、COPY、SQL、DDL 与实际参照</td><td>011</td></tr><tr><td>编译环境</td><td>构建用户、MAKE、COPY 依赖</td><td>011</td></tr><tr><td>编译模块</td><td>投放与加载路径，debug 和 release_copy 差异</td><td>011</td></tr><tr><td>数据库</td><td>用户、权限、对象归属、表结构与数据</td><td>011</td></tr><tr><td>画面环境</td><td>源码、构建、部署、登录与缓存</td><td>024</td></tr><tr><td>单体环境</td><td>Karate、FW、基准数据</td><td>018 协调</td></tr><tr><td>连接环境</td><td>Playwright、浏览器、服务开放时段</td><td>024 协调</td></tr><tr><td>容量</td><td>磁盘、表空间、备份与恢复峰值</td><td>011</td></tr><tr><td>隔离</td><td>共享模块、占用、冲突与保护范围</td><td>011</td></tr><tr><td>恢复能力</td><td>文件、模块、数据库原值及回退条件</td><td>011</td></tr><tr><td>Agent 会话</td><td>账户、实际配置、Context 与读取权限</td><td>TL</td></tr></tbody></table></details><details><summary>9 项事前验证 · 同条件证据复用</summary><h3>验证项目及判据</h3><table><thead><tr><th>对象</th><th>放行证据</th></tr></thead><tbody><tr><td>BL 编译</td><td>代表程序构建成功且产物可定位</td></tr><tr><td>BT 编译</td><td>代表程序构建成功且依赖完整</td></tr><tr><td>模块部署</td><td>投放物与实际加载版本相符</td></tr><tr><td>数据库连接</td><td>指定用户能访问获准目标</td></tr><tr><td>数据库恢复</td><td>已有隔离验证能证明原值可恢复</td></tr><tr><td>画面启动</td><td>可登录并完成基准操作</td></tr><tr><td>Karate</td><td>基准 Case 实跑通过</td></tr><tr><td>Playwright</td><td>获准终端基准 Case 实跑通过</td></tr><tr><td>文件恢复</td><td>修改、新增、删除三类均可恢复</td></tr></tbody></table><p>只补验已获授权且证据缺失或条件变化的项目。逐项记录日期、环境、版本、证据链接及复核人。交付环境构成图、版本清单、共用影响表、验证表、使用与恢复手顺。</p></details><h3>时间与费用 · 四类分开记录，合计单列</h3><table><thead><tr><th>口径</th><th>归集范围</th><th>时间／费用</th></tr></thead><tbody><tr><td>一次性整备</td><td>后续可复用的共通环境、工具初设</td><td>待实测</td></tr><tr><td>每案准备</td><td>选案、版本、需求、Context、案件数据</td><td>待实测</td></tr><tr><td>纯开发</td><td>设计至测试结束，计返工与重跑</td><td>待实测</td></tr><tr><td>检证及恢复</td><td>独立比较、清理、恢复核验与报告</td><td>待实测</td></tr><tr><td>本次合计</td><td>费用四项相加，工期按起止去重</td><td>待实测</td></tr></tbody></table><p><b>下一个案件的参考成本</b>　每案准备＋纯开发＋检证及恢复。若需重新整备，另列费用。并行工时与实际历时分开，单次费用只归一类，等待、人工介入和重跑另打标记。</p></div><details class=step id=p6-1><summary><em>06.1</em> 确认使用窗口</summary><div class=grid><div class=card><b>前提</b>自身测试结束记录</div><div class=card><b>实施</b>核对共享占用、公司工作日及环境可用时段</div><div class=card><b>成果物</b>资源排期</div><div class=card><b>检证</b>使用与恢复时间均可容纳</div></div><div class=warn><b>测试仍在占用？</b>　D1 顺延，不抢占</div></details><details class=step id=p6-2><summary><em>06.2</em> 核对执行链</summary><div class=grid><div class=card><b>前提</b>源文件与配置清单</div><div class=card><b>实施</b>对照构建用户、目录、装载位置、画面和数据库对象归属</div><div class=card><b>成果物</b>环境对应图</div><div class=card><b>检证</b>实际解析目标与批准清单一致</div></div><div class=warn><b>同名对象指向其他模式？</b>　停在只读核对，报告错指</div></details><details class=step id=p6-3><summary><em>06.3</em> 检查资源余量</summary><div class=grid><div class=card><b>前提</b>现有容量记录</div><div class=card><b>实施</b>估算源码副本、部署备份、日志和表空间峰值</div><div class=card><b>成果物</b>容量预算</div><div class=card><b>检证</b>峰值及预留量有依据</div></div><div class=warn><b>共享空间不足？</b>　缩小批次或更换获准位置</div></details><div class=jump><a href="#map">↑ 导航</a><a href="#s7">下一阶段 →</a></div></details><details class=stage id=s7><summary><em>07</em> 环境恢复<span>011 · 3 步</span></summary><div class=meta><b>能发现并撤销所有实验影响</b><br>已有恢复方案需核对本案覆盖面<br><small>011　/　D1 预备 · 每次变更后核对　/　恢复清单</small></div><div class=round><div class=review79><figure><figcaption>07　按重做范围选择恢复点</figcaption><script type="text/plain" id="mermaid7">
 flowchart TD
