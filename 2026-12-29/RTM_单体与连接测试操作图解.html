@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>单体与连接测试操作图解</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f5;color:#17314a;font:16px/1.65 system-ui,sans-serif}nav{background:#102f48;display:flex;justify-content:center;gap:16px;flex-wrap:wrap;padding:12px}a,button{color:white;text-decoration:none;padding:5px 9px;font:inherit}button{background:#126962;border:0;border-radius:5px;cursor:pointer}a:hover{text-decoration:underline}section{max-width:980px;margin:24px auto;background:white;padding:clamp(16px,4vw,48px);border-top:5px solid #13817a}header{color:#11675f;font-weight:bold;letter-spacing:1px}small{float:right;letter-spacing:0}h1{font-size:clamp(25px,4vw,34px);line-height:1.3;margin:14px 0}h2{font-size:20px;margin:24px 0 8px}p{margin:8px 0}aside,article{background:#e8f6f2;border-left:4px solid #118077;padding:13px 16px;margin:15px 0}.warn{background:#fff4df;border-color:#c68025;color:#714415}.flow{display:flex;gap:18px;margin:16px 0}.flow b{flex:1;position:relative;text-align:center;padding:12px 4px;background:#153e5d;color:white;border-radius:5px}.flow b+ b:before{content:'→';position:absolute;left:-17px;color:#15776c}.flow em{display:block;font:normal 13px/1.6 system-ui;color:#cff2eb}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}th,td{text-align:left;vertical-align:top;padding:9px;border-bottom:1px solid #cfdce4;overflow-wrap:anywhere}th{background:#dfebf1}td:first-child{font-weight:bold;color:#125a68}code{font: .94em/1.4 monospace;color:#155976;overflow-wrap:anywhere}details{margin-top:14px}summary{color:#126962;font-weight:700;cursor:pointer}label{display:block;padding:4px}input{accent-color:#126962}label:has(:checked){color:#15776c}footer{margin-top:20px;border-top:1px solid #dbe4eb;padding-top:10px;color:#547085;font-size:14px}strong{color:#11675f}
+@media(max-width:650px){nav{gap:2px;font-size:14px}.flow{flex-direction:column;gap:16px}.flow b{padding:5px}.flow em{display:inline;margin-left:7px}.flow b+b:before{content:'↓';left:48%;top:-20px}th,td{padding:6px 4px;font-size:13px}section{margin:12px 0}small{float:none;display:block}}
+@page{size:A4;margin:13mm}
+@media print{nav,button{display:none}body{background:white;font-size:10pt;line-height:1.48;print-color-adjust:exact;-webkit-print-color-adjust:exact}section{margin:0;padding:12px 0;break-before:page}section:first-of-type{break-before:auto}h1{font-size:20pt}h2{font-size:13pt;margin-top:14px}td,th{font-size:9.5pt;padding:6px}aside,article{margin:10px 0;padding:10px}.flow{gap:18px}.flow b{padding:9px 3px}.flow em{font-size:9pt}footer{font-size:9pt}tr{break-inside:avoid}}
+</style>
+<nav><a href="#start">执行单位</a><a href="#ut">单体</a><a href="#it">连接</a><a href="#result">判定与恢复</a><button onclick="window.print()">打印 A4</button></nav>
+<section id="start"><header>01　操作路线 <small>2026.12.29　个人示意版 · 待现场核定</small></header>
+<h1>Case 做好后，我下一步做什么？</h1>
+<aside><b>先确认本次命令会执行哪些 Case。</b> 单体 Karate 的常规入口按程序文件调用。连接测试先看场景与数据的依赖关系。不要凭 Case 总数决定敲几次命令。</aside>
+<div class="flow"><b>看 Case<em>范围与预期</em></b><b>准备数据<em>备份与前提</em></b><b>执行<em>观察实际结果</em></b><b>对照<em>画面、文件、DB</em></b><b>恢复<em>确认后再继续</em></b></div>
+<h2>有几十条 Case，要按几十次吗？</h2>
+<table><tr><th style="width:22%">看到的情况</th><th>怎么安排</th><th>何时进入下一条</th></tr>
+<tr><td>单体 · 同一程序</td><td>先看生成的 Case 表和本次执行清单。标准命令以文件为参数，通常由工具逐条执行选定集合。</td><td>在同一批内查看各条判定。确认工具已隔离数据，才可依赖自动衔接。换程序前完成该程序的恢复。</td></tr>
+<tr><td>连接 · 一个业务场景有多步</td><td>例如导入 CSV → 确认 → 更新 → 完成。前一步的输出是后一步的输入。</td><td>保留中间状态，到确认点才继续。场景结束、证据齐全后恢复。不要在导入和更新之间清库。</td></tr>
+<tr><td>连接 · 多个独立场景</td><td>先确认执行清单、并发设置和数据隔离。现场尚未确认默认会跑几个场景。</td><td>共用同一笔数据或无法确认隔离时，按场景串行，恢复核对后再开始下一组。</td></tr></table>
+<h2>开始前，向操作 Agent 确认这四件事</h2>
+<article>只读取现有 Case 表和执行配置，列出本次将运行的程序、Case ID、执行顺序和跳过项。告诉我会写哪套环境、哪些数据、何时备份恢复，在哪一步等我确认。先不要执行。</article>
+<p><b>示例</b>　程序 A 有 20 条 Case，B 有 8 条。先核对 A 的实际执行清单，再按 A 的手顺执行、看结果、恢复。之后处理 B。若 A 只执行了 15 条，另外 5 条要逐条说明原因。</p>
+<footer>阅读依据为用户提供的操作手册照片及 018 执行记录。示例用来解释操作顺序。下文标有“待确认”的项目需要现场依据。本页不连接环境，也不启动测试。</footer></section>
+<section id="ut"><header>02　单体测试 <small>COBOL / C · Karate</small></header><h1>从一张 Case 表走到程序测试报告</h1>
+<p>在项目目录启动 Claude Code，按手册用 <code>/activate-project</code> 激活。核对目标环境、账号、表定义和必要的入出力定义。以下命令中的 <code>{file}</code> 换成实际程序文件名。手册要求各主命令前先执行 <code>/clear</code>。</p>
+<table><tr><th style="width:19%">步骤</th><th style="width:39%">我做什么</th><th>看什么，能否继续</th></tr>
+<tr><td>1　选范围</td><td><code>/unit-test-modify-observe {file}</code><br>已有 Case 表时先打开原表，无需为查看而重新生成。</td><td>核对程序、调用关系、正常／异常／边界、输入与设计预期。A 为改修，B 为相关回归，C 为无关。A、B 必测。预期从设计取得。</td></tr>
+<tr><td>人工审核</td><td>有指摘时按手册用 <code>/unit-test-review-feedback {file}</code> 反馈。</td><td>确认修正已反映。需要承认时由本人决定，未解决问题不得由 Agent 代答放行。</td></tr>
+<tr><td>2　整备数据</td><td><code>/unit-test-modify-testdata {file}</code><br>默认准备 A+B。确需包括 C 时使用 <code>--scope all</code>。</td><td>打开 Stage 2 报告，看每条输入、DB 事前状态、预期值。数据准备范围不能直接当作最终执行清单。</td></tr>
+<tr><td>3　环境准备</td><td><code>/unit-test-karate-prepare {file}</code></td><td>看准备报告。核对驱动、配置、表与备份，按程序类型确认适用项。环境或模块版本不符时停止确认。</td></tr>
+<tr><td>4　执行与判定</td><td><code>/unit-test-karate {file}</code><br>核对将运行的 Case。手册描述失败项逐条分析、定点重试，每条最多 3 次尝试。</td><td>看逐条 PASS／FAIL、实际值及差异。保留首次失败与最终结果。仅需某条时先核对正式单条入口，勿盲目重跑全程序。</td></tr>
+<tr><td>5　恢复</td><td><code>/unit-test-karate-restore {file}</code></td><td>恢复配置和 DB，核对备份与恢复后实值。即使中途失败也要确认环境状态，防止影响其他人。</td></tr>
+<tr><td>6　项目汇总</td><td>所有相关程序完成并恢复后执行 <code>/unit-test-report-summary</code>。</td><td>第 4 步已自动生成程序报告。第 6 步汇总 COBOL/C 项目结果。SQL、SHL 按各自手顺出报告。</td></tr></table>
+<h2>结果在哪里看？</h2>
+<p>Case 表与逐条结果　<code>unit_test/exe_review/{prog}_test_cases.html</code><br>失败分析　<code>unit_test/case_unit/{prog}/KARATE_TEST_ANALYSIS_REPORT.md</code><br>项目汇总　<code>unit_test/exe_report/unit_test_summary_report.md</code></p>
+<footer>多个程序以第 2 步报告“下一步”清单为准，从最深层子程序向主程序执行。SQL、SHL 不套用 Karate 命令。以上为日后正式操作参考，本轮收尾不重跑。</footer></section>
+<section id="it"><header>03　连接测试 <small>PL → BL → DB</small></header><h1>我坐在 Windows 前，测试到底在哪里跑？</h1>
+<div class="flow"><b>操作入口<em>本地或 SSH 终端</em></b><b>执行环境<em>Claude / 脚本</em></b><b>浏览器<em>Playwright</em></b><b>被测系统<em>PL → BL → DB</em></b></div>
+<p>先看终端是否连着 SSH。Windows 上打开的 VS Code 可以操作 VM 的终端。命令发出地、浏览器运行地、报告打开地可以不同。仅看到 Windows 窗口或报告地址，无法确定浏览器跑在哪台机器。</p>
+<table><tr><th style="width:24%">现场模式</th><th>操作者应确认的动作</th></tr>
+<tr><td>VM 可直接跑</td><td>若正式手顺支持 VM 上的浏览器、网络及认证，按 VM 入口执行。确认截图和结果保存位置、从 Windows 查看报告的方法。无需自行搬脚本。</td></tr>
+<tr><td>Windows 执行</td><td>若正式流程要求本地浏览器，先取得规定的交付包、目录和启动命令。核对是否需要本地 Claude Code、结果如何回传。未确认前不要自行复制配置、凭据或安装工具。</td></tr>
+<tr><td>现场尚待核定</td><td>本次有实际画面和 DB 证据。请 018、022 指出本次浏览器进程位置、正式推荐路径和手册 Windows 步骤能否省略。两套环境不得对同一数据重复执行。</td></tr></table>
+<h2>从选场景到结束，走一次 CSV 更新</h2>
+<aside>启动前对照正式手顺核实 <code>init-session.sh</code>、<code>/it_test:init-project</code> 和 <code>/it_test:it-test-execute</code> 的适用环境和参数。它们是核对入口，不能假定输入最后一个命令就会自动完成所有步骤。</aside>
+<table><tr><th style="width:22%">操作节点</th><th>现场动作及判断</th></tr>
+<tr><td>① 看场景</td><td>打开场景清单，选一条正常路径。确认入口画面、CSV、业务键、预期消息和更新范围。核对选中 ID 对应的脚本和将执行的列表。</td></tr>
+<tr><td>② 准备数据</td><td>确认 PL、BL 与 DB 版本、登录权限和公司代码。优先用既存有效数据，只调整必要值。记录原值及恢复方法，核对 CSV 日期、列格式和预期件数。</td></tr>
+<tr><td>③ 导入与确认</td><td>保存入口及导入截图。核对文件名、明细数、提示消息，并查 DB 是否保持预期状态。若出现错误或意外更新，先停止，保留证据。</td></tr>
+<tr><td>④ 提交与核对</td><td>到确认点由本人决定是否更新。仅提交一次。保存完成画面，按同一业务键核对 DB。支持再查询时重新打开核实，区分输入回显与重新读取。</td></tr>
+<tr><td>⑤ 后处理</td><td>先保存业务结果，再按正式恢复手顺清理测试数据，核对恢复前后差异。确定可以安全接续再换下一场景。</td></tr></table>
+<footer>以上是操作示意。实际路径中的按钮、单条筛选方法、默认批量范围、Windows 命令及报告目录待 018 按现场版本补全。</footer></section>
+<section id="result"><header>04　结果与恢复 <small>一次操作，三项判断</small></header><h1>看见“完成”后，还要看哪几处？</h1>
+<p>分别看业务是否正确、证据是否完整、环境是否恢复。以下取自 018 的既存 CSV 更新案例，属于一次实绩，数字不适用于其他业务。</p>
+<table><tr><th style="width:20%">检查点</th><th>现场记录</th><th>我如何判定</th></tr>
+<tr><td>导入后</td><td>进入确认画面，和准备后的 DB 相比没有变化。</td><td>符合“确认前不更新”的预期。</td></tr>
+<tr><td>提交后</td><td>显示完成。两张目标表分别增加 186 行，其他 87 张表无差异。</td><td>检查业务键和逐字段内容。文件明细数与更新行数可能不同，按设计展开规则核对。</td></tr>
+<tr><td>还缺的证据</td><td>按最终报告的 14 个对照项，11 项一致、0 项不一致、3 项未验证。该业务没有再查询画面，PL 和 BL 版本缺直接证据。</td><td>标明未验证项，不写成全部通过。</td></tr>
+<tr><td>恢复后</td><td>90 张表与基准差异为 0。另有 BL 工作文件待确认。</td><td>DB 恢复完成。服务器文件、配置和临时文件分别核验。</td></tr></table>
+<h2>报告由谁做？</h2>
+<p><strong>单体 Karate</strong>　程序报告按手册在执行阶段生成，项目汇总需另发命令。操作者负责确认遗漏、差异和恢复结果。</p>
+<p><strong>连接测试</strong>　这次由 022 操作及截图、012 核对预期、011 核对 DB、018 汇总发布。可以确认有人安排了报告制作；正式命令能否自动生成同样的图文报告，还需核实。</p>
+<aside class="warn"><b>出现 FAIL、超时或结果不明时</b>　先保存 Case ID、日志、最后画面及 DB 状态。尤其是点击更新后超时，先查是否已提交，避免重复写入。按正式手顺恢复，未确认前不要继续使用同一笔数据。</aside>
+<h2>进入下一组前的自查</h2>
+<label><input type="checkbox"> 本批应跑数与通过、失败、跳过、未执行的合计一致。</label>
+<label><input type="checkbox"> 输入、设计预期、实际输出和 DB 证据可以按同一业务键追溯。</label>
+<label><input type="checkbox"> 失败及未验证项留有记录，结果与截图已保存。</label>
+<label><input type="checkbox"> 环境满足下一组的前置条件，恢复结果或连续场景的交接状态已确认。</label>
+<footer>勾选仅供阅读自查，不触发执行，刷新后重置。人工核对范围以正式手顺和实际自动生成物为准。</footer></section>
+<section><header>05　交给 018 核定 <small>只用既有资料 · 不新增测试</small></header><h1>把示意图补成我能照着做的现场手册</h1>
+<p>018 请利用现有正式操作手册、FW、执行记录和已有截图，必要时请 012、022、011 核对各自负责部分。交付一份面向首次操作者的中文 HTML，保留实际日文按钮名。不要新增 Case、重跑测试、修改 FW 或安装软件。缺证写明待确认。</p>
+<h2>每一步写清谁来做、在哪里做、做完看什么</h2>
+<table><tr><th style="width:24%">必须回答</th><th>需要补到手册中的内容</th></tr>
+<tr><td>从哪里开始</td><td>打开哪个文件或页面看 Case，如何选程序、选单条、选部分、跑全部。写清默认范围、顺序、并发、依赖及停止条件。不支持的功能标明不支持。</td></tr>
+<tr><td>单体逐步演示</td><td>用已有实例贯穿数据准备、备份、准备脚本、执行、看结果、失败处理、恢复、下一条和汇总。标出每条／每组／每程序／每项目执行几次。SQL、SHL 的不同入口单列。</td></tr>
+<tr><td>连接环境路线图</td><td>分列正式手顺与本次实绩。画出 Windows、VM、Claude Code、Playwright、PL、BL、DB。指明脚本从哪生成、传什么、是否必须切到 Windows、是否需要本地 Claude、浏览器在哪跑、证据怎样回传。</td></tr>
+<tr><td>连接逐步演示</td><td>用已有 CSV 正常系截图示范从首画面到完成、DB 对照和恢复。标出暂停、人工承认、更新开关和下一场景入口。缺失的再查询截图标明未取得。</td></tr>
+<tr><td>结果与交付</td><td>列明自动生成、另发命令生成、人工补充三类成果。逐项给出文件名、路径、打开方式、截图开关及示例。说明本次 HTML 中哪些由 018 另行整理，普通使用者自己还需做什么。</td></tr></table>
+<article><b>每步图例</b>　操作人及终端 → 当前目录或页面 → 命令或按钮 → 预期画面及文件 → 正常时下一步／失败时停止位置。区分首次设置和每次必做。仅列经核实的可复制命令。</article>
+<p>优先在首页给出一条普通使用者的推荐路线，再列可选路线及限制。现场截图、日志和地址仅放内部，脱敏后验证链接和图片，给出内部 HTML 直达地址。</p>
+<footer>交付目标　使用者能独立看懂一条怎么跑、几十条怎么跑、失败后怎么办、何时可以换下一条，以及最终应拿到哪些成果。</footer></section></html>
